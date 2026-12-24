@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T14:32:34+00:00",
+    "generated_at": "2026-12-24T14:41:03+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -11,6 +11,7 @@
     "duplicates_merged": 0,
     "incomplete_records_count": 0,
     "validation_warnings": [
+      "gfg-reverse-an-array: Missing difficulty metadata",
       "gfg-selection-sort: Missing difficulty metadata",
       "gfg-container-with-most-water0535: Missing difficulty metadata",
       "gfg-find-triplets-with-zero-sum: Missing difficulty metadata",
@@ -21,15 +22,15 @@
     ]
   },
   "summary": {
-    "total_platform_solved": 16,
-    "total_unique_concepts": 15,
+    "total_platform_solved": 17,
+    "total_unique_concepts": 16,
     "leetcode_solved": 10,
-    "gfg_solved": 6,
+    "gfg_solved": 7,
     "current_streak": 1,
     "longest_streak": 3,
     "total_active_days": 10,
-    "total_submissions_tracked": 29,
-    "gfg_marks_earned": 13,
+    "total_submissions_tracked": 30,
+    "gfg_marks_earned": 15,
     "cross_platform_matches": [
       {
         "concept_key": "container with most water",
@@ -50,7 +51,7 @@
       "difficulty": "Easy",
       "solved": 7,
       "platform_total": null,
-      "share_percentage": 43.8,
+      "share_percentage": 41.2,
       "leetcode_solved": 7,
       "gfg_solved": 0
     },
@@ -58,7 +59,7 @@
       "difficulty": "Medium",
       "solved": 3,
       "platform_total": null,
-      "share_percentage": 18.8,
+      "share_percentage": 17.6,
       "leetcode_solved": 3,
       "gfg_solved": 0
     },
@@ -72,11 +73,11 @@
     },
     {
       "difficulty": "Unknown",
-      "solved": 6,
+      "solved": 7,
       "platform_total": null,
-      "share_percentage": 37.5,
+      "share_percentage": 41.2,
       "leetcode_solved": 0,
-      "gfg_solved": 6
+      "gfg_solved": 7
     }
   ],
   "heatmap": {
@@ -3819,13 +3820,16 @@
       {
         "date": "2026-12-24",
         "weekday": 4,
-        "combined_count": 1,
-        "verified_count": 0,
+        "combined_count": 2,
+        "verified_count": 1,
         "commit_count": 1,
         "problems": [
-          "Reverse String (LeetCode)"
+          "Reverse String (LeetCode)",
+          "Reverse Array (GeeksforGeeks)"
         ],
-        "verified_problems": [],
+        "verified_problems": [
+          "Reverse Array (GeeksforGeeks)"
+        ],
         "commit_problems": [
           "Reverse String (LeetCode)"
         ]
@@ -3836,14 +3840,14 @@
     "metrics": {
       "combined": {
         "active_days": 10,
-        "total_events": 29,
+        "total_events": 30,
         "current_streak": 1,
         "longest_streak": 3
       },
       "verified_submissions": {
-        "active_days": 5,
-        "total_events": 18,
-        "current_streak": 0,
+        "active_days": 6,
+        "total_events": 19,
+        "current_streak": 1,
         "longest_streak": 2
       },
       "git_commits": {
@@ -3974,9 +3978,9 @@
       "total_commits_tracked": 11
     },
     "geeksforgeeks": {
-      "total_solved": 6,
-      "accepted_solutions": 18,
-      "marks_earned": 13,
+      "total_solved": 7,
+      "accepted_solutions": 19,
+      "marks_earned": 15,
       "multiple_accepted_problems": [
         {
           "title": "Selection Sort",
@@ -4007,13 +4011,13 @@
       "languages": [
         {
           "name": "Python",
-          "count": 6
+          "count": 7
         }
       ],
       "time_complexities": [
         {
           "name": "O(n)",
-          "count": 4
+          "count": 5
         },
         {
           "name": "O(n^2)",
@@ -4023,10 +4027,11 @@
       "space_complexities": [
         {
           "name": "O(1)",
-          "count": 6
+          "count": 7
         }
       ],
       "submission_dates": [
+        "2026-12-24",
         "2026-12-15",
         "2026-12-14",
         "2026-12-07",
@@ -4034,6 +4039,16 @@
         "2026-12-04"
       ],
       "recent_problems": [
+        {
+          "id": "gfg-reverse-an-array",
+          "title": "Reverse Array",
+          "display_subtitle": null,
+          "marks": 2,
+          "accepted_solutions_count": 1,
+          "submission_date": "2026-12-24",
+          "time_complexity": "O(n)",
+          "space_complexity": "O(1)"
+        },
         {
           "id": "gfg-selection-sort",
           "title": "Selection Sort",
@@ -4083,16 +4098,6 @@
           "submission_date": "2026-12-05",
           "time_complexity": "O(n)",
           "space_complexity": "O(1)"
-        },
-        {
-          "id": "gfg-segregate-0s-and-1s5106",
-          "title": "Segregate 0s and 1s",
-          "display_subtitle": null,
-          "marks": 0,
-          "accepted_solutions_count": 5,
-          "submission_date": "2026-12-04",
-          "time_complexity": "O(n)",
-          "space_complexity": "O(1)"
         }
       ]
     },
@@ -4104,7 +4109,7 @@
         },
         {
           "platform": "GeeksforGeeks",
-          "solved": 6
+          "solved": 7
         }
       ],
       "monthly_trends": [
@@ -4123,8 +4128,8 @@
         {
           "period": "2026-12",
           "LeetCode": 5,
-          "GeeksforGeeks": 6,
-          "total": 11
+          "GeeksforGeeks": 7,
+          "total": 12
         }
       ],
       "weekly_trends": [
@@ -4161,8 +4166,8 @@
         {
           "period": "2026-W52",
           "LeetCode": 1,
-          "GeeksforGeeks": 0,
-          "total": 1
+          "GeeksforGeeks": 1,
+          "total": 2
         }
       ],
       "difficulty_comparison": [
@@ -4187,22 +4192,22 @@
         {
           "difficulty": "Unknown",
           "LeetCode": 0,
-          "GeeksforGeeks": 6,
-          "total": 6
+          "GeeksforGeeks": 7,
+          "total": 7
         }
       ],
       "topic_progress": [
         {
           "topic": "Arrays",
           "LeetCode": 8,
-          "GeeksforGeeks": 4,
-          "total": 12
+          "GeeksforGeeks": 5,
+          "total": 13
         },
         {
           "topic": "Two Pointers",
           "LeetCode": 5,
-          "GeeksforGeeks": 5,
-          "total": 10
+          "GeeksforGeeks": 6,
+          "total": 11
         },
         {
           "topic": "Strings",
@@ -4251,8 +4256,8 @@
         {
           "language": "Python",
           "LeetCode": 10,
-          "GeeksforGeeks": 6,
-          "total": 16
+          "GeeksforGeeks": 7,
+          "total": 17
         }
       ]
     }
@@ -4316,6 +4321,64 @@
       "metadata_warnings": [],
       "shared_platforms": [
         "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "gfg-reverse-an-array",
+      "platform": "GeeksforGeeks",
+      "problem_id": "reverse-an-array",
+      "slug": "reverse-an-array",
+      "title": "Reverse Array",
+      "display_subtitle": null,
+      "concept_key": "reverse array",
+      "difficulty": "Unknown",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-24",
+      "submitted_at": "2026-12-24 20:10:19",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/reverse-an-array/1?utm_source=chatgpt.com",
+      "solution_path": "Reverse Array.md",
+      "solution_files": [
+        "Reverse Array.md"
+      ],
+      "readme_path": "Reverse Array.md",
+      "topics": [
+        "Two Pointers",
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": 2,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-24 20:10:19",
+          "date": "2026-12-24",
+          "status": "Correct",
+          "marks": 2,
+          "source": "verified_submission",
+          "code_length": 174
+        }
+      ],
+      "code_preview": "class Solution:\n    def reverseArray(self, arr):\n        i=0\n        j=len(arr)-1\n        while i<j:\n            arr[i],arr[j]=arr[j],arr[i]\n            i+=1\n            j-=1",
+      "metadata_warnings": [
+        "Missing difficulty metadata"
+      ],
+      "shared_platforms": [
+        "GeeksforGeeks"
       ],
       "is_cross_platform_duplicate": false
     },
