@@ -157,21 +157,35 @@ def load_or_fetch_gfg_profile(
     year: Optional[int] = None,
 ) -> Optional[Dict[str, Any]]:
     """Fetch live GFG profile data and persist cache; fall back cleanly to cache if offline."""
+    existing_cached: Optional[Dict[str, Any]] = None
+    if cache_path.is_file():
+        try:
+            existing_cached = json.loads(cache_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            existing_cached = None
+
     if fetch_live:
         try:
             profile = fetch_gfg_profile(handle=handle, year=year)
+            if existing_cached:
+                old_cmp = json.loads(json.dumps(existing_cached))
+                new_cmp = json.loads(json.dumps(profile))
+                old_cmp.pop("fetched_at", None)
+                old_cmp.pop("source_status", None)
+                new_cmp.pop("fetched_at", None)
+                new_cmp.pop("source_status", None)
+                if old_cmp == new_cmp and existing_cached.get("fetched_at"):
+                    profile["fetched_at"] = existing_cached["fetched_at"]
+                    return profile
+
             cache_path.parent.mkdir(parents=True, exist_ok=True)
             cache_path.write_text(json.dumps(profile, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             return profile
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError, ValueError):
             pass
 
-    if cache_path.is_file():
-        try:
-            cached = json.loads(cache_path.read_text(encoding="utf-8"))
-            cached["source_status"] = "cached"
-            return cached
-        except (OSError, json.JSONDecodeError):
-            return None
+    if existing_cached:
+        existing_cached["source_status"] = "cached"
+        return existing_cached
 
     return None
