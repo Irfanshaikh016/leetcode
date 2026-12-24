@@ -1,0 +1,588 @@
+"""Main DSA repository scanner, deduplicator, statistics engine, and JSON generator."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+import sys
+from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from git_history import load_git_history  # noqa: E402
+from parsers import (  # noqa: E402
+    is_gfg_markdown_file,
+    is_leetcode_folder,
+    parse_gfg_markdown,
+    parse_leetcode_folder,
+)
+from svg_generator import generate_summary_svg  # noqa: E402
+from validator import validate_dataset  # noqa: E402
+
+
+REPO_OWNER = "Irfanshaikh016"
+REPO_NAME = "leetcode"
+REPO_URL = f"https://github.com/{REPO_OWNER}/{REPO_NAME}"
+PROFILE_URL = f"https://github.com/{REPO_OWNER}"
+
+
+def merge_duplicate_records(records: List[Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], int]:
+    """Deduplicate records sharing (platform, problem_id) while preserving multiple submissions."""
+    grouped: Dict[Tuple[str, str], List[Dict[str, Any]]] = defaultdict(list)
+    for rec in records:
+        key = (rec["platform"], str(rec["problem_id"]).lower())
+        grouped[key].append(rec)
+
+    deduped: List[Dict[str, Any]] = []
+    duplicate_records_merged = 0
+
+    for _, group in grouped.items():
+        if len(group) == 1:
+            deduped.append(group[0])
+            continue
+
+        duplicate_records_merged += len(group) - 1
+        primary = dict(group[0])
+        merged_subs = list(primary.get("submissions", []))
+        merged_files = list(primary.get("solution_files", []))
+        merged_langs = list(primary.get("languages", []))
+        merged_warnings = list(primary.get("metadata_warnings", []))
+
+        for extra in group[1:]:
+            for s in extra.get("submissions", []):
+                merged_subs.append(s)
+            for f in extra.get("solution_files", []):
+                if f not in merged_files:
+                    merged_files.append(f)
+            for lang in extra.get("languages", []):
+                if lang not in merged_langs:
+                    merged_langs.append(lang)
+            for w in extra.get("metadata_warnings", []):
+                if w not in merged_warnings:
+                    merged_warnings.append(w)
+            if primary.get("difficulty") == "Unknown" and extra.get("difficulty") != "Unknown":
+                primary["difficulty"] = extra["difficulty"]
+            if not primary.get("question_url") and extra.get("question_url"):
+                primary["question_url"] = extra["question_url"]
+
+        primary["submissions"] = merged_subs
+        primary["solution_files"] = merged_files
+        primary["languages"] = merged_langs
+        primary["metadata_warnings"] = merged_warnings
+        primary["total_submissions"] = len(merged_subs)
+        primary["accepted_solutions_count"] = sum(
+            1 for s in merged_subs if str(s.get("status", "")).lower() in {"correct", "accepted", "passed"}
+        )
+        deduped.append(primary)
+
+    return deduped, duplicate_records_merged
+
+
+def annotate_unique_concepts(records: List[Dict[str, Any]]) -> Tuple[int, List[Dict[str, Any]]]:
+    """Identify verified cross-platform matching concepts without merging platform records."""
+    by_concept: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    for rec in records:
+        if rec["status"] == "Incomplete":
+            continue
+        key = rec.get("concept_key") or rec["id"]
+        by_concept[key].append(rec)
+
+    cross_platform_concepts: List[Dict[str, Any]] = []
+    for key, group in by_concept.items():
+        platforms = sorted({r["platform"] for r in group})
+        if len(platforms) > 1:
+            cross_platform_concepts.append(
+                {
+                    "concept_key": key,
+                    "title": group[0]["title"],
+                    "platforms": platforms,
+                    "record_ids": [r["id"] for r in group],
+                }
+            )
+        for r in group:
+            r["shared_platforms"] = platforms
+            r["is_cross_platform_duplicate"] = len(platforms) > 1
+
+    for rec in records:
+        rec.setdefault("shared_platforms", [rec["platform"]])
+        rec.setdefault("is_cross_platform_duplicate", False)
+
+    return len(by_concept), cross_platform_concepts
+
+
+def compute_streaks(active_dates: List[str], reference_date: date) -> Tuple[int, int]:
+    """Compute (current_streak, longest_streak) from sorted unique YYYY-MM-DD dates."""
+    if not active_dates:
+        return 0, 0
+
+    parsed = sorted({date.fromisoformat(d) for d in active_dates})
+    date_set = set(parsed)
+
+    # Longest streak
+    longest = 0
+    run = 0
+    prev: Optional[date] = None
+    for d in parsed:
+        if prev is not None and (d - prev).days == 1:
+            run += 1
+        else:
+            run = 1
+        longest = max(longest, run)
+        prev = d
+
+    # Current streak: active today or yesterday continuing backwards
+    current = 0
+    cursor = reference_date
+    if cursor not in date_set:
+        yesterday = reference_date - timedelta(days=1)
+        if yesterday in date_set:
+            cursor = yesterday
+        else:
+            return 0, longest
+
+    while cursor in date_set:
+        current += 1
+        cursor -= timedelta(days=1)
+
+    return current, longest
+
+
+def build_heatmap(records: List[Dict[str, Any]], reference_date: date) -> Dict[str, Any]:
+    """Build 52-week contribution heatmap separating verified submissions, git commits, and unknown dates."""
+    start_date = reference_date - timedelta(days=364)
+    # Align grid start to Sunday (like GitHub) while keeping 52+ weeks
+    days_since_sunday = (start_date.weekday() + 1) % 7
+    grid_start = start_date - timedelta(days=days_since_sunday)
+
+    verified_daily: Dict[str, Dict[str, Any]] = defaultdict(lambda: {"count": 0, "problems": []})
+    commit_daily: Dict[str, Dict[str, Any]] = defaultdict(lambda: {"count": 0, "problems": []})
+    combined_daily: Dict[str, Dict[str, Any]] = defaultdict(
+        lambda: {"count": 0, "verified_count": 0, "commit_count": 0, "problems": []}
+    )
+    unknown_date_records: List[str] = []
+
+    for rec in records:
+        if rec["activity_date_source"] == "unknown" or not rec.get("submission_date"):
+            unknown_date_records.append(rec["id"])
+            continue
+
+        subs = rec.get("submissions") or []
+        if subs:
+            for sub in subs:
+                d = sub.get("date")
+                if not d:
+                    continue
+                src = sub.get("source")
+                label = f"{rec['title']} ({rec['platform']})"
+                if src == "verified_submission":
+                    verified_daily[d]["count"] += 1
+                    if label not in verified_daily[d]["problems"]:
+                        verified_daily[d]["problems"].append(label)
+                    combined_daily[d]["verified_count"] += 1
+                else:
+                    commit_daily[d]["count"] += 1
+                    if label not in commit_daily[d]["problems"]:
+                        commit_daily[d]["problems"].append(label)
+                    combined_daily[d]["commit_count"] += 1
+                combined_daily[d]["count"] += 1
+                if label not in combined_daily[d]["problems"]:
+                    combined_daily[d]["problems"].append(label)
+        else:
+            d = rec["submission_date"]
+            label = f"{rec['title']} ({rec['platform']})"
+            if rec["activity_date_source"] == "verified_submission":
+                verified_daily[d]["count"] += 1
+                verified_daily[d]["problems"].append(label)
+                combined_daily[d]["verified_count"] += 1
+            else:
+                commit_daily[d]["count"] += 1
+                commit_daily[d]["problems"].append(label)
+                combined_daily[d]["commit_count"] += 1
+            combined_daily[d]["count"] += 1
+            combined_daily[d]["problems"].append(label)
+
+    days_list: List[Dict[str, Any]] = []
+    cursor = grid_start
+    while cursor <= reference_date:
+        d_str = cursor.isoformat()
+        comb = combined_daily.get(d_str, {"count": 0, "verified_count": 0, "commit_count": 0, "problems": []})
+        ver = verified_daily.get(d_str, {"count": 0, "problems": []})
+        com = commit_daily.get(d_str, {"count": 0, "problems": []})
+        days_list.append(
+            {
+                "date": d_str,
+                "weekday": (cursor.weekday() + 1) % 7,  # 0=Sun .. 6=Sat
+                "combined_count": comb["count"],
+                "verified_count": ver["count"],
+                "commit_count": com["count"],
+                "problems": comb["problems"],
+                "verified_problems": ver["problems"],
+                "commit_problems": com["problems"],
+            }
+        )
+        cursor += timedelta(days=1)
+
+    combined_dates = sorted(combined_daily.keys())
+    verified_dates = sorted(verified_daily.keys())
+    commit_dates = sorted(commit_daily.keys())
+
+    comb_curr, comb_long = compute_streaks(combined_dates, reference_date)
+    ver_curr, ver_long = compute_streaks(verified_dates, reference_date)
+    com_curr, com_long = compute_streaks(commit_dates, reference_date)
+
+    return {
+        "start_date": grid_start.isoformat(),
+        "end_date": reference_date.isoformat(),
+        "total_days_in_grid": len(days_list),
+        "days": days_list,
+        "unknown_date_count": len(unknown_date_records),
+        "unknown_date_ids": unknown_date_records,
+        "metrics": {
+            "combined": {
+                "active_days": len(combined_dates),
+                "total_events": sum(v["count"] for v in combined_daily.values()),
+                "current_streak": comb_curr,
+                "longest_streak": comb_long,
+            },
+            "verified_submissions": {
+                "active_days": len(verified_dates),
+                "total_events": sum(v["count"] for v in verified_daily.values()),
+                "current_streak": ver_curr,
+                "longest_streak": ver_long,
+            },
+            "git_commits": {
+                "active_days": len(commit_dates),
+                "total_events": sum(v["count"] for v in commit_daily.values()),
+                "current_streak": com_curr,
+                "longest_streak": com_long,
+            },
+        },
+    }
+
+
+def build_analytics(records: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Compute platform-specific and combined analytics distributions."""
+    lc_records = [r for r in records if r["platform"] == "LeetCode" and r["status"] != "Incomplete"]
+    gfg_records = [r for r in records if r["platform"] == "GeeksforGeeks" and r["status"] != "Incomplete"]
+
+    def count_languages(recs: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        counter: Counter[str] = Counter()
+        for r in recs:
+            langs = r.get("languages") or ([r["language"]] if r.get("language") else ["Unknown"])
+            for lang in langs:
+                counter[lang] += 1
+        return [{"name": k, "count": v} for k, v in counter.most_common()]
+
+    def count_topics(recs: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        counter: Counter[str] = Counter()
+        for r in recs:
+            topics = r.get("topics") or ["Unclassified"]
+            for t in topics:
+                counter[t] += 1
+        return [{"name": k, "count": v} for k, v in counter.most_common()]
+
+    # Monthly & weekly trends
+    monthly_map: Dict[str, Dict[str, int]] = defaultdict(lambda: {"LeetCode": 0, "GeeksforGeeks": 0, "total": 0})
+    weekly_map: Dict[str, Dict[str, int]] = defaultdict(lambda: {"LeetCode": 0, "GeeksforGeeks": 0, "total": 0})
+
+    for r in records:
+        if r["status"] == "Incomplete" or not r.get("submission_date"):
+            continue
+        d = date.fromisoformat(r["submission_date"])
+        month_key = d.strftime("%Y-%m")
+        iso_year, iso_week, _ = d.isocalendar()
+        week_key = f"{iso_year}-W{iso_week:02d}"
+        monthly_map[month_key][r["platform"]] += 1
+        monthly_map[month_key]["total"] += 1
+        weekly_map[week_key][r["platform"]] += 1
+        weekly_map[week_key]["total"] += 1
+
+    monthly_trends = [{"period": k, **monthly_map[k]} for k in sorted(monthly_map.keys())]
+    weekly_trends = [{"period": k, **weekly_map[k]} for k in sorted(weekly_map.keys())]
+
+    # GFG specific metrics
+    gfg_marks = sum(r["marks"] for r in gfg_records if isinstance(r.get("marks"), (int, float)))
+    gfg_accepted_solutions = sum(r.get("accepted_solutions_count", 0) for r in gfg_records)
+    gfg_multi_solution = [
+        {"title": r["title"], "accepted_solutions": r["accepted_solutions_count"], "marks": r["marks"]}
+        for r in gfg_records
+        if r.get("accepted_solutions_count", 0) > 1
+    ]
+    tc_counter = Counter(r.get("time_complexity") or "Unknown" for r in gfg_records)
+    sc_counter = Counter(r.get("space_complexity") or "Unknown" for r in gfg_records)
+
+    # Difficulty comparison by platform
+    diff_comparison = []
+    for diff in ("Easy", "Medium", "Hard", "Unknown"):
+        lc_c = sum(1 for r in lc_records if r["difficulty"] == diff)
+        gfg_c = sum(1 for r in gfg_records if r["difficulty"] == diff)
+        diff_comparison.append(
+            {
+                "difficulty": diff,
+                "LeetCode": lc_c,
+                "GeeksforGeeks": gfg_c,
+                "total": lc_c + gfg_c,
+            }
+        )
+
+    # Topic-wise progress across platforms
+    topic_map: Dict[str, Dict[str, int]] = defaultdict(lambda: {"LeetCode": 0, "GeeksforGeeks": 0, "total": 0})
+    for r in records:
+        if r["status"] == "Incomplete":
+            continue
+        topics = r.get("topics") or ["Unclassified"]
+        for t in topics:
+            topic_map[t][r["platform"]] += 1
+            topic_map[t]["total"] += 1
+    topic_progress = [
+        {"topic": k, **topic_map[k]}
+        for k in sorted(topic_map.keys(), key=lambda x: (-topic_map[x]["total"], x))
+    ]
+
+    # Language-wise progress across platforms
+    lang_map: Dict[str, Dict[str, int]] = defaultdict(lambda: {"LeetCode": 0, "GeeksforGeeks": 0, "total": 0})
+    for r in records:
+        if r["status"] == "Incomplete":
+            continue
+        langs = r.get("languages") or [r.get("language") or "Unknown"]
+        for l_name in langs:
+            lang_map[l_name][r["platform"]] += 1
+            lang_map[l_name]["total"] += 1
+    language_progress = [
+        {"language": k, **lang_map[k]}
+        for k in sorted(lang_map.keys(), key=lambda x: (-lang_map[x]["total"], x))
+    ]
+
+    recent_lc = sorted(
+        lc_records,
+        key=lambda r: r.get("submitted_at") or "",
+        reverse=True,
+    )[:6]
+
+    recent_gfg = sorted(
+        gfg_records,
+        key=lambda r: r.get("submitted_at") or "",
+        reverse=True,
+    )[:6]
+
+    return {
+        "leetcode": {
+            "total_solved": len(lc_records),
+            "difficulty": {
+                "Easy": sum(1 for r in lc_records if r["difficulty"] == "Easy"),
+                "Medium": sum(1 for r in lc_records if r["difficulty"] == "Medium"),
+                "Hard": sum(1 for r in lc_records if r["difficulty"] == "Hard"),
+                "Unknown": sum(1 for r in lc_records if r["difficulty"] == "Unknown"),
+            },
+            "languages": count_languages(lc_records),
+            "topics": count_topics(lc_records),
+            "recent_problems": [
+                {
+                    "id": r["id"],
+                    "problem_id": r["problem_id"],
+                    "title": r["title"],
+                    "difficulty": r["difficulty"],
+                    "language": r["language"],
+                    "submission_date": r["submission_date"],
+                    "activity_date_source": r["activity_date_source"],
+                    "runtime": r.get("runtime"),
+                    "memory": r.get("memory"),
+                }
+                for r in recent_lc
+            ],
+            "total_commits_tracked": sum(r.get("total_submissions", 0) for r in lc_records),
+        },
+        "geeksforgeeks": {
+            "total_solved": len(gfg_records),
+            "accepted_solutions": gfg_accepted_solutions,
+            "marks_earned": int(gfg_marks) if float(gfg_marks).is_integer() else gfg_marks,
+            "multiple_accepted_problems": gfg_multi_solution,
+            "languages": count_languages(gfg_records),
+            "time_complexities": [{"name": k, "count": v} for k, v in tc_counter.most_common()],
+            "space_complexities": [{"name": k, "count": v} for k, v in sc_counter.most_common()],
+            "submission_dates": sorted({r["submission_date"] for r in gfg_records if r.get("submission_date")}, reverse=True),
+            "recent_problems": [
+                {
+                    "id": r["id"],
+                    "title": r["title"],
+                    "display_subtitle": r.get("display_subtitle"),
+                    "marks": r["marks"],
+                    "accepted_solutions_count": r["accepted_solutions_count"],
+                    "submission_date": r["submission_date"],
+                    "time_complexity": r["time_complexity"],
+                    "space_complexity": r["space_complexity"],
+                }
+                for r in recent_gfg
+            ],
+        },
+        "combined": {
+            "platform_comparison": [
+                {"platform": "LeetCode", "solved": len(lc_records)},
+                {"platform": "GeeksforGeeks", "solved": len(gfg_records)},
+            ],
+            "monthly_trends": monthly_trends,
+            "weekly_trends": weekly_trends,
+            "difficulty_comparison": diff_comparison,
+            "topic_progress": topic_progress,
+            "language_progress": language_progress,
+        },
+    }
+
+
+def scan_repository(
+    repo_root: Path,
+    reference_date: Optional[date] = None,
+) -> Dict[str, Any]:
+    """Scan repository root for LeetCode folders and GFG root Markdown files and build unified dataset."""
+    if reference_date is None:
+        reference_date = datetime.now(timezone.utc).date()
+
+    file_commits = load_git_history(repo_root)
+    raw_records: List[Dict[str, Any]] = []
+
+    for entry in sorted(repo_root.iterdir(), key=lambda p: p.name.lower()):
+        if is_leetcode_folder(entry):
+            raw_records.append(parse_leetcode_folder(entry, file_commits))
+        elif is_gfg_markdown_file(entry):
+            raw_records.append(parse_gfg_markdown(entry, file_commits))
+
+    records, duplicates_merged = merge_duplicate_records(raw_records)
+    unique_concepts_count, cross_platform_matches = annotate_unique_concepts(records)
+
+    # Sort newest activity first, then title
+    records.sort(
+        key=lambda r: (r.get("submitted_at") or "", r["platform"], r["title"].lower()),
+        reverse=True,
+    )
+
+    solved_records = [r for r in records if r["status"] != "Incomplete"]
+    lc_solved = sum(1 for r in solved_records if r["platform"] == "LeetCode")
+    gfg_solved = sum(1 for r in solved_records if r["platform"] == "GeeksforGeeks")
+    total_platform_solved = lc_solved + gfg_solved
+    total_submissions_tracked = sum(r.get("total_submissions", 0) for r in records)
+
+    heatmap = build_heatmap(records, reference_date)
+    combined_metrics = heatmap["metrics"]["combined"]
+
+    # Difficulty distribution across tracked problems (no invented platform totals!)
+    difficulty_distribution: List[Dict[str, Any]] = []
+    for diff in ("Easy", "Medium", "Hard", "Unknown"):
+        solved_c = sum(1 for r in solved_records if r["difficulty"] == diff)
+        pct = round((solved_c / total_platform_solved) * 100, 1) if total_platform_solved > 0 else 0.0
+        difficulty_distribution.append(
+            {
+                "difficulty": diff,
+                "solved": solved_c,
+                "platform_total": None,  # Platform totals unavailable offline; never invented
+                "share_percentage": pct,
+                "leetcode_solved": sum(1 for r in solved_records if r["platform"] == "LeetCode" and r["difficulty"] == diff),
+                "gfg_solved": sum(1 for r in solved_records if r["platform"] == "GeeksforGeeks" and r["difficulty"] == diff),
+            }
+        )
+
+    analytics = build_analytics(records)
+
+    dataset: Dict[str, Any] = {
+        "metadata": {
+            "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "github_username": REPO_OWNER,
+            "display_name": "Irfan_Shaikh016",
+            "github_profile_url": PROFILE_URL,
+            "repository_url": REPO_URL,
+            "repository_name": REPO_NAME,
+            "default_branch": "main",
+            "schema_version": "1.0.0",
+            "duplicates_merged": duplicates_merged,
+            "incomplete_records_count": sum(1 for r in records if r["status"] == "Incomplete"),
+        },
+        "summary": {
+            "total_platform_solved": total_platform_solved,
+            "total_unique_concepts": unique_concepts_count,
+            "leetcode_solved": lc_solved,
+            "gfg_solved": gfg_solved,
+            "current_streak": combined_metrics["current_streak"],
+            "longest_streak": combined_metrics["longest_streak"],
+            "total_active_days": combined_metrics["active_days"],
+            "total_submissions_tracked": total_submissions_tracked,
+            "gfg_marks_earned": analytics["geeksforgeeks"]["marks_earned"],
+            "cross_platform_matches": cross_platform_concepts_summary(cross_platform_matches),
+        },
+        "difficulty_distribution": difficulty_distribution,
+        "heatmap": heatmap,
+        "analytics": analytics,
+        "problems": records,
+    }
+
+    warnings = validate_dataset(dataset)
+    dataset["metadata"]["validation_warnings"] = warnings
+    return dataset
+
+
+def cross_platform_concepts_summary(matches: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    return matches
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Scan DSA repository and generate unified dashboard JSON.")
+    parser.add_argument(
+        "--repo-root",
+        type=Path,
+        default=Path(__file__).resolve().parents[2],
+        help="Path to the repository root",
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=Path(__file__).resolve().parents[1] / "data" / "dsa-data.json",
+        help="Path to output JSON file",
+    )
+    parser.add_argument(
+        "--public-output",
+        type=Path,
+        default=Path(__file__).resolve().parents[1] / "frontend" / "public" / "data" / "dsa-data.json",
+        help="Optional mirror path inside frontend/public/data for Vite static serving",
+    )
+    parser.add_argument(
+        "--reference-date",
+        type=str,
+        default=None,
+        help="Optional YYYY-MM-DD reference date for deterministic streak/heatmap calculation",
+    )
+    args = parser.parse_args()
+
+    ref_date = date.fromisoformat(args.reference_date) if args.reference_date else None
+    dataset = scan_repository(args.repo_root.resolve(), reference_date=ref_date)
+
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    serialized = json.dumps(dataset, indent=2, ensure_ascii=False) + "\n"
+    args.output.write_text(serialized, encoding="utf-8")
+
+    if args.public_output:
+        args.public_output.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(args.output, args.public_output)
+
+    svg_content = generate_summary_svg(dataset)
+    svg_output = args.output.parent / "dsa-summary.svg"
+    svg_output.write_text(svg_content, encoding="utf-8")
+    if args.public_output:
+        svg_public = args.public_output.parent / "dsa-summary.svg"
+        shutil.copyfile(svg_output, svg_public)
+
+    print(
+        f"Scanned {len(dataset['problems'])} problems "
+        f"(LeetCode={dataset['summary']['leetcode_solved']}, "
+        f"GFG={dataset['summary']['gfg_solved']}, "
+        f"Unique={dataset['summary']['total_unique_concepts']}). "
+        f"Wrote {args.output}"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unified DSA Progress Dashboard Dataset",
+  "type": "object",
+  "required": ["metadata", "summary", "difficulty_distribution", "heatmap", "analytics", "problems"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["generated_at", "github_username", "repository_url", "schema_version"]
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "total_platform_solved",
+        "total_unique_concepts",
+        "leetcode_solved",
+        "gfg_solved",
+        "current_streak",
+        "longest_streak",
+        "total_active_days",
+        "total_submissions_tracked"
+      ]
+    },
+    "difficulty_distribution": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["difficulty", "solved", "platform_total", "share_percentage"]
+      }
+    },
+    "heatmap": {
+      "type": "object",
+      "required": ["start_date", "end_date", "days", "unknown_date_count", "metrics"]
+    },
+    "analytics": {
+      "type": "object",
+      "required": ["leetcode", "geeksforgeeks", "combined"]
+    },
+    "problems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "platform",
+          "problem_id",
+          "title",
+          "difficulty",
+          "language",
+          "status",
+          "submission_date",
+          "activity_date_source",
+          "solution_path",
+          "topics"
+        ]
+      }
+    }
+  }
+}

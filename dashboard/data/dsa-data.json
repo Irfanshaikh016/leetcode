@@ -1,0 +1,5283 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-24T13:56:48+00:00",
+    "github_username": "Irfanshaikh016",
+    "display_name": "Irfan_Shaikh016",
+    "github_profile_url": "https://github.com/Irfanshaikh016",
+    "repository_url": "https://github.com/Irfanshaikh016/leetcode",
+    "repository_name": "leetcode",
+    "default_branch": "main",
+    "schema_version": "1.0.0",
+    "duplicates_merged": 0,
+    "incomplete_records_count": 0,
+    "validation_warnings": [
+      "gfg-selection-sort: Missing difficulty metadata",
+      "gfg-container-with-most-water0535: Missing difficulty metadata",
+      "gfg-find-triplets-with-zero-sum: Missing difficulty metadata",
+      "gfg-string-palindromic-ignoring-spaces4723: Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'",
+      "gfg-string-palindromic-ignoring-spaces4723: Missing difficulty metadata",
+      "gfg-check-palindrome--141628: Missing difficulty metadata",
+      "gfg-segregate-0s-and-1s5106: Missing difficulty metadata"
+    ]
+  },
+  "summary": {
+    "total_platform_solved": 15,
+    "total_unique_concepts": 14,
+    "leetcode_solved": 9,
+    "gfg_solved": 6,
+    "current_streak": 0,
+    "longest_streak": 3,
+    "total_active_days": 9,
+    "total_submissions_tracked": 28,
+    "gfg_marks_earned": 13,
+    "cross_platform_matches": [
+      {
+        "concept_key": "container with most water",
+        "title": "Container With Most Water",
+        "platforms": [
+          "GeeksforGeeks",
+          "LeetCode"
+        ],
+        "record_ids": [
+          "leetcode-11",
+          "gfg-container-with-most-water0535"
+        ]
+      }
+    ]
+  },
+  "difficulty_distribution": [
+    {
+      "difficulty": "Easy",
+      "solved": 6,
+      "platform_total": null,
+      "share_percentage": 40.0,
+      "leetcode_solved": 6,
+      "gfg_solved": 0
+    },
+    {
+      "difficulty": "Medium",
+      "solved": 3,
+      "platform_total": null,
+      "share_percentage": 20.0,
+      "leetcode_solved": 3,
+      "gfg_solved": 0
+    },
+    {
+      "difficulty": "Hard",
+      "solved": 0,
+      "platform_total": null,
+      "share_percentage": 0.0,
+      "leetcode_solved": 0,
+      "gfg_solved": 0
+    },
+    {
+      "difficulty": "Unknown",
+      "solved": 6,
+      "platform_total": null,
+      "share_percentage": 40.0,
+      "leetcode_solved": 0,
+      "gfg_solved": 6
+    }
+  ],
+  "heatmap": {
+    "start_date": "2025-12-21",
+    "end_date": "2026-12-24",
+    "total_days_in_grid": 369,
+    "days": [
+      {
+        "date": "2025-12-21",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-22",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-23",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-24",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-25",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-26",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-27",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-28",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-29",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-30",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2025-12-31",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-01",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-02",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-03",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-04",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-05",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-06",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-07",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-08",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-09",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-10",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-11",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-12",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-13",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-14",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-15",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-16",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-17",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-18",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-19",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-20",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-21",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-22",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-23",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-24",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-25",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-26",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-27",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-28",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-29",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-30",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-01-31",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-01",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-02",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-03",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-04",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-05",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-06",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-07",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-08",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-09",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-10",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-11",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-12",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-13",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-14",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-15",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-16",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-17",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-18",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-19",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-20",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-21",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-22",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-23",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-24",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-25",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-26",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-27",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-02-28",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-01",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-02",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-03",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-04",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-05",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-06",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-07",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-08",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-09",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-10",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-11",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-12",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-13",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-14",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-15",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-16",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-17",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-18",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-19",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-20",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-21",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-22",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-23",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-24",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-25",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-26",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-27",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-28",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-29",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-30",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-03-31",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-01",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-02",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-03",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-04",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-05",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-06",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-07",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-08",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-09",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-10",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-11",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-12",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-13",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-14",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-15",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-16",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-17",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-18",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-19",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-20",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-21",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-22",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-23",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-24",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-25",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-26",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-27",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-28",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-29",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-04-30",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-01",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-02",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-03",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-04",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-05",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-06",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-07",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-08",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-09",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-10",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-11",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-12",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-13",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-14",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-15",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-16",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-17",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-18",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-19",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-20",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-21",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-22",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-23",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-24",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-25",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-26",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-27",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-28",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-29",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-30",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-05-31",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-01",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-02",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-03",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-04",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-05",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-06",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-07",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-08",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-09",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-10",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-11",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-12",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-13",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-14",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-15",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-16",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-17",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-18",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-19",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-20",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-21",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-22",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-23",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-24",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-25",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-26",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-27",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-28",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-29",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-06-30",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-01",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-02",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-03",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-04",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-05",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-06",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-07",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-08",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-09",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-10",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-11",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-12",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-13",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-14",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-15",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-16",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-17",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-18",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-19",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-20",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-21",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-22",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-23",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-24",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-25",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-26",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-27",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-28",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-29",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-30",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-07-31",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-01",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-02",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-03",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-04",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-05",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-06",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-07",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-08",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-09",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-10",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-11",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-12",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-13",
+        "weekday": 4,
+        "combined_count": 1,
+        "verified_count": 0,
+        "commit_count": 1,
+        "problems": [
+          "Two Sum (LeetCode)"
+        ],
+        "verified_problems": [],
+        "commit_problems": [
+          "Two Sum (LeetCode)"
+        ]
+      },
+      {
+        "date": "2026-08-14",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-15",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-16",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-17",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-18",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-19",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-20",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-21",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-22",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-23",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-24",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-25",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-26",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-27",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-28",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-29",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-30",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-08-31",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-01",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-02",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-03",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-04",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-05",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-06",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-07",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-08",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-09",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-10",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-11",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-12",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-13",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-14",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-15",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-16",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-17",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-18",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-19",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-20",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-21",
+        "weekday": 1,
+        "combined_count": 1,
+        "verified_count": 0,
+        "commit_count": 1,
+        "problems": [
+          "Concatenation of Array (LeetCode)"
+        ],
+        "verified_problems": [],
+        "commit_problems": [
+          "Concatenation of Array (LeetCode)"
+        ]
+      },
+      {
+        "date": "2026-09-22",
+        "weekday": 2,
+        "combined_count": 2,
+        "verified_count": 0,
+        "commit_count": 2,
+        "problems": [
+          "Number of Steps to Reduce a Number to Zero (LeetCode)",
+          "Fizz Buzz (LeetCode)"
+        ],
+        "verified_problems": [],
+        "commit_problems": [
+          "Number of Steps to Reduce a Number to Zero (LeetCode)",
+          "Fizz Buzz (LeetCode)"
+        ]
+      },
+      {
+        "date": "2026-09-23",
+        "weekday": 3,
+        "combined_count": 1,
+        "verified_count": 0,
+        "commit_count": 1,
+        "problems": [
+          "Richest Customer Wealth (LeetCode)"
+        ],
+        "verified_problems": [],
+        "commit_problems": [
+          "Richest Customer Wealth (LeetCode)"
+        ]
+      },
+      {
+        "date": "2026-09-24",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-25",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-26",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-27",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-28",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-29",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-09-30",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-01",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-02",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-03",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-04",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-05",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-06",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-07",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-08",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-09",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-10",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-11",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-12",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-13",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-14",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-15",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-16",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-17",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-18",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-19",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-20",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-21",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-22",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-23",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-24",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-25",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-26",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-27",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-28",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-29",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-30",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-10-31",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-01",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-02",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-03",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-04",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-05",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-06",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-07",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-08",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-09",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-10",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-11",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-12",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-13",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-14",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-15",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-16",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-17",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-18",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-19",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-20",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-21",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-22",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-23",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-24",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-25",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-26",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-27",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-28",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-29",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-11-30",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-01",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-02",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-03",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-04",
+        "weekday": 5,
+        "combined_count": 7,
+        "verified_count": 5,
+        "commit_count": 2,
+        "problems": [
+          "Two Sum II - Input Array Is Sorted (LeetCode)",
+          "Segregate 0s and 1s (GeeksforGeeks)"
+        ],
+        "verified_problems": [
+          "Segregate 0s and 1s (GeeksforGeeks)"
+        ],
+        "commit_problems": [
+          "Two Sum II - Input Array Is Sorted (LeetCode)"
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "weekday": 6,
+        "combined_count": 5,
+        "verified_count": 4,
+        "commit_count": 1,
+        "problems": [
+          "Valid Palindrome (LeetCode)",
+          "Easy (GeeksforGeeks)",
+          "Check Palindrome Ignoring Case (GeeksforGeeks)"
+        ],
+        "verified_problems": [
+          "Easy (GeeksforGeeks)",
+          "Check Palindrome Ignoring Case (GeeksforGeeks)"
+        ],
+        "commit_problems": [
+          "Valid Palindrome (LeetCode)"
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-07",
+        "weekday": 1,
+        "combined_count": 5,
+        "verified_count": 4,
+        "commit_count": 1,
+        "problems": [
+          "3Sum (LeetCode)",
+          "Check Triplet With 0 Sum (GeeksforGeeks)"
+        ],
+        "verified_problems": [
+          "Check Triplet With 0 Sum (GeeksforGeeks)"
+        ],
+        "commit_problems": [
+          "3Sum (LeetCode)"
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-09",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-10",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-11",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-12",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-13",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-14",
+        "weekday": 1,
+        "combined_count": 3,
+        "verified_count": 2,
+        "commit_count": 1,
+        "problems": [
+          "Container With Most Water (LeetCode)",
+          "Container With Most Water (GeeksforGeeks)"
+        ],
+        "verified_problems": [
+          "Container With Most Water (GeeksforGeeks)"
+        ],
+        "commit_problems": [
+          "Container With Most Water (LeetCode)"
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "weekday": 2,
+        "combined_count": 3,
+        "verified_count": 3,
+        "commit_count": 0,
+        "problems": [
+          "Selection Sort (GeeksforGeeks)"
+        ],
+        "verified_problems": [
+          "Selection Sort (GeeksforGeeks)"
+        ],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-16",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-17",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-18",
+        "weekday": 5,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-19",
+        "weekday": 6,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-20",
+        "weekday": 0,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-21",
+        "weekday": 1,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-22",
+        "weekday": 2,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-23",
+        "weekday": 3,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      },
+      {
+        "date": "2026-12-24",
+        "weekday": 4,
+        "combined_count": 0,
+        "verified_count": 0,
+        "commit_count": 0,
+        "problems": [],
+        "verified_problems": [],
+        "commit_problems": []
+      }
+    ],
+    "unknown_date_count": 0,
+    "unknown_date_ids": [],
+    "metrics": {
+      "combined": {
+        "active_days": 9,
+        "total_events": 28,
+        "current_streak": 0,
+        "longest_streak": 3
+      },
+      "verified_submissions": {
+        "active_days": 5,
+        "total_events": 18,
+        "current_streak": 0,
+        "longest_streak": 2
+      },
+      "git_commits": {
+        "active_days": 8,
+        "total_events": 10,
+        "current_streak": 0,
+        "longest_streak": 3
+      }
+    }
+  },
+  "analytics": {
+    "leetcode": {
+      "total_solved": 9,
+      "difficulty": {
+        "Easy": 6,
+        "Medium": 3,
+        "Hard": 0,
+        "Unknown": 0
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "count": 9
+        }
+      ],
+      "topics": [
+        {
+          "name": "Arrays",
+          "count": 7
+        },
+        {
+          "name": "Two Pointers",
+          "count": 4
+        },
+        {
+          "name": "Sorting",
+          "count": 2
+        },
+        {
+          "name": "Strings",
+          "count": 2
+        },
+        {
+          "name": "Hashing",
+          "count": 2
+        },
+        {
+          "name": "Math",
+          "count": 2
+        },
+        {
+          "name": "Greedy",
+          "count": 1
+        },
+        {
+          "name": "Matrix",
+          "count": 1
+        }
+      ],
+      "recent_problems": [
+        {
+          "id": "leetcode-11",
+          "problem_id": "11",
+          "title": "Container With Most Water",
+          "difficulty": "Medium",
+          "language": "Python",
+          "submission_date": "2026-12-14",
+          "activity_date_source": "git_commit",
+          "runtime": "116 ms",
+          "memory": "20.6 MB"
+        },
+        {
+          "id": "leetcode-15",
+          "problem_id": "15",
+          "title": "3Sum",
+          "difficulty": "Medium",
+          "language": "Python",
+          "submission_date": "2026-12-07",
+          "activity_date_source": "git_commit",
+          "runtime": "918 ms",
+          "memory": "18 MB"
+        },
+        {
+          "id": "leetcode-125",
+          "problem_id": "125",
+          "title": "Valid Palindrome",
+          "difficulty": "Easy",
+          "language": "Python",
+          "submission_date": "2026-12-05",
+          "activity_date_source": "git_commit",
+          "runtime": "13 ms",
+          "memory": "12.1 MB"
+        },
+        {
+          "id": "leetcode-167",
+          "problem_id": "167",
+          "title": "Two Sum II - Input Array Is Sorted",
+          "difficulty": "Medium",
+          "language": "Python",
+          "submission_date": "2026-12-04",
+          "activity_date_source": "git_commit",
+          "runtime": "10 ms",
+          "memory": "14.2 MB"
+        },
+        {
+          "id": "leetcode-1791",
+          "problem_id": "1791",
+          "title": "Richest Customer Wealth",
+          "difficulty": "Easy",
+          "language": "Python",
+          "submission_date": "2026-09-23",
+          "activity_date_source": "git_commit",
+          "runtime": "0 ms",
+          "memory": "12.4 MB"
+        },
+        {
+          "id": "leetcode-1444",
+          "problem_id": "1444",
+          "title": "Number of Steps to Reduce a Number to Zero",
+          "difficulty": "Easy",
+          "language": "Python",
+          "submission_date": "2026-09-22",
+          "activity_date_source": "git_commit",
+          "runtime": "0 ms",
+          "memory": "12.4 MB"
+        }
+      ],
+      "total_commits_tracked": 10
+    },
+    "geeksforgeeks": {
+      "total_solved": 6,
+      "accepted_solutions": 18,
+      "marks_earned": 13,
+      "multiple_accepted_problems": [
+        {
+          "title": "Selection Sort",
+          "accepted_solutions": 3,
+          "marks": 2
+        },
+        {
+          "title": "Container With Most Water",
+          "accepted_solutions": 2,
+          "marks": 4
+        },
+        {
+          "title": "Check Triplet With 0 Sum",
+          "accepted_solutions": 4,
+          "marks": 4
+        },
+        {
+          "title": "Check Palindrome Ignoring Case",
+          "accepted_solutions": 3,
+          "marks": 1
+        },
+        {
+          "title": "Segregate 0s and 1s",
+          "accepted_solutions": 5,
+          "marks": 0
+        }
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "count": 6
+        }
+      ],
+      "time_complexities": [
+        {
+          "name": "O(n)",
+          "count": 4
+        },
+        {
+          "name": "O(n^2)",
+          "count": 2
+        }
+      ],
+      "space_complexities": [
+        {
+          "name": "O(1)",
+          "count": 6
+        }
+      ],
+      "submission_dates": [
+        "2026-12-15",
+        "2026-12-14",
+        "2026-12-07",
+        "2026-12-05",
+        "2026-12-04"
+      ],
+      "recent_problems": [
+        {
+          "id": "gfg-selection-sort",
+          "title": "Selection Sort",
+          "display_subtitle": null,
+          "marks": 2,
+          "accepted_solutions_count": 3,
+          "submission_date": "2026-12-15",
+          "time_complexity": "O(n^2)",
+          "space_complexity": "O(1)"
+        },
+        {
+          "id": "gfg-container-with-most-water0535",
+          "title": "Container With Most Water",
+          "display_subtitle": null,
+          "marks": 4,
+          "accepted_solutions_count": 2,
+          "submission_date": "2026-12-14",
+          "time_complexity": "O(n)",
+          "space_complexity": "O(1)"
+        },
+        {
+          "id": "gfg-find-triplets-with-zero-sum",
+          "title": "Check Triplet With 0 Sum",
+          "display_subtitle": null,
+          "marks": 4,
+          "accepted_solutions_count": 4,
+          "submission_date": "2026-12-07",
+          "time_complexity": "O(n^2)",
+          "space_complexity": "O(1)"
+        },
+        {
+          "id": "gfg-string-palindromic-ignoring-spaces4723",
+          "title": "Easy",
+          "display_subtitle": "String Palindromic Ignoring Spaces",
+          "marks": 2,
+          "accepted_solutions_count": 1,
+          "submission_date": "2026-12-05",
+          "time_complexity": "O(n)",
+          "space_complexity": "O(1)"
+        },
+        {
+          "id": "gfg-check-palindrome--141628",
+          "title": "Check Palindrome Ignoring Case",
+          "display_subtitle": null,
+          "marks": 1,
+          "accepted_solutions_count": 3,
+          "submission_date": "2026-12-05",
+          "time_complexity": "O(n)",
+          "space_complexity": "O(1)"
+        },
+        {
+          "id": "gfg-segregate-0s-and-1s5106",
+          "title": "Segregate 0s and 1s",
+          "display_subtitle": null,
+          "marks": 0,
+          "accepted_solutions_count": 5,
+          "submission_date": "2026-12-04",
+          "time_complexity": "O(n)",
+          "space_complexity": "O(1)"
+        }
+      ]
+    },
+    "combined": {
+      "platform_comparison": [
+        {
+          "platform": "LeetCode",
+          "solved": 9
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "solved": 6
+        }
+      ],
+      "monthly_trends": [
+        {
+          "period": "2026-08",
+          "LeetCode": 1,
+          "GeeksforGeeks": 0,
+          "total": 1
+        },
+        {
+          "period": "2026-09",
+          "LeetCode": 4,
+          "GeeksforGeeks": 0,
+          "total": 4
+        },
+        {
+          "period": "2026-12",
+          "LeetCode": 4,
+          "GeeksforGeeks": 6,
+          "total": 10
+        }
+      ],
+      "weekly_trends": [
+        {
+          "period": "2026-W33",
+          "LeetCode": 1,
+          "GeeksforGeeks": 0,
+          "total": 1
+        },
+        {
+          "period": "2026-W39",
+          "LeetCode": 4,
+          "GeeksforGeeks": 0,
+          "total": 4
+        },
+        {
+          "period": "2026-W49",
+          "LeetCode": 2,
+          "GeeksforGeeks": 3,
+          "total": 5
+        },
+        {
+          "period": "2026-W50",
+          "LeetCode": 1,
+          "GeeksforGeeks": 1,
+          "total": 2
+        },
+        {
+          "period": "2026-W51",
+          "LeetCode": 1,
+          "GeeksforGeeks": 2,
+          "total": 3
+        }
+      ],
+      "difficulty_comparison": [
+        {
+          "difficulty": "Easy",
+          "LeetCode": 6,
+          "GeeksforGeeks": 0,
+          "total": 6
+        },
+        {
+          "difficulty": "Medium",
+          "LeetCode": 3,
+          "GeeksforGeeks": 0,
+          "total": 3
+        },
+        {
+          "difficulty": "Hard",
+          "LeetCode": 0,
+          "GeeksforGeeks": 0,
+          "total": 0
+        },
+        {
+          "difficulty": "Unknown",
+          "LeetCode": 0,
+          "GeeksforGeeks": 6,
+          "total": 6
+        }
+      ],
+      "topic_progress": [
+        {
+          "topic": "Arrays",
+          "LeetCode": 7,
+          "GeeksforGeeks": 4,
+          "total": 11
+        },
+        {
+          "topic": "Two Pointers",
+          "LeetCode": 4,
+          "GeeksforGeeks": 5,
+          "total": 9
+        },
+        {
+          "topic": "Sorting",
+          "LeetCode": 2,
+          "GeeksforGeeks": 2,
+          "total": 4
+        },
+        {
+          "topic": "Strings",
+          "LeetCode": 2,
+          "GeeksforGeeks": 2,
+          "total": 4
+        },
+        {
+          "topic": "Greedy",
+          "LeetCode": 1,
+          "GeeksforGeeks": 1,
+          "total": 2
+        },
+        {
+          "topic": "Hashing",
+          "LeetCode": 2,
+          "GeeksforGeeks": 0,
+          "total": 2
+        },
+        {
+          "topic": "Math",
+          "LeetCode": 2,
+          "GeeksforGeeks": 0,
+          "total": 2
+        },
+        {
+          "topic": "Binary Search",
+          "LeetCode": 0,
+          "GeeksforGeeks": 1,
+          "total": 1
+        },
+        {
+          "topic": "Matrix",
+          "LeetCode": 1,
+          "GeeksforGeeks": 0,
+          "total": 1
+        }
+      ],
+      "language_progress": [
+        {
+          "language": "Python",
+          "LeetCode": 9,
+          "GeeksforGeeks": 6,
+          "total": 15
+        }
+      ]
+    }
+  },
+  "problems": [
+    {
+      "id": "gfg-selection-sort",
+      "platform": "GeeksforGeeks",
+      "problem_id": "selection-sort",
+      "slug": "selection-sort",
+      "title": "Selection Sort",
+      "display_subtitle": null,
+      "concept_key": "selection sort",
+      "difficulty": "Unknown",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-15",
+      "submitted_at": "2026-12-15 19:19:53",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/selection-sort/1?utm_source=chatgpt.com",
+      "solution_path": "Selection Sort.md",
+      "solution_files": [
+        "Selection Sort.md"
+      ],
+      "readme_path": "Selection Sort.md",
+      "topics": [
+        "Sorting",
+        "Arrays",
+        "Binary Search"
+      ],
+      "topics_source": "detected",
+      "marks": 2,
+      "accepted_solutions_count": 3,
+      "total_submissions": 3,
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-15 19:19:53",
+          "date": "2026-12-15",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 235
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-15 19:19:48",
+          "date": "2026-12-15",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 235
+        },
+        {
+          "index": 3,
+          "language": "Python",
+          "submitted_at": "2026-12-15 19:19:41",
+          "date": "2026-12-15",
+          "status": "Correct",
+          "marks": 2,
+          "source": "verified_submission",
+          "code_length": 235
+        }
+      ],
+      "code_preview": "class Solution: \n    def selectionSort(self, arr):\n        for i in range(1,len(arr)):\n            j=i\n            while j > 0 and arr[j]<arr[j-1]:\n                arr[j],arr[j-1]=arr[j-1],arr[j]\n                j-=1\n        return arr",
+      "metadata_warnings": [
+        "Missing difficulty metadata"
+      ],
+      "shared_platforms": [
+        "GeeksforGeeks"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "leetcode-11",
+      "platform": "LeetCode",
+      "problem_id": "11",
+      "slug": "container-with-most-water",
+      "title": "Container With Most Water",
+      "display_subtitle": null,
+      "concept_key": "container with most water",
+      "difficulty": "Medium",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-14",
+      "submitted_at": "2026-12-14T13:28:32+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/container-with-most-water",
+      "solution_path": "11-container-with-most-water/container-with-most-water.py",
+      "solution_files": [
+        "11-container-with-most-water/container-with-most-water.py"
+      ],
+      "readme_path": "11-container-with-most-water/README.md",
+      "topics": [
+        "Two Pointers",
+        "Arrays",
+        "Greedy"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "116 ms",
+      "runtime_percentile": "65.76%",
+      "memory": "20.6 MB",
+      "memory_percentile": "25.46%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-14T13:28:32+05:30",
+          "date": "2026-12-14",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "76575dc5",
+          "runtime": "116 ms",
+          "runtime_percentile": "65.76%",
+          "memory": "20.6 MB",
+          "memory_percentile": "25.46%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def maxArea(self, height):\n        l=0\n        r=len(height)-1\n        max_h=0\n        while l<r:\n            lh=height[l]\n            lr=height[r]\n            min_h=min(lh,lr)\n            area=min_h * (r-l)\n            max_h=max(max_h,area)\n            if lh<lr:\n                l+=1\n            else:\n                r-=1\n        return max_h",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "GeeksforGeeks",
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": true
+    },
+    {
+      "id": "gfg-container-with-most-water0535",
+      "platform": "GeeksforGeeks",
+      "problem_id": "container-with-most-water0535",
+      "slug": "container-with-most-water0535",
+      "title": "Container With Most Water",
+      "display_subtitle": null,
+      "concept_key": "container with most water",
+      "difficulty": "Unknown",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-14",
+      "submitted_at": "2026-12-14 17:44:15",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/container-with-most-water0535/1?utm_source=chatgpt.com",
+      "solution_path": "Container With Most Water.md",
+      "solution_files": [
+        "Container With Most Water.md"
+      ],
+      "readme_path": "Container With Most Water.md",
+      "topics": [
+        "Two Pointers",
+        "Arrays",
+        "Greedy"
+      ],
+      "topics_source": "detected",
+      "marks": 4,
+      "accepted_solutions_count": 2,
+      "total_submissions": 2,
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-14 17:44:15",
+          "date": "2026-12-14",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 351
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-14 17:43:47",
+          "date": "2026-12-14",
+          "status": "Correct",
+          "marks": 4,
+          "source": "verified_submission",
+          "code_length": 351
+        }
+      ],
+      "code_preview": "class Solution:\n    def maxWater(self, arr):\n        l=0\n        r=len(arr)-1\n        max_h=0\n        while l<r:\n            lh=arr[l]\n            lr=arr[r]\n            min_h=min(lh,lr)\n            area=min_h*(r-l)\n            max_h=max(max_h,area)\n            if lh<lr:\n                l+=1\n            else:\n                r-=1\n        return max_h",
+      "metadata_warnings": [
+        "Missing difficulty metadata"
+      ],
+      "shared_platforms": [
+        "GeeksforGeeks",
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": true
+    },
+    {
+      "id": "leetcode-15",
+      "platform": "LeetCode",
+      "problem_id": "15",
+      "slug": "3sum",
+      "title": "3Sum",
+      "display_subtitle": null,
+      "concept_key": "3sum",
+      "difficulty": "Medium",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-07",
+      "submitted_at": "2026-12-07T20:40:27+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/3sum",
+      "solution_path": "15-3sum/3sum.py",
+      "solution_files": [
+        "15-3sum/3sum.py"
+      ],
+      "readme_path": "15-3sum/README.md",
+      "topics": [
+        "Two Pointers",
+        "Sorting",
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "918 ms",
+      "runtime_percentile": "24.41%",
+      "memory": "18 MB",
+      "memory_percentile": "73.27%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-07T20:40:27+05:30",
+          "date": "2026-12-07",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "77a787a9",
+          "runtime": "918 ms",
+          "runtime_percentile": "24.41%",
+          "memory": "18 MB",
+          "memory_percentile": "73.27%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def threeSum(self, nums):\n        nums.sort()\n        result=[]\n        for i in range(len(nums)):\n            if i>0 and nums[i]==nums[i-1]:\n                continue\n            left=i+1\n            right=len(nums)-1\n            while left<right:\n                total=nums[i]+nums[left]+nums[right]\n                if total==0:\n                    result.append([nums[i],nums[left],nums[right]])\n                    left+=1\n                    right-=1\n                    while left<right and nums[left]==nums[left-1]:\n                        left+=1\n                    while left<right and nums[right]==nums[right+1]:\n                        right-=1\n                elif total<0:\n                    left+=1\n                else:\n                    right-=1\n        return result\n                \n",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "gfg-find-triplets-with-zero-sum",
+      "platform": "GeeksforGeeks",
+      "problem_id": "find-triplets-with-zero-sum",
+      "slug": "find-triplets-with-zero-sum",
+      "title": "Check Triplet With 0 Sum",
+      "display_subtitle": null,
+      "concept_key": "check triplet with 0 sum",
+      "difficulty": "Unknown",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-07",
+      "submitted_at": "2026-12-07 20:34:16",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/find-triplets-with-zero-sum/1?utm_source=chatgpt.com",
+      "solution_path": "Check Triplet With 0 Sum.md",
+      "solution_files": [
+        "Check Triplet With 0 Sum.md"
+      ],
+      "readme_path": "Check Triplet With 0 Sum.md",
+      "topics": [
+        "Two Pointers",
+        "Sorting",
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": 4,
+      "accepted_solutions_count": 4,
+      "total_submissions": 4,
+      "time_complexity": "O(n^2)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-07 20:34:16",
+          "date": "2026-12-07",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 442
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-07 20:34:10",
+          "date": "2026-12-07",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 442
+        },
+        {
+          "index": 3,
+          "language": "Python",
+          "submitted_at": "2026-12-07 20:33:58",
+          "date": "2026-12-07",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 442
+        },
+        {
+          "index": 4,
+          "language": "Python",
+          "submitted_at": "2026-12-07 20:33:38",
+          "date": "2026-12-07",
+          "status": "Correct",
+          "marks": 4,
+          "source": "verified_submission",
+          "code_length": 442
+        }
+      ],
+      "code_preview": "class Solution:\n    def findTriplets(self, arr):\n        arr.sort()\n        result=[]\n        for i in range(len(arr)-2):\n            left=i+1\n            right=len(arr)-1\n            while left<right:\n                total=arr[i]+arr[left]+arr[right]\n                if total==0:\n                    return True\n                elif total<0:\n                    left+=1\n                else:\n                    right-=1\n        return False",
+      "metadata_warnings": [
+        "Missing difficulty metadata"
+      ],
+      "shared_platforms": [
+        "GeeksforGeeks"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "leetcode-125",
+      "platform": "LeetCode",
+      "problem_id": "125",
+      "slug": "valid-palindrome",
+      "title": "Valid Palindrome",
+      "display_subtitle": null,
+      "concept_key": "valid palindrome",
+      "difficulty": "Easy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-05",
+      "submitted_at": "2026-12-05T11:56:24+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/valid-palindrome",
+      "solution_path": "125-valid-palindrome/valid-palindrome.py",
+      "solution_files": [
+        "125-valid-palindrome/valid-palindrome.py"
+      ],
+      "readme_path": "125-valid-palindrome/README.md",
+      "topics": [
+        "Two Pointers",
+        "Strings"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "13 ms",
+      "runtime_percentile": "86.19%",
+      "memory": "12.1 MB",
+      "memory_percentile": "99.67%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-05T11:56:24+05:30",
+          "date": "2026-12-05",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "d0ae282d",
+          "runtime": "13 ms",
+          "runtime_percentile": "86.19%",
+          "memory": "12.1 MB",
+          "memory_percentile": "99.67%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def isPalindrome(self, s):\n        i=0\n        j=len(s)-1\n        while i<j:\n            if not s[i].isalnum():\n                i+=1\n            elif not s[j].isalnum():\n                j-=1\n            elif s[i].lower() != s[j].lower():\n                return False\n            else:\n                i+=1\n                j-=1\n\n        return True",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "gfg-string-palindromic-ignoring-spaces4723",
+      "platform": "GeeksforGeeks",
+      "problem_id": "string-palindromic-ignoring-spaces4723",
+      "slug": "string-palindromic-ignoring-spaces4723",
+      "title": "Easy",
+      "display_subtitle": "String Palindromic Ignoring Spaces",
+      "concept_key": "string palindromic ignoring spaces",
+      "difficulty": "Unknown",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-05",
+      "submitted_at": "2026-12-05 12:15:13",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/string-palindromic-ignoring-spaces4723/1?utm_source=chatgpt.com",
+      "solution_path": "Easy.md",
+      "solution_files": [
+        "Easy.md"
+      ],
+      "readme_path": "Easy.md",
+      "topics": [
+        "Two Pointers",
+        "Strings"
+      ],
+      "topics_source": "detected",
+      "marks": 2,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-05 12:15:13",
+          "date": "2026-12-05",
+          "status": "Correct",
+          "marks": 2,
+          "source": "verified_submission",
+          "code_length": 386
+        }
+      ],
+      "code_preview": "class Solution:\n    def isPalinSent(self, s):\n        i = 0\n        j = len(s) - 1\n\n        while i < j:\n            if not s[i].isalnum():\n                i += 1\n\n            elif not s[j].isalnum():\n                j -= 1\n\n            elif s[i].lower() != s[j].lower():\n                return False\n\n            else:\n                i += 1\n                j -= 1\n\n        return True",
+      "metadata_warnings": [
+        "Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'",
+        "Missing difficulty metadata"
+      ],
+      "shared_platforms": [
+        "GeeksforGeeks"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "gfg-check-palindrome--141628",
+      "platform": "GeeksforGeeks",
+      "problem_id": "check-palindrome--141628",
+      "slug": "check-palindrome--141628",
+      "title": "Check Palindrome Ignoring Case",
+      "display_subtitle": null,
+      "concept_key": "check palindrome ignoring case",
+      "difficulty": "Unknown",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-05",
+      "submitted_at": "2026-12-05 12:08:25",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/check-palindrome--141628/1?utm_source=chatgpt.com",
+      "solution_path": "Check Palindrome Ignoring Case.md",
+      "solution_files": [
+        "Check Palindrome Ignoring Case.md"
+      ],
+      "readme_path": "Check Palindrome Ignoring Case.md",
+      "topics": [
+        "Two Pointers",
+        "Strings"
+      ],
+      "topics_source": "detected",
+      "marks": 1,
+      "accepted_solutions_count": 3,
+      "total_submissions": 3,
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-05 12:08:25",
+          "date": "2026-12-05",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 379
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-05 12:07:15",
+          "date": "2026-12-05",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 379
+        },
+        {
+          "index": 3,
+          "language": "Python",
+          "submitted_at": "2026-12-05 12:07:04",
+          "date": "2026-12-05",
+          "status": "Correct",
+          "marks": 1,
+          "source": "verified_submission",
+          "code_length": 379
+        }
+      ],
+      "code_preview": "class Solution:\n    def isPalindrome(self, s: str) -> bool:\n        i=0\n        j=len(s)-1\n        while i<j:\n            if not s[i].isalnum():\n                i+=1\n            elif not s[j].isalnum():\n                j-=1\n            elif s[i].lower() != s[j].lower():\n                return False\n            else:\n                i+=1\n                j-=1\n        return True",
+      "metadata_warnings": [
+        "Missing difficulty metadata"
+      ],
+      "shared_platforms": [
+        "GeeksforGeeks"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "leetcode-167",
+      "platform": "LeetCode",
+      "problem_id": "167",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "display_subtitle": null,
+      "concept_key": "two sum ii input array is sorted",
+      "difficulty": "Medium",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-04",
+      "submitted_at": "2026-12-04T19:19:13+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted",
+      "solution_path": "167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py",
+      "solution_files": [
+        "167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py"
+      ],
+      "readme_path": "167-two-sum-ii-input-array-is-sorted/README.md",
+      "topics": [
+        "Two Pointers",
+        "Sorting",
+        "Hashing",
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 2,
+      "total_submissions": 2,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "10 ms",
+      "runtime_percentile": "62.07%",
+      "memory": "14.2 MB",
+      "memory_percentile": "61.89%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-04T19:13:30+05:30",
+          "date": "2026-12-04",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "0c6c2478",
+          "runtime": "14 ms",
+          "runtime_percentile": "14.88%",
+          "memory": "14.3 MB",
+          "memory_percentile": "61.89%"
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-04T19:19:13+05:30",
+          "date": "2026-12-04",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "954dab8a",
+          "runtime": "10 ms",
+          "runtime_percentile": "62.07%",
+          "memory": "14.2 MB",
+          "memory_percentile": "61.89%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def twoSum(self, numbers, target):\n        i=0\n        j=len(numbers)-1\n        sum=numbers[i]+numbers[j]\n        while i<j:\n            sum=numbers[i]+numbers[j]\n            if sum == target:\n                return [i+1,j+1]\n            elif sum < target:\n                i+=1\n            else :\n                j-=1",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "gfg-segregate-0s-and-1s5106",
+      "platform": "GeeksforGeeks",
+      "problem_id": "segregate-0s-and-1s5106",
+      "slug": "segregate-0s-and-1s5106",
+      "title": "Segregate 0s and 1s",
+      "display_subtitle": null,
+      "concept_key": "segregate 0s and 1s",
+      "difficulty": "Unknown",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-04",
+      "submitted_at": "2026-12-04 19:54:49",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/segregate-0s-and-1s5106/1",
+      "solution_path": "Segregate 0s and 1s.md",
+      "solution_files": [
+        "Segregate 0s and 1s.md"
+      ],
+      "readme_path": "Segregate 0s and 1s.md",
+      "topics": [
+        "Two Pointers",
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": 0,
+      "accepted_solutions_count": 5,
+      "total_submissions": 5,
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-04 19:54:49",
+          "date": "2026-12-04",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 271
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-04 19:54:39",
+          "date": "2026-12-04",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 271
+        },
+        {
+          "index": 3,
+          "language": "Python",
+          "submitted_at": "2026-12-04 19:54:25",
+          "date": "2026-12-04",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 271
+        },
+        {
+          "index": 4,
+          "language": "Python",
+          "submitted_at": "2026-12-04 19:54:16",
+          "date": "2026-12-04",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 271
+        },
+        {
+          "index": 5,
+          "language": "Python",
+          "submitted_at": "2026-12-04 19:52:30",
+          "date": "2026-12-04",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 271
+        }
+      ],
+      "code_preview": "class Solution:\n    def segregate0and1(self, arr):\n        i = 0\n        j=len(arr)-1\n        \n        while i<j:\n            if arr[i]==0:\n                i+=1\n            elif arr[j]==1:\n                j-=1\n            else:\n                arr[i],arr[j]=arr[j],arr[i]",
+      "metadata_warnings": [
+        "Missing difficulty metadata"
+      ],
+      "shared_platforms": [
+        "GeeksforGeeks"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "leetcode-1791",
+      "platform": "LeetCode",
+      "problem_id": "1791",
+      "slug": "richest-customer-wealth",
+      "title": "Richest Customer Wealth",
+      "display_subtitle": null,
+      "concept_key": "richest customer wealth",
+      "difficulty": "Easy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-09-23",
+      "submitted_at": "2026-09-23T19:06:25+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/richest-customer-wealth",
+      "solution_path": "1791-richest-customer-wealth/richest-customer-wealth.py",
+      "solution_files": [
+        "1791-richest-customer-wealth/richest-customer-wealth.py"
+      ],
+      "readme_path": "1791-richest-customer-wealth/README.md",
+      "topics": [
+        "Arrays",
+        "Matrix"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "0 ms",
+      "runtime_percentile": "100.00%",
+      "memory": "12.4 MB",
+      "memory_percentile": "28.21%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-09-23T19:06:25+05:30",
+          "date": "2026-09-23",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "307458a6",
+          "runtime": "0 ms",
+          "runtime_percentile": "100.00%",
+          "memory": "12.4 MB",
+          "memory_percentile": "28.21%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def maximumWealth(self, accounts):\n        \"\"\"\n        :type accounts: List[List[int]]\n        :rtype: int\n        \"\"\"\n        return max(sum(customer)for customer in accounts)\n    \n        ",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "leetcode-1444",
+      "platform": "LeetCode",
+      "problem_id": "1444",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "display_subtitle": null,
+      "concept_key": "number of steps to reduce a number to zero",
+      "difficulty": "Easy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-09-22",
+      "submitted_at": "2026-09-22T20:57:33+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero",
+      "solution_path": "1444-number-of-steps-to-reduce-a-number-to-zero/number-of-steps-to-reduce-a-number-to-zero.py",
+      "solution_files": [
+        "1444-number-of-steps-to-reduce-a-number-to-zero/number-of-steps-to-reduce-a-number-to-zero.py"
+      ],
+      "readme_path": "1444-number-of-steps-to-reduce-a-number-to-zero/README.md",
+      "topics": [
+        "Math"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "0 ms",
+      "runtime_percentile": "100.00%",
+      "memory": "12.4 MB",
+      "memory_percentile": "55.93%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-09-22T20:57:33+05:30",
+          "date": "2026-09-22",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "c2ad7c56",
+          "runtime": "0 ms",
+          "runtime_percentile": "100.00%",
+          "memory": "12.4 MB",
+          "memory_percentile": "55.93%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def numberOfSteps(self, num):\n        \"\"\"\n        :type num: int\n        :rtype: int\n        \"\"\"\n        step=0\n        while num !=0:\n            if num%2==0:\n                num=num//2\n            else:\n                num=num-1\n            step+=1\n        return step\n        \n\n\n        ",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "leetcode-412",
+      "platform": "LeetCode",
+      "problem_id": "412",
+      "slug": "fizz-buzz",
+      "title": "Fizz Buzz",
+      "display_subtitle": null,
+      "concept_key": "fizz buzz",
+      "difficulty": "Easy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-09-22",
+      "submitted_at": "2026-09-22T19:37:32+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/fizz-buzz",
+      "solution_path": "412-fizz-buzz/fizz-buzz.py",
+      "solution_files": [
+        "412-fizz-buzz/fizz-buzz.py"
+      ],
+      "readme_path": "412-fizz-buzz/README.md",
+      "topics": [
+        "Strings",
+        "Arrays",
+        "Math"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "0 ms",
+      "runtime_percentile": "100.00%",
+      "memory": "13.3 MB",
+      "memory_percentile": "43.73%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-09-22T19:37:32+05:30",
+          "date": "2026-09-22",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "6ef308e0",
+          "runtime": "0 ms",
+          "runtime_percentile": "100.00%",
+          "memory": "13.3 MB",
+          "memory_percentile": "43.73%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def fizzBuzz(self, n):\n        \"\"\"\n        :type n: int\n        :rtype: List[str]\n        \"\"\"\n        result=[]\n        for i in range(1,n+1):\n            if i%3==0 and i%5==0:\n                result.append(\"FizzBuzz\")\n            elif i%3==0:\n                result.append(\"Fizz\")\n            elif i%5==0:\n                result.append(\"Buzz\")\n            else:\n                result.append(str(i))\n        return result",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "leetcode-2058",
+      "platform": "LeetCode",
+      "problem_id": "2058",
+      "slug": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "display_subtitle": null,
+      "concept_key": "concatenation of array",
+      "difficulty": "Easy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-09-21",
+      "submitted_at": "2026-09-21T21:11:38+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/concatenation-of-array",
+      "solution_path": "2058-concatenation-of-array/concatenation-of-array.py",
+      "solution_files": [
+        "2058-concatenation-of-array/concatenation-of-array.py"
+      ],
+      "readme_path": "2058-concatenation-of-array/README.md",
+      "topics": [
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "1 ms",
+      "runtime_percentile": "27.99%",
+      "memory": "12.5 MB",
+      "memory_percentile": "71.09%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-09-21T21:11:38+05:30",
+          "date": "2026-09-21",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "554d6bdd",
+          "runtime": "1 ms",
+          "runtime_percentile": "27.99%",
+          "memory": "12.5 MB",
+          "memory_percentile": "71.09%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def getConcatenation(self, nums):\n        \"\"\"\n        :type nums: List[int]\n        :rtype: List[int]\n        \"\"\"\n        return nums+nums",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "leetcode-1",
+      "platform": "LeetCode",
+      "problem_id": "1",
+      "slug": "two-sum",
+      "title": "Two Sum",
+      "display_subtitle": null,
+      "concept_key": "two sum",
+      "difficulty": "Easy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-08-13",
+      "submitted_at": "2026-08-13T13:21:05+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/two-sum",
+      "solution_path": "1-two-sum/two-sum.py",
+      "solution_files": [
+        "1-two-sum/two-sum.py"
+      ],
+      "readme_path": "1-two-sum/README.md",
+      "topics": [
+        "Hashing",
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "0 ms",
+      "runtime_percentile": "100.00%",
+      "memory": "13 MB",
+      "memory_percentile": "82.20%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-08-13T13:21:05+05:30",
+          "date": "2026-08-13",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "d498b3ff",
+          "runtime": "0 ms",
+          "runtime_percentile": "100.00%",
+          "memory": "13 MB",
+          "memory_percentile": "82.20%"
+        }
+      ],
+      "code_preview": "class Solution:\n    def twoSum(self, nums, target):\n        seen = {}\n\n        for i, num in enumerate(nums):\n            needed = target - num\n\n            if needed in seen:\n                return [seen[needed], i]\n\n            seen[num] = i    ",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    }
+  ]
+}

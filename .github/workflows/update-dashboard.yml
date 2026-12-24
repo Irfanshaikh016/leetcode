@@ -1,0 +1,88 @@
+name: Update and Deploy DSA Dashboard
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-dsa-dashboard
+  cancel-in-progress: false
+
+jobs:
+  scan-test-build:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository with full git history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: dashboard/frontend/package-lock.json
+
+      - name: Install Python test and validation tools
+        run: python -m pip install --upgrade pip pytest jsonschema
+
+      - name: Install frontend dependencies
+        working-directory: dashboard/frontend
+        run: npm ci
+
+      - name: Run repository scanner and generate unified JSON
+        run: python dashboard/scripts/scanner.py
+
+      - name: Validate generated JSON against schema and invariants
+        run: |
+          python -c "import json, jsonschema; data=json.load(open('dashboard/data/dsa-data.json', encoding='utf-8')); schema=json.load(open('dashboard/data/schema.json', encoding='utf-8')); jsonschema.validate(instance=data, schema=schema); print('Schema validation passed!')"
+
+      - name: Run automated Python test suite
+        run: python -m pytest dashboard/tests -v
+
+      - name: Commit updated dataset and preview SVG if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard/data/dsa-data.json dashboard/data/dsa-summary.svg dashboard/frontend/public/data/dsa-data.json dashboard/frontend/public/data/dsa-summary.svg
+          if git diff --cached --quiet; then
+            echo "No dataset changes to commit."
+          else
+            git commit -m "chore(dashboard): sync DSA dataset and SVG [skip ci]"
+            git push
+          fi
+
+      - name: Build production frontend
+        working-directory: dashboard/frontend
+        env:
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+        run: npm run build
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dashboard/frontend/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
