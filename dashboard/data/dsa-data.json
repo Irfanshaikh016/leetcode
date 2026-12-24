@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T15:32:23+00:00",
+    "generated_at": "2026-12-24T15:36:22+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -17,8 +17,8 @@
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-24T15:32:23+00:00",
-      "last_successful_at": "2026-12-24T15:32:23+00:00",
+      "last_attempted_at": "2026-12-24T15:36:22+00:00",
+      "last_successful_at": "2026-12-24T15:36:22+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -28,7 +28,7 @@
       "source": "LeetCode",
       "last_attempted_at": "2026-12-24T15:30:22+00:00",
       "last_successful_at": "2026-12-24T15:30:22+00:00",
-      "status": "cached",
+      "status": "live",
       "last_error": null,
       "cache_status": "fresh",
       "is_stale": false
@@ -37,7 +37,7 @@
       "source": "GeeksforGeeks",
       "last_attempted_at": "2026-12-24T15:30:20+00:00",
       "last_successful_at": "2026-12-24T15:30:20+00:00",
-      "status": "cached",
+      "status": "live",
       "last_error": null,
       "cache_status": "fresh",
       "is_stale": false
@@ -4472,12 +4472,12 @@
       }
     ],
     "fetched_at": "2026-12-24T15:30:22+00:00",
-    "source_status": "cached",
+    "source_status": "live",
     "sync_metadata": {
       "source": "LeetCode",
       "last_attempted_at": "2026-12-24T15:30:22+00:00",
       "last_successful_at": "2026-12-24T15:30:22+00:00",
-      "status": "cached",
+      "status": "live",
       "last_error": null,
       "cache_status": "fresh",
       "is_stale": false
@@ -4616,12 +4616,12 @@
       }
     ],
     "fetched_at": "2026-12-24T15:30:20+00:00",
-    "source_status": "cached",
+    "source_status": "live",
     "sync_metadata": {
       "source": "GeeksforGeeks",
       "last_attempted_at": "2026-12-24T15:30:20+00:00",
       "last_successful_at": "2026-12-24T15:30:20+00:00",
-      "status": "cached",
+      "status": "live",
       "last_error": null,
       "cache_status": "fresh",
       "is_stale": false
