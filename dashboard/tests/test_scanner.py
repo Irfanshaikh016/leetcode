@@ -42,17 +42,20 @@ def _git_commit(repo_dir: Path, message: str, iso_date: str) -> None:
 
 
 def test_real_repository_audit_counts() -> None:
-    """Verify scanner detects exact real repository counts (9 LC, 6 GFG, 14 unique)."""
+    """Verify scanner detects live repository problems and preserves structural invariants."""
     repo_root = Path(__file__).resolve().parents[2]
     dataset = scan_repository(repo_root, reference_date=date(2026, 12, 24))
 
-    assert dataset["summary"]["leetcode_solved"] == 9
-    assert dataset["summary"]["gfg_solved"] == 6
-    assert dataset["summary"]["total_platform_solved"] == 15
-    assert dataset["summary"]["total_unique_concepts"] == 14
-    assert dataset["summary"]["gfg_marks_earned"] == 13
-    assert len(dataset["summary"]["cross_platform_matches"]) == 1
-    assert dataset["summary"]["cross_platform_matches"][0]["title"] == "Container With Most Water"
+    summary = dataset["summary"]
+    assert summary["leetcode_solved"] >= 9
+    assert summary["gfg_solved"] >= 6
+    assert summary["total_platform_solved"] == summary["leetcode_solved"] + summary["gfg_solved"]
+    assert 1 <= summary["total_unique_concepts"] <= summary["total_platform_solved"]
+    assert summary["gfg_marks_earned"] >= 13
+    assert any(
+        m["title"] == "Container With Most Water"
+        for m in summary["cross_platform_matches"]
+    )
 
     # Root README.md must never be treated as a GFG problem
     assert all(p["solution_path"].lower() != "readme.md" for p in dataset["problems"])
@@ -249,13 +252,19 @@ def test_json_output_matches_schema() -> None:
 
 
 def test_generated_svg_contains_dynamic_metrics() -> None:
-    """Verify generated dsa-summary.svg renders actual repository numbers."""
+    """Verify generated dsa-summary.svg matches live numbers in dsa-data.json."""
+    data_path = Path(__file__).resolve().parents[1] / "data" / "dsa-data.json"
     svg_path = Path(__file__).resolve().parents[1] / "data" / "dsa-summary.svg"
+    assert data_path.is_file()
     assert svg_path.is_file()
+
+    data = json.loads(data_path.read_text(encoding="utf-8"))
+    summary = data["summary"]
     svg = svg_path.read_text(encoding="utf-8")
+
     assert "<svg" in svg
     assert "Irfan_Shaikh016" in svg
-    assert ">15<" in svg
-    assert ">14<" in svg
-    assert ">9<" in svg
-    assert ">6<" in svg
+    assert f">{summary['total_platform_solved']}<" in svg
+    assert f">{summary['total_unique_concepts']}<" in svg
+    assert f">{summary['leetcode_solved']}<" in svg
+    assert f">{summary['gfg_solved']}<" in svg

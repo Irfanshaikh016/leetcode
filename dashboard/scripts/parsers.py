@@ -76,7 +76,7 @@ IGNORED_DIRS = {
 IGNORED_ROOT_MD = {"readme.md", "contributing.md", "license.md", "changelog.md"}
 
 TOPIC_RULES: List[Tuple[str, List[str]]] = [
-    ("Two Pointers", ["two pointer", "two-sum-ii", "valid palindrome", "palindrome", "container with most water", "3sum", "three sum", "triplet", "segregate 0s and 1s"]),
+    ("Two Pointers", ["two pointer", "two-sum-ii", "valid palindrome", "palindrome", "container with most water", "3sum", "three sum", "triplet", "segregate 0s and 1s", "while i<j", "while i < j"]),
     ("Sorting", ["selection sort", "merge sort", "quick sort", "insertion sort", "bubble sort", "sort", "3sum", "triplet"]),
     ("Hashing", ["two sum", "two-sum", "hash", "seen = {}", "dict(", "unordered_map", "hashmap"]),
     ("Strings", ["string", "palindrome", "fizz buzz", "fizz-buzz", "isalnum", "lower()", "substring", "anagram"]),
@@ -85,7 +85,7 @@ TOPIC_RULES: List[Tuple[str, List[str]]] = [
     ("Math", ["fizz buzz", "steps to reduce", "number of steps", "modulo", "divisible", "prime", "gcd"]),
     ("Binary Search", ["binary search", "sorted", "bisect"]),
     ("Greedy", ["container with most water", "maxwater", "maxarea", "greedy"]),
-    ("Dynamic Programming", ["dynamic programming", "dp[", "memo", "knapsack", "fibonacci"]),
+    ("Dynamic Programming", ["dynamic programming", "dp[", "memoiz", "knapsack", "fibonacci"]),
     ("Linked List", ["linked list", "listnode", "next"]),
     ("Trees", ["binary tree", "treenode", "bst", "inorder", "preorder"]),
     ("Graphs", ["graph", "bfs", "dfs", "adjacency", "topological"]),
