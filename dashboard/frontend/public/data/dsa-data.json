@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T14:49:19+00:00",
+    "generated_at": "2026-12-24T14:51:51+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -22,8 +22,8 @@
     "current_streak": 1,
     "longest_streak": 3,
     "total_active_days": 10,
-    "total_submissions_tracked": 29,
-    "gfg_marks_earned": 13,
+    "total_submissions_tracked": 30,
+    "gfg_marks_earned": 15,
     "gfg_profile_solved": 7,
     "gfg_coding_score": 17,
     "cross_platform_matches": [
@@ -44,17 +44,17 @@
   "difficulty_distribution": [
     {
       "difficulty": "Easy",
-      "solved": 11,
+      "solved": 12,
       "platform_total": null,
-      "share_percentage": 68.8,
+      "share_percentage": 70.6,
       "leetcode_solved": 7,
-      "gfg_solved": 4
+      "gfg_solved": 5
     },
     {
       "difficulty": "Medium",
       "solved": 5,
       "platform_total": null,
-      "share_percentage": 31.2,
+      "share_percentage": 29.4,
       "leetcode_solved": 3,
       "gfg_solved": 2
     },
@@ -4169,8 +4169,8 @@
         {
           "difficulty": "Easy",
           "LeetCode": 7,
-          "GeeksforGeeks": 4,
-          "total": 11
+          "GeeksforGeeks": 5,
+          "total": 12
         },
         {
           "difficulty": "Medium",
@@ -4300,8 +4300,8 @@
         "submitted_at": "2026-12-24 20:10:30",
         "date": "2026-12-24",
         "question_url": "https://www.geeksforgeeks.org/problems/reverse-an-array/1",
-        "in_repository": false,
-        "repo_solution_path": null
+        "in_repository": true,
+        "repo_solution_path": "Reverse Array.md"
       },
       {
         "gfg_id": "700147",
@@ -4382,8 +4382,8 @@
         "repo_solution_path": "Segregate 0s and 1s.md"
       }
     ],
-    "fetched_at": "2026-12-24T14:49:18+00:00",
-    "source_status": "cached"
+    "fetched_at": "2026-12-24T14:51:51+00:00",
+    "source_status": "live"
   },
   "problems": [
     {
@@ -4455,7 +4455,7 @@
       "title": "Reverse Array",
       "display_subtitle": null,
       "concept_key": "reverse array",
-      "difficulty": "Unknown",
+      "difficulty": "Easy",
       "language": "Python",
       "languages": [
         "Python"
@@ -4497,9 +4497,9 @@
         }
       ],
       "code_preview": "class Solution:\n    def reverseArray(self, arr):\n        i=0\n        j=len(arr)-1\n        while i<j:\n            arr[i],arr[j]=arr[j],arr[i]\n            i+=1\n            j-=1",
-      "metadata_warnings": [
-        "Missing difficulty metadata"
-      ],
+      "metadata_warnings": [],
+      "raw_difficulty": "Easy",
+      "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks"
       ],
