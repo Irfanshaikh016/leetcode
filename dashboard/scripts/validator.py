@@ -92,6 +92,15 @@ def validate_dataset(dataset: Dict[str, Any]) -> List[str]:
     if summary.get("total_platform_solved") != lc_count + gfg_count:
         errors.append("Summary total_platform_solved mismatch")
 
+    sync = dataset.get("synchronization")
+    if sync is not None:
+        if not isinstance(sync, dict):
+            errors.append("'synchronization' must be an object when present")
+        else:
+            for src_key in ("github_repository", "leetcode_profile", "gfg_profile"):
+                if src_key not in sync or not isinstance(sync[src_key], dict):
+                    errors.append(f"synchronization.{src_key} missing or invalid")
+
     if errors:
         raise ValidationError("; ".join(errors))
 

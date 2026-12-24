@@ -1,0 +1,178 @@
+{
+  "username": "Irfan_Shaikh16",
+  "real_name": "PYbfYD0fGO",
+  "profile_url": "https://leetcode.com/u/Irfan_Shaikh16/",
+  "avatar_url": "https://assets.leetcode.com/users/PYbfYD0fGO/avatar_1786545372.png",
+  "total_solved": 11,
+  "easy_solved": 7,
+  "medium_solved": 4,
+  "hard_solved": 0,
+  "total_ac_submissions": 17,
+  "global_ranking": 5000001,
+  "reputation": 0,
+  "contest_rating": null,
+  "contest_global_ranking": null,
+  "contest_attended_count": null,
+  "contest_top_percentage": null,
+  "active_years": [
+    2026
+  ],
+  "current_streak": 4,
+  "longest_streak": 4,
+  "total_active_days": 11,
+  "calendar_year": 2026,
+  "daily_activity": {
+    "2026-08-13": 3,
+    "2026-09-21": 1,
+    "2026-09-22": 3,
+    "2026-09-23": 2,
+    "2026-12-04": 2,
+    "2026-12-05": 1,
+    "2026-12-06": 3,
+    "2026-12-07": 3,
+    "2026-12-14": 2,
+    "2026-12-15": 2,
+    "2026-12-24": 1
+  },
+  "weekly_activity": [
+    {
+      "period": "2026-W33",
+      "count": 3
+    },
+    {
+      "period": "2026-W39",
+      "count": 6
+    },
+    {
+      "period": "2026-W49",
+      "count": 6
+    },
+    {
+      "period": "2026-W50",
+      "count": 3
+    },
+    {
+      "period": "2026-W51",
+      "count": 4
+    },
+    {
+      "period": "2026-W52",
+      "count": 1
+    }
+  ],
+  "monthly_activity": [
+    {
+      "period": "2026-08",
+      "count": 3
+    },
+    {
+      "period": "2026-09",
+      "count": 6
+    },
+    {
+      "period": "2026-12",
+      "count": 14
+    }
+  ],
+  "recent_accepted_submissions": [
+    {
+      "id": "2224038157",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "submitted_at": "2026-12-24T14:27:54+00:00",
+      "date": "2026-12-24",
+      "question_url": "https://leetcode.com/problems/reverse-string"
+    },
+    {
+      "id": "2216697261",
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "submitted_at": "2026-12-14T07:58:34+00:00",
+      "date": "2026-12-14",
+      "question_url": "https://leetcode.com/problems/container-with-most-water"
+    },
+    {
+      "id": "2211603354",
+      "title": "3Sum",
+      "slug": "3sum",
+      "submitted_at": "2026-12-07T15:10:59+00:00",
+      "date": "2026-12-07",
+      "question_url": "https://leetcode.com/problems/3sum"
+    },
+    {
+      "id": "2209781475",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "submitted_at": "2026-12-05T06:26:15+00:00",
+      "date": "2026-12-05",
+      "question_url": "https://leetcode.com/problems/valid-palindrome"
+    },
+    {
+      "id": "2209369135",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "submitted_at": "2026-12-04T13:49:04+00:00",
+      "date": "2026-12-04",
+      "question_url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted"
+    },
+    {
+      "id": "2150921751",
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
+      "submitted_at": "2026-09-23T13:36:14+00:00",
+      "date": "2026-09-23",
+      "question_url": "https://leetcode.com/problems/richest-customer-wealth"
+    },
+    {
+      "id": "2150912536",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "submitted_at": "2026-09-23T13:27:02+00:00",
+      "date": "2026-09-23",
+      "question_url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero"
+    },
+    {
+      "id": "2149797528",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "submitted_at": "2026-09-22T14:07:40+00:00",
+      "date": "2026-09-22",
+      "question_url": "https://leetcode.com/problems/fizz-buzz"
+    },
+    {
+      "id": "2148803439",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "submitted_at": "2026-09-21T15:41:26+00:00",
+      "date": "2026-09-21",
+      "question_url": "https://leetcode.com/problems/concatenation-of-array"
+    },
+    {
+      "id": "2105149284",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "submitted_at": "2026-08-13T07:50:55+00:00",
+      "date": "2026-08-13",
+      "question_url": "https://leetcode.com/problems/two-sum"
+    },
+    {
+      "id": "2105124608",
+      "title": "Rank Scores",
+      "slug": "rank-scores",
+      "submitted_at": "2026-08-13T07:19:41+00:00",
+      "date": "2026-08-13",
+      "question_url": "https://leetcode.com/problems/rank-scores"
+    }
+  ],
+  "fetched_at": "2026-12-24T15:30:22+00:00",
+  "source_status": "live",
+  "sync_metadata": {
+    "source": "LeetCode",
+    "last_attempted_at": "2026-12-24T15:30:22+00:00",
+    "last_successful_at": "2026-12-24T15:30:22+00:00",
+    "status": "live",
+    "last_error": null,
+    "cache_status": "fresh",
+    "is_stale": false
+  }
+}

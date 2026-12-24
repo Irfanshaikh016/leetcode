@@ -1,18 +1,47 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T14:51:51+00:00",
+    "generated_at": "2026-12-24T15:32:23+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
     "repository_url": "https://github.com/Irfanshaikh016/leetcode",
     "repository_name": "leetcode",
     "default_branch": "main",
-    "schema_version": "1.0.0",
+    "schema_version": "2.0.0",
     "duplicates_merged": 0,
     "incomplete_records_count": 0,
     "validation_warnings": [
       "gfg-string-palindromic-ignoring-spaces4723: Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'"
     ]
+  },
+  "synchronization": {
+    "github_repository": {
+      "source": "GitHub",
+      "last_attempted_at": "2026-12-24T15:32:23+00:00",
+      "last_successful_at": "2026-12-24T15:32:23+00:00",
+      "status": "live",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
+    },
+    "leetcode_profile": {
+      "source": "LeetCode",
+      "last_attempted_at": "2026-12-24T15:30:22+00:00",
+      "last_successful_at": "2026-12-24T15:30:22+00:00",
+      "status": "cached",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
+    },
+    "gfg_profile": {
+      "source": "GeeksforGeeks",
+      "last_attempted_at": "2026-12-24T15:30:20+00:00",
+      "last_successful_at": "2026-12-24T15:30:20+00:00",
+      "status": "cached",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
+    }
   },
   "summary": {
     "total_platform_solved": 17,
@@ -26,6 +55,8 @@
     "gfg_marks_earned": 15,
     "gfg_profile_solved": 7,
     "gfg_coding_score": 17,
+    "leetcode_profile_solved": 11,
+    "leetcode_contest_rating": null,
     "cross_platform_matches": [
       {
         "concept_key": "container with most water",
@@ -3894,7 +3925,7 @@
           "count": 2
         },
         {
-          "name": "Greedy",
+          "name": "Greedy Algorithms",
           "count": 1
         },
         {
@@ -4217,7 +4248,7 @@
           "total": 4
         },
         {
-          "topic": "Greedy",
+          "topic": "Greedy Algorithms",
           "LeetCode": 1,
           "GeeksforGeeks": 1,
           "total": 2
@@ -4235,12 +4266,6 @@
           "total": 2
         },
         {
-          "topic": "Binary Search",
-          "LeetCode": 0,
-          "GeeksforGeeks": 1,
-          "total": 1
-        },
-        {
           "topic": "Matrix",
           "LeetCode": 1,
           "GeeksforGeeks": 0,
@@ -4252,9 +4277,210 @@
           "language": "Python",
           "LeetCode": 10,
           "GeeksforGeeks": 7,
-          "total": 17
+          "total": 17,
+          "percentage": 100.0
         }
       ]
+    }
+  },
+  "leetcode_profile": {
+    "username": "Irfan_Shaikh16",
+    "real_name": "PYbfYD0fGO",
+    "profile_url": "https://leetcode.com/u/Irfan_Shaikh16/",
+    "avatar_url": "https://assets.leetcode.com/users/PYbfYD0fGO/avatar_1786545372.png",
+    "total_solved": 11,
+    "easy_solved": 7,
+    "medium_solved": 4,
+    "hard_solved": 0,
+    "total_ac_submissions": 17,
+    "global_ranking": 5000001,
+    "reputation": 0,
+    "contest_rating": null,
+    "contest_global_ranking": null,
+    "contest_attended_count": null,
+    "contest_top_percentage": null,
+    "active_years": [
+      2026
+    ],
+    "current_streak": 4,
+    "longest_streak": 4,
+    "total_active_days": 11,
+    "calendar_year": 2026,
+    "daily_activity": {
+      "2026-08-13": 3,
+      "2026-09-21": 1,
+      "2026-09-22": 3,
+      "2026-09-23": 2,
+      "2026-12-04": 2,
+      "2026-12-05": 1,
+      "2026-12-06": 3,
+      "2026-12-07": 3,
+      "2026-12-14": 2,
+      "2026-12-15": 2,
+      "2026-12-24": 1
+    },
+    "weekly_activity": [
+      {
+        "period": "2026-W33",
+        "count": 3
+      },
+      {
+        "period": "2026-W39",
+        "count": 6
+      },
+      {
+        "period": "2026-W49",
+        "count": 6
+      },
+      {
+        "period": "2026-W50",
+        "count": 3
+      },
+      {
+        "period": "2026-W51",
+        "count": 4
+      },
+      {
+        "period": "2026-W52",
+        "count": 1
+      }
+    ],
+    "monthly_activity": [
+      {
+        "period": "2026-08",
+        "count": 3
+      },
+      {
+        "period": "2026-09",
+        "count": 6
+      },
+      {
+        "period": "2026-12",
+        "count": 14
+      }
+    ],
+    "recent_accepted_submissions": [
+      {
+        "id": "2224038157",
+        "title": "Reverse String",
+        "slug": "reverse-string",
+        "submitted_at": "2026-12-24T14:27:54+00:00",
+        "date": "2026-12-24",
+        "question_url": "https://leetcode.com/problems/reverse-string",
+        "in_repository": true,
+        "repo_solution_path": "344-reverse-string/reverse-string.py"
+      },
+      {
+        "id": "2216697261",
+        "title": "Container With Most Water",
+        "slug": "container-with-most-water",
+        "submitted_at": "2026-12-14T07:58:34+00:00",
+        "date": "2026-12-14",
+        "question_url": "https://leetcode.com/problems/container-with-most-water",
+        "in_repository": true,
+        "repo_solution_path": "11-container-with-most-water/container-with-most-water.py"
+      },
+      {
+        "id": "2211603354",
+        "title": "3Sum",
+        "slug": "3sum",
+        "submitted_at": "2026-12-07T15:10:59+00:00",
+        "date": "2026-12-07",
+        "question_url": "https://leetcode.com/problems/3sum",
+        "in_repository": true,
+        "repo_solution_path": "15-3sum/3sum.py"
+      },
+      {
+        "id": "2209781475",
+        "title": "Valid Palindrome",
+        "slug": "valid-palindrome",
+        "submitted_at": "2026-12-05T06:26:15+00:00",
+        "date": "2026-12-05",
+        "question_url": "https://leetcode.com/problems/valid-palindrome",
+        "in_repository": true,
+        "repo_solution_path": "125-valid-palindrome/valid-palindrome.py"
+      },
+      {
+        "id": "2209369135",
+        "title": "Two Sum II - Input Array Is Sorted",
+        "slug": "two-sum-ii-input-array-is-sorted",
+        "submitted_at": "2026-12-04T13:49:04+00:00",
+        "date": "2026-12-04",
+        "question_url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted",
+        "in_repository": true,
+        "repo_solution_path": "167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py"
+      },
+      {
+        "id": "2150921751",
+        "title": "Richest Customer Wealth",
+        "slug": "richest-customer-wealth",
+        "submitted_at": "2026-09-23T13:36:14+00:00",
+        "date": "2026-09-23",
+        "question_url": "https://leetcode.com/problems/richest-customer-wealth",
+        "in_repository": true,
+        "repo_solution_path": "1791-richest-customer-wealth/richest-customer-wealth.py"
+      },
+      {
+        "id": "2150912536",
+        "title": "Number of Steps to Reduce a Number to Zero",
+        "slug": "number-of-steps-to-reduce-a-number-to-zero",
+        "submitted_at": "2026-09-23T13:27:02+00:00",
+        "date": "2026-09-23",
+        "question_url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero",
+        "in_repository": true,
+        "repo_solution_path": "1444-number-of-steps-to-reduce-a-number-to-zero/number-of-steps-to-reduce-a-number-to-zero.py"
+      },
+      {
+        "id": "2149797528",
+        "title": "Fizz Buzz",
+        "slug": "fizz-buzz",
+        "submitted_at": "2026-09-22T14:07:40+00:00",
+        "date": "2026-09-22",
+        "question_url": "https://leetcode.com/problems/fizz-buzz",
+        "in_repository": true,
+        "repo_solution_path": "412-fizz-buzz/fizz-buzz.py"
+      },
+      {
+        "id": "2148803439",
+        "title": "Concatenation of Array",
+        "slug": "concatenation-of-array",
+        "submitted_at": "2026-09-21T15:41:26+00:00",
+        "date": "2026-09-21",
+        "question_url": "https://leetcode.com/problems/concatenation-of-array",
+        "in_repository": true,
+        "repo_solution_path": "2058-concatenation-of-array/concatenation-of-array.py"
+      },
+      {
+        "id": "2105149284",
+        "title": "Two Sum",
+        "slug": "two-sum",
+        "submitted_at": "2026-08-13T07:50:55+00:00",
+        "date": "2026-08-13",
+        "question_url": "https://leetcode.com/problems/two-sum",
+        "in_repository": true,
+        "repo_solution_path": "1-two-sum/two-sum.py"
+      },
+      {
+        "id": "2105124608",
+        "title": "Rank Scores",
+        "slug": "rank-scores",
+        "submitted_at": "2026-08-13T07:19:41+00:00",
+        "date": "2026-08-13",
+        "question_url": "https://leetcode.com/problems/rank-scores",
+        "in_repository": false,
+        "repo_solution_path": null
+      }
+    ],
+    "fetched_at": "2026-12-24T15:30:22+00:00",
+    "source_status": "cached",
+    "sync_metadata": {
+      "source": "LeetCode",
+      "last_attempted_at": "2026-12-24T15:30:22+00:00",
+      "last_successful_at": "2026-12-24T15:30:22+00:00",
+      "status": "cached",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
     }
   },
   "gfg_profile": {
@@ -4267,7 +4493,7 @@
     "monthly_score": 17,
     "total_problems_solved": 7,
     "institute_name": null,
-    "institute_rank": "0",
+    "institute_rank": null,
     "articles_published": 0,
     "potd_current_streak": 0,
     "potd_longest_streak": 0,
@@ -4293,6 +4519,7 @@
       {
         "gfg_id": "700889",
         "slug": "reverse-an-array",
+        "normalized_title": "reverse array",
         "title": "Reverse Array",
         "raw_difficulty": "Easy",
         "difficulty": "Easy",
@@ -4306,6 +4533,7 @@
       {
         "gfg_id": "700147",
         "slug": "selection-sort",
+        "normalized_title": "selection sort",
         "title": "Selection Sort",
         "raw_difficulty": "Easy",
         "difficulty": "Easy",
@@ -4319,6 +4547,7 @@
       {
         "gfg_id": "701939",
         "slug": "container-with-most-water0535",
+        "normalized_title": "container with most water",
         "title": "Container With Most Water",
         "raw_difficulty": "Medium",
         "difficulty": "Medium",
@@ -4332,6 +4561,7 @@
       {
         "gfg_id": "700466",
         "slug": "find-triplets-with-zero-sum",
+        "normalized_title": "check triplet with 0 sum",
         "title": "Check Triplet With 0 Sum",
         "raw_difficulty": "Medium",
         "difficulty": "Medium",
@@ -4345,6 +4575,7 @@
       {
         "gfg_id": "702983",
         "slug": "string-palindromic-ignoring-spaces4723",
+        "normalized_title": "palindrome sentence",
         "title": "Palindrome Sentence",
         "raw_difficulty": "Easy",
         "difficulty": "Easy",
@@ -4358,6 +4589,7 @@
       {
         "gfg_id": "705371",
         "slug": "check-palindrome--141628",
+        "normalized_title": "check palindrome ignoring case",
         "title": "Check Palindrome Ignoring Case",
         "raw_difficulty": "Basic",
         "difficulty": "Easy",
@@ -4371,6 +4603,7 @@
       {
         "gfg_id": "703289",
         "slug": "segregate-0s-and-1s5106",
+        "normalized_title": "segregate 0s and 1s",
         "title": "Segregate 0s and 1s",
         "raw_difficulty": "Easy",
         "difficulty": "Easy",
@@ -4382,8 +4615,17 @@
         "repo_solution_path": "Segregate 0s and 1s.md"
       }
     ],
-    "fetched_at": "2026-12-24T14:51:51+00:00",
-    "source_status": "live"
+    "fetched_at": "2026-12-24T15:30:20+00:00",
+    "source_status": "cached",
+    "sync_metadata": {
+      "source": "GeeksforGeeks",
+      "last_attempted_at": "2026-12-24T15:30:20+00:00",
+      "last_successful_at": "2026-12-24T15:30:20+00:00",
+      "status": "cached",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
+    }
   },
   "problems": [
     {
@@ -4530,8 +4772,7 @@
       "readme_path": "Selection Sort.md",
       "topics": [
         "Sorting",
-        "Arrays",
-        "Binary Search"
+        "Arrays"
       ],
       "topics_source": "detected",
       "marks": 2,
@@ -4610,7 +4851,7 @@
       "topics": [
         "Two Pointers",
         "Arrays",
-        "Greedy"
+        "Greedy Algorithms"
       ],
       "topics_source": "detected",
       "marks": null,
@@ -4672,7 +4913,7 @@
       "topics": [
         "Two Pointers",
         "Arrays",
-        "Greedy"
+        "Greedy Algorithms"
       ],
       "topics_source": "detected",
       "marks": 4,

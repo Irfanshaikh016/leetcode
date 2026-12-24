@@ -36,6 +36,16 @@
       "type": "object",
       "required": ["leetcode", "geeksforgeeks", "combined"]
     },
+    "synchronization": {
+      "type": "object",
+      "required": ["github_repository", "leetcode_profile", "gfg_profile"]
+    },
+    "leetcode_profile": {
+      "type": ["object", "null"]
+    },
+    "gfg_profile": {
+      "type": ["object", "null"]
+    },
     "problems": {
       "type": "array",
       "items": {

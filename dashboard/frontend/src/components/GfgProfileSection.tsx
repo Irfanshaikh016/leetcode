@@ -122,6 +122,20 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
 
   const inRepoCount = profile.solved_problems.filter((p) => p.in_repository).length;
 
+  const formatVal = (v: number | string | null | undefined, suffix = ''): string => {
+    if (v === null || v === undefined) return 'Unavailable';
+    return `${v}${suffix}`;
+  };
+
+  const syncLabel =
+    profile.source_status === 'live'
+      ? 'Live Sync'
+      : profile.source_status === 'cached'
+      ? 'Cached Fallback'
+      : 'Unavailable';
+
+  const lastOk = profile.sync_metadata?.last_successful_at ?? profile.fetched_at;
+
   return (
     <div className="space-y-6">
       {/* Profile Identity Header */}
@@ -148,15 +162,20 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
                   @{profile.handle}
                 </span>
                 <span className="px-2 py-0.5 rounded text-[11px] font-medium bg-[#0D0D0D] border border-[#262626] text-neutral-300">
-                  {profile.source_status === 'live' ? 'Live Sync' : 'Cached Snapshot'}
+                  {syncLabel}
                 </span>
               </div>
               <p className="text-xs text-neutral-400 mt-1">
-                Synced from GeeksforGeeks Coding Score &amp; Activity ·{' '}
+                Synced from GeeksforGeeks Coding Score &amp; Activity · Last successful update:{' '}
                 <span className="font-mono text-neutral-300">
-                  {formatSyncTimestamp(profile.fetched_at)}
+                  {lastOk ? formatSyncTimestamp(lastOk) : 'Unavailable'}
                 </span>
               </p>
+              {profile.sync_metadata?.last_error && (
+                <p className="text-[11px] text-amber-300 mt-0.5">
+                  Note: {profile.sync_metadata.last_error}
+                </p>
+              )}
             </div>
           </div>
 
@@ -179,10 +198,10 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
               <Trophy className="w-3.5 h-3.5 text-amber-400" />
             </div>
             <div className="text-2xl font-mono font-semibold text-neutral-100 mt-1.5">
-              {profile.coding_score}
+              {formatVal(profile.coding_score)}
             </div>
             <div className="text-[11px] text-neutral-500 mt-0.5">
-              Monthly: {profile.monthly_score}
+              Monthly: {formatVal(profile.monthly_score)}
             </div>
           </div>
 
@@ -192,7 +211,7 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
             </div>
             <div className="text-2xl font-mono font-semibold text-emerald-400 mt-1.5">
-              {profile.total_problems_solved}
+              {formatVal(profile.total_problems_solved)}
             </div>
             <div className="text-[11px] text-neutral-500 mt-0.5">
               {inRepoCount} pushed to GitHub
@@ -205,10 +224,10 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
               <Flame className="w-3.5 h-3.5 text-orange-400" />
             </div>
             <div className="text-2xl font-mono font-semibold text-neutral-100 mt-1.5">
-              {profile.potd_current_streak}d
+              {formatVal(profile.potd_current_streak, 'd')}
             </div>
             <div className="text-[11px] text-neutral-500 mt-0.5">
-              Longest: {profile.potd_longest_streak}d
+              Longest: {formatVal(profile.potd_longest_streak, 'd')}
             </div>
           </div>
 
@@ -218,7 +237,7 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
               <CalendarDays className="w-3.5 h-3.5 text-emerald-400" />
             </div>
             <div className="text-2xl font-mono font-semibold text-neutral-100 mt-1.5">
-              {profile.potd_solved}
+              {formatVal(profile.potd_solved)}
             </div>
             <div className="text-[11px] text-neutral-500 mt-0.5">Problem of the Day</div>
           </div>
@@ -229,7 +248,7 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
               <Award className="w-3.5 h-3.5 text-amber-400" />
             </div>
             <div className="text-2xl font-mono font-semibold text-neutral-100 mt-1.5">
-              {profile.institute_rank}
+              {profile.institute_rank ?? 'N/A'}
             </div>
             <div className="text-[11px] text-neutral-500 mt-0.5">
               {profile.institute_name ?? 'No institute set'}
@@ -242,7 +261,7 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
               <FileText className="w-3.5 h-3.5 text-neutral-400" />
             </div>
             <div className="text-2xl font-mono font-semibold text-neutral-100 mt-1.5">
-              {profile.articles_published}
+              {formatVal(profile.articles_published)}
             </div>
             <div className="text-[11px] text-neutral-500 mt-0.5">Published</div>
           </div>
@@ -289,17 +308,18 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
 
           <div className="space-y-2.5 mt-2">
             {GFG_DIFF_SPECS.map((spec) => {
-              const count = profile.difficulty_counts[spec.key] ?? 0;
+              const count = profile.difficulty_counts[spec.key];
+              const total = profile.total_problems_solved ?? 0;
               const pct =
-                profile.total_problems_solved > 0
-                  ? Math.round((count / profile.total_problems_solved) * 100)
+                total > 0 && count !== null && count !== undefined
+                  ? Math.round((count / total) * 100)
                   : 0;
               return (
                 <div key={spec.key} className="space-y-1 text-xs">
                   <div className="flex items-center justify-between">
                     <span className="text-neutral-300 font-medium">{spec.key}</span>
                     <span className="font-mono text-neutral-400">
-                      {count} ({pct}%)
+                      {count !== null && count !== undefined ? `${count} (${pct}%)` : 'Unavailable'}
                     </span>
                   </div>
                   <div className="h-2 rounded-full bg-[#0D0D0D] border border-[#262626] overflow-hidden">
@@ -319,7 +339,9 @@ export function GfgProfileSection({ profile, repoUrl, defaultBranch }: GfgProfil
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
               <div>
                 <h3 className="text-base font-semibold text-neutral-100">
-                  {profile.year_submissions_count} Submissions in Year {profile.heatmap_year}
+                  {profile.year_submissions_count !== null
+                    ? `${profile.year_submissions_count} Submissions in Year ${profile.heatmap_year}`
+                    : `Submissions in Year ${profile.heatmap_year} (Unavailable)`}
                 </h3>
                 <p className="text-xs text-neutral-400 mt-0.5">
                   Daily submission heatmap from your GeeksforGeeks profile

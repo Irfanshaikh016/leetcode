@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-24T15:32:23+00:00",
+  "dataset_hash": "23b95cdc6d66a082",
+  "schema_version": "2.0.0",
+  "summary": {
+    "total_platform_solved": 17,
+    "total_unique_concepts": 16,
+    "leetcode_solved": 10,
+    "gfg_solved": 7
+  },
+  "synchronization": {
+    "github_repository": {
+      "source": "GitHub",
+      "last_attempted_at": "2026-12-24T15:32:23+00:00",
+      "last_successful_at": "2026-12-24T15:32:23+00:00",
+      "status": "live",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
+    },
+    "leetcode_profile": {
+      "source": "LeetCode",
+      "last_attempted_at": "2026-12-24T15:30:22+00:00",
+      "last_successful_at": "2026-12-24T15:30:22+00:00",
+      "status": "cached",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
+    },
+    "gfg_profile": {
+      "source": "GeeksforGeeks",
+      "last_attempted_at": "2026-12-24T15:30:20+00:00",
+      "last_successful_at": "2026-12-24T15:30:20+00:00",
+      "status": "cached",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
+    }
+  }
+}

@@ -41,7 +41,10 @@ export function StatsGrid({ summary }: StatsGridProps) {
     {
       label: 'LeetCode Solved',
       value: summary.leetcode_solved,
-      sub: 'Problem folders scanned',
+      sub:
+        summary.leetcode_profile_solved != null
+          ? `${summary.leetcode_profile_solved} on LeetCode profile · ${summary.leetcode_solved} in repo`
+          : 'Problem folders scanned',
       icon: Code2,
       accent: 'text-amber-400',
       badge: 'LeetCode',

@@ -257,7 +257,7 @@ export function PlatformAnalytics({ analytics }: PlatformAnalyticsProps) {
                       <span className="font-medium text-neutral-200">{lang.language}</span>
                     </div>
                     <span className="font-mono text-neutral-400">
-                      LC {lang.LeetCode} · GFG {lang.GeeksforGeeks}
+                      {lang.total} ({lang.percentage ?? 100}%) · LC {lang.LeetCode} · GFG {lang.GeeksforGeeks}
                     </span>
                   </div>
                 ))}
