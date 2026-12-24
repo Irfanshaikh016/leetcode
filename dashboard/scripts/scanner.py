@@ -528,6 +528,31 @@ def cross_platform_concepts_summary(matches: List[Dict[str, Any]]) -> List[Dict[
     return matches
 
 
+def _preserve_timestamp_if_unchanged(dataset: Dict[str, Any], existing_path: Path) -> None:
+    """Keep existing generated_at when no repository data changed, avoiding noisy CI commits."""
+    if not existing_path.is_file():
+        return
+    try:
+        existing = json.loads(existing_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return
+
+    old_ts = existing.get("metadata", {}).get("generated_at")
+    new_ts = dataset.get("metadata", {}).get("generated_at")
+    if not old_ts:
+        return
+
+    existing_copy = json.loads(json.dumps(existing))
+    new_copy = json.loads(json.dumps(dataset))
+    existing_copy.get("metadata", {}).pop("generated_at", None)
+    new_copy.get("metadata", {}).pop("generated_at", None)
+
+    if existing_copy == new_copy:
+        dataset["metadata"]["generated_at"] = old_ts
+    else:
+        dataset["metadata"]["generated_at"] = new_ts
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Scan DSA repository and generate unified dashboard JSON.")
     parser.add_argument(
@@ -558,6 +583,7 @@ def main() -> int:
 
     ref_date = date.fromisoformat(args.reference_date) if args.reference_date else None
     dataset = scan_repository(args.repo_root.resolve(), reference_date=ref_date)
+    _preserve_timestamp_if_unchanged(dataset, args.output)
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
     serialized = json.dumps(dataset, indent=2, ensure_ascii=False) + "\n"
