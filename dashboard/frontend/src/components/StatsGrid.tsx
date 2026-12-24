@@ -49,7 +49,10 @@ export function StatsGrid({ summary }: StatsGridProps) {
     {
       label: 'GeeksforGeeks Solved',
       value: summary.gfg_solved,
-      sub: `${summary.gfg_marks_earned} GFG marks earned`,
+      sub:
+        summary.gfg_profile_solved != null
+          ? `${summary.gfg_profile_solved} on GFG profile · ${summary.gfg_coding_score ?? 0} score`
+          : `${summary.gfg_marks_earned} GFG marks earned`,
       icon: Award,
       accent: 'text-emerald-400',
       badge: 'GFG',

@@ -15,10 +15,12 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
+from gfg_profile import DEFAULT_GFG_HANDLE, load_or_fetch_gfg_profile  # noqa: E402
 from git_history import load_git_history  # noqa: E402
 from parsers import (  # noqa: E402
     is_gfg_markdown_file,
     is_leetcode_folder,
+    normalize_concept_key,
     parse_gfg_markdown,
     parse_leetcode_folder,
 )
@@ -435,9 +437,50 @@ def build_analytics(records: List[Dict[str, Any]]) -> Dict[str, Any]:
     }
 
 
+def enrich_with_gfg_profile(
+    records: List[Dict[str, Any]],
+    gfg_profile: Optional[Dict[str, Any]],
+) -> Optional[Dict[str, Any]]:
+    """Cross-reference repo GFG records with live GFG profile data and mark repo sync status."""
+    if not gfg_profile:
+        return None
+
+    profile_copy = json.loads(json.dumps(gfg_profile))
+    repo_by_slug: Dict[str, Dict[str, Any]] = {}
+    for rec in records:
+        if rec["platform"] == "GeeksforGeeks" and rec.get("slug"):
+            repo_by_slug[str(rec["slug"]).lower()] = rec
+
+    for p_entry in profile_copy.get("solved_problems", []):
+        slug = str(p_entry.get("slug", "")).lower()
+        repo_rec = repo_by_slug.get(slug)
+        if repo_rec:
+            p_entry["in_repository"] = True
+            p_entry["repo_solution_path"] = repo_rec["solution_path"]
+
+            if repo_rec.get("difficulty") == "Unknown" and p_entry.get("difficulty") != "Unknown":
+                repo_rec["difficulty"] = p_entry["difficulty"]
+                repo_rec["raw_difficulty"] = p_entry.get("raw_difficulty")
+                repo_rec["difficulty_source"] = "gfg_profile"
+                repo_rec["metadata_warnings"] = [
+                    w for w in repo_rec.get("metadata_warnings", []) if w != "Missing difficulty metadata"
+                ]
+
+            official_title = p_entry.get("title")
+            if official_title and repo_rec.get("title", "").lower() in {"easy", "medium", "hard", "basic", "school"}:
+                repo_rec["display_subtitle"] = official_title
+                repo_rec["concept_key"] = normalize_concept_key(official_title)
+        else:
+            p_entry["in_repository"] = False
+            p_entry["repo_solution_path"] = None
+
+    return profile_copy
+
+
 def scan_repository(
     repo_root: Path,
     reference_date: Optional[date] = None,
+    gfg_profile: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """Scan repository root for LeetCode folders and GFG root Markdown files and build unified dataset."""
     if reference_date is None:
@@ -453,6 +496,7 @@ def scan_repository(
             raw_records.append(parse_gfg_markdown(entry, file_commits))
 
     records, duplicates_merged = merge_duplicate_records(raw_records)
+    enriched_gfg_profile = enrich_with_gfg_profile(records, gfg_profile)
     unique_concepts_count, cross_platform_matches = annotate_unique_concepts(records)
 
     # Sort newest activity first, then title
@@ -511,11 +555,14 @@ def scan_repository(
             "total_active_days": combined_metrics["active_days"],
             "total_submissions_tracked": total_submissions_tracked,
             "gfg_marks_earned": analytics["geeksforgeeks"]["marks_earned"],
+            "gfg_profile_solved": enriched_gfg_profile["total_problems_solved"] if enriched_gfg_profile else None,
+            "gfg_coding_score": enriched_gfg_profile["coding_score"] if enriched_gfg_profile else None,
             "cross_platform_matches": cross_platform_concepts_summary(cross_platform_matches),
         },
         "difficulty_distribution": difficulty_distribution,
         "heatmap": heatmap,
         "analytics": analytics,
+        "gfg_profile": enriched_gfg_profile,
         "problems": records,
     }
 
@@ -539,6 +586,7 @@ def _preserve_timestamp_if_unchanged(dataset: Dict[str, Any], existing_path: Pat
 
     old_ts = existing.get("metadata", {}).get("generated_at")
     new_ts = dataset.get("metadata", {}).get("generated_at")
+    old_gfg_ts = (existing.get("gfg_profile") or {}).get("fetched_at")
     if not old_ts:
         return
 
@@ -546,9 +594,17 @@ def _preserve_timestamp_if_unchanged(dataset: Dict[str, Any], existing_path: Pat
     new_copy = json.loads(json.dumps(dataset))
     existing_copy.get("metadata", {}).pop("generated_at", None)
     new_copy.get("metadata", {}).pop("generated_at", None)
+    if isinstance(existing_copy.get("gfg_profile"), dict):
+        existing_copy["gfg_profile"].pop("fetched_at", None)
+        existing_copy["gfg_profile"].pop("source_status", None)
+    if isinstance(new_copy.get("gfg_profile"), dict):
+        new_copy["gfg_profile"].pop("fetched_at", None)
+        new_copy["gfg_profile"].pop("source_status", None)
 
     if existing_copy == new_copy:
         dataset["metadata"]["generated_at"] = old_ts
+        if isinstance(dataset.get("gfg_profile"), dict) and old_gfg_ts:
+            dataset["gfg_profile"]["fetched_at"] = old_gfg_ts
     else:
         dataset["metadata"]["generated_at"] = new_ts
 
@@ -579,10 +635,40 @@ def main() -> int:
         default=None,
         help="Optional YYYY-MM-DD reference date for deterministic streak/heatmap calculation",
     )
+    parser.add_argument(
+        "--gfg-handle",
+        type=str,
+        default=DEFAULT_GFG_HANDLE,
+        help="Public GeeksforGeeks profile handle to sync",
+    )
+    parser.add_argument(
+        "--offline-gfg",
+        action="store_true",
+        help="Skip live GeeksforGeeks network fetch and use cached gfg-profile.json if available",
+    )
+    parser.add_argument(
+        "--no-gfg-profile",
+        action="store_true",
+        help="Disable GeeksforGeeks profile sync entirely",
+    )
     args = parser.parse_args()
 
     ref_date = date.fromisoformat(args.reference_date) if args.reference_date else None
-    dataset = scan_repository(args.repo_root.resolve(), reference_date=ref_date)
+    gfg_cache_path = args.output.parent / "gfg-profile.json"
+    gfg_profile_data = None
+    if not args.no_gfg_profile:
+        gfg_profile_data = load_or_fetch_gfg_profile(
+            cache_path=gfg_cache_path,
+            handle=args.gfg_handle,
+            fetch_live=not args.offline_gfg,
+            year=ref_date.year if ref_date else None,
+        )
+
+    dataset = scan_repository(
+        args.repo_root.resolve(),
+        reference_date=ref_date,
+        gfg_profile=gfg_profile_data,
+    )
     _preserve_timestamp_if_unchanged(dataset, args.output)
 
     args.output.parent.mkdir(parents=True, exist_ok=True)

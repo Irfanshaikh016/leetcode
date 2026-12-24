@@ -1,14 +1,17 @@
 import { useCallback, useEffect, useState } from 'react';
-import { AlertCircle, Database, RefreshCw } from 'lucide-react';
+import { AlertCircle, Database, LayoutDashboard, RefreshCw, Trophy } from 'lucide-react';
 import { CodePreviewModal } from './components/CodePreviewModal';
 import { ContributionHeatmap } from './components/ContributionHeatmap';
 import { DifficultyBreakdown } from './components/DifficultyBreakdown';
+import { GfgProfileSection } from './components/GfgProfileSection';
 import { Header } from './components/Header';
 import { PlatformAnalytics } from './components/PlatformAnalytics';
 import { ProblemExplorer } from './components/ProblemExplorer';
 import { StatsGrid } from './components/StatsGrid';
 import type { DsaDataset, ProblemRecord } from './types/dashboard';
 import { fetchDsaDataset } from './utils/dataLoader';
+
+type DashboardView = 'unified' | 'gfg_profile';
 
 export function App() {
   const [dataset, setDataset] = useState<DsaDataset | null>(null);
@@ -17,6 +20,7 @@ export function App() {
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [selectedProblem, setSelectedProblem] = useState<ProblemRecord | null>(null);
+  const [view, setView] = useState<DashboardView>('unified');
 
   const loadData = useCallback(async (forceRefresh = false) => {
     if (forceRefresh) {
@@ -98,6 +102,44 @@ export function App() {
       />
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+        {dataset.gfg_profile && (
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-1">
+            <div className="inline-flex p-1 rounded-xl bg-[#171717] border border-[#262626] self-start">
+              <button
+                type="button"
+                onClick={() => setView('unified')}
+                className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-medium transition-colors ${
+                  view === 'unified'
+                    ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
+                    : 'text-neutral-400 hover:text-neutral-200 border border-transparent'
+                }`}
+              >
+                <LayoutDashboard className="w-3.5 h-3.5" />
+                Unified DSA Overview
+              </button>
+              <button
+                type="button"
+                onClick={() => setView('gfg_profile')}
+                className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-medium transition-colors ${
+                  view === 'gfg_profile'
+                    ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
+                    : 'text-neutral-400 hover:text-neutral-200 border border-transparent'
+                }`}
+              >
+                <Trophy className="w-3.5 h-3.5 text-amber-400" />
+                GFG Profile ({dataset.gfg_profile.handle})
+              </button>
+            </div>
+
+            <div className="text-xs text-neutral-400 bg-[#171717] border border-[#262626] rounded-lg px-3 py-2 flex items-center gap-2 self-start sm:self-auto">
+              <span className="text-emerald-400 font-medium">GFG Live Sync:</span>
+              <span className="font-mono text-neutral-200">
+                Score {dataset.gfg_profile.coding_score} · {dataset.gfg_profile.total_problems_solved} solved
+              </span>
+            </div>
+          </div>
+        )}
+
         {error && (
           <div className="bg-red-500/10 border border-red-500/30 rounded-xl px-4 py-3 text-xs text-red-300 flex items-center justify-between">
             <span>Refresh failed: {error}</span>
@@ -111,28 +153,38 @@ export function App() {
           </div>
         )}
 
-        <StatsGrid summary={dataset.summary} />
+        {view === 'gfg_profile' && dataset.gfg_profile ? (
+          <GfgProfileSection
+            profile={dataset.gfg_profile}
+            repoUrl={dataset.metadata.repository_url}
+            defaultBranch={dataset.metadata.default_branch}
+          />
+        ) : (
+          <>
+            <StatsGrid summary={dataset.summary} />
 
-        <div className="grid grid-cols-1 xl:grid-cols-3 gap-4">
-          <div className="xl:col-span-1">
-            <DifficultyBreakdown
-              distribution={dataset.difficulty_distribution}
-              totalSolved={dataset.summary.total_platform_solved}
+            <div className="grid grid-cols-1 xl:grid-cols-3 gap-4">
+              <div className="xl:col-span-1">
+                <DifficultyBreakdown
+                  distribution={dataset.difficulty_distribution}
+                  totalSolved={dataset.summary.total_platform_solved}
+                />
+              </div>
+              <div className="xl:col-span-2">
+                <ContributionHeatmap heatmap={dataset.heatmap} />
+              </div>
+            </div>
+
+            <PlatformAnalytics analytics={dataset.analytics} />
+
+            <ProblemExplorer
+              problems={dataset.problems}
+              repoUrl={dataset.metadata.repository_url}
+              defaultBranch={dataset.metadata.default_branch}
+              onInspectProblem={setSelectedProblem}
             />
-          </div>
-          <div className="xl:col-span-2">
-            <ContributionHeatmap heatmap={dataset.heatmap} />
-          </div>
-        </div>
-
-        <PlatformAnalytics analytics={dataset.analytics} />
-
-        <ProblemExplorer
-          problems={dataset.problems}
-          repoUrl={dataset.metadata.repository_url}
-          defaultBranch={dataset.metadata.default_branch}
-          onInspectProblem={setSelectedProblem}
-        />
+          </>
+        )}
 
         <footer className="pt-2 pb-6 text-center text-xs text-neutral-500">
           Generated from{' '}

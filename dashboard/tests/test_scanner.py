@@ -268,3 +268,82 @@ def test_generated_svg_contains_dynamic_metrics() -> None:
     assert f">{summary['total_unique_concepts']}<" in svg
     assert f">{summary['leetcode_solved']}<" in svg
     assert f">{summary['gfg_solved']}<" in svg
+
+
+def test_gfg_profile_enriches_repo_difficulty_and_sync_status(tmp_path: Path) -> None:
+    """Verify live/cached GFG profile data enriches missing repo difficulties and tracks unsynced problems."""
+    (tmp_path / "Easy.md").write_text(
+        "## 01. Easy\n"
+        "[Question Link](https://www.geeksforgeeks.org/problems/string-palindromic-ignoring-spaces4723/1)\n"
+        "#### Solution 1 (Python)\n"
+        "- **Submitted:** 2026-12-05 12:15:13\n"
+        "- **Status:** Correct\n"
+        "- **Marks:** 2\n"
+        "```python\nclass Solution:\n    pass\n```\n",
+        encoding="utf-8",
+    )
+
+    mock_profile = {
+        "handle": "98irfan6lr2l",
+        "name": "Irfan Shaikh",
+        "profile_url": "https://www.geeksforgeeks.org/profile/98irfan6lr2l?tab=activity",
+        "coding_score": 17,
+        "monthly_score": 17,
+        "total_problems_solved": 2,
+        "institute_rank": "0",
+        "articles_published": 0,
+        "potd_current_streak": 0,
+        "potd_longest_streak": 0,
+        "potd_solved": 0,
+        "difficulty_counts": {"School": 0, "Basic": 0, "Easy": 2, "Medium": 0, "Hard": 0},
+        "heatmap_year": 2026,
+        "year_submissions_count": 2,
+        "daily_submissions": {"2026-12-05": 1, "2026-12-24": 1},
+        "solved_problems": [
+            {
+                "gfg_id": "702983",
+                "slug": "string-palindromic-ignoring-spaces4723",
+                "title": "Palindrome Sentence",
+                "raw_difficulty": "Easy",
+                "difficulty": "Easy",
+                "language": "Python",
+                "submitted_at": "2026-12-05 12:15:13",
+                "date": "2026-12-05",
+                "question_url": "https://www.geeksforgeeks.org/problems/string-palindromic-ignoring-spaces4723/1",
+                "in_repository": False,
+                "repo_solution_path": None,
+            },
+            {
+                "gfg_id": "700889",
+                "slug": "reverse-an-array",
+                "title": "Reverse Array",
+                "raw_difficulty": "Easy",
+                "difficulty": "Easy",
+                "language": "Python",
+                "submitted_at": "2026-12-24 20:10:30",
+                "date": "2026-12-24",
+                "question_url": "https://www.geeksforgeeks.org/problems/reverse-an-array/1",
+                "in_repository": False,
+                "repo_solution_path": None,
+            },
+        ],
+        "fetched_at": "2026-12-24T14:49:18+00:00",
+        "source_status": "live",
+    }
+
+    dataset = scan_repository(tmp_path, reference_date=date(2026, 12, 24), gfg_profile=mock_profile)
+    assert dataset["summary"]["gfg_solved"] == 1
+    assert dataset["summary"]["gfg_profile_solved"] == 2
+    assert dataset["summary"]["gfg_coding_score"] == 17
+
+    repo_prob = dataset["problems"][0]
+    assert repo_prob["difficulty"] == "Easy"
+    assert repo_prob["difficulty_source"] == "gfg_profile"
+    assert repo_prob["display_subtitle"] == "Palindrome Sentence"
+
+    gfg_list = dataset["gfg_profile"]["solved_problems"]
+    synced = next(p for p in gfg_list if p["slug"] == "string-palindromic-ignoring-spaces4723")
+    unsynced = next(p for p in gfg_list if p["slug"] == "reverse-an-array")
+    assert synced["in_repository"] is True
+    assert synced["repo_solution_path"] == "Easy.md"
+    assert unsynced["in_repository"] is False

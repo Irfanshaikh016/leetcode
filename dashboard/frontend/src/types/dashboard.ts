@@ -34,6 +34,8 @@ export interface ProblemRecord {
   title: string;
   display_subtitle: string | null;
   concept_key: string;
+  raw_difficulty?: string | null;
+  difficulty_source?: string | null;
   difficulty: Difficulty;
   language: string;
   languages: string[];
@@ -64,6 +66,8 @@ export interface ProblemRecord {
 }
 
 export interface DifficultyBucket {
+  raw_difficulty?: string | null;
+  difficulty_source?: string | null;
   difficulty: Difficulty;
   solved: number;
   platform_total: number | null;
@@ -126,7 +130,9 @@ export interface AnalyticsData {
       id: string;
       problem_id: string;
       title: string;
-      difficulty: Difficulty;
+      raw_difficulty?: string | null;
+  difficulty_source?: string | null;
+  difficulty: Difficulty;
       language: string;
       submission_date: string | null;
       activity_date_source: ActivityDateSource;
@@ -164,7 +170,9 @@ export interface AnalyticsData {
     monthly_trends: TrendPoint[];
     weekly_trends: TrendPoint[];
     difficulty_comparison: Array<{
-      difficulty: Difficulty;
+      raw_difficulty?: string | null;
+  difficulty_source?: string | null;
+  difficulty: Difficulty;
       LeetCode: number;
       GeeksforGeeks: number;
       total: number;
@@ -208,7 +216,47 @@ export interface DatasetSummary {
   total_active_days: number;
   total_submissions_tracked: number;
   gfg_marks_earned: number;
+  gfg_profile_solved?: number | null;
+  gfg_coding_score?: number | null;
   cross_platform_matches: CrossPlatformMatch[];
+}
+
+export interface GfgProfileProblem {
+  gfg_id: string;
+  slug: string;
+  title: string;
+  raw_difficulty: 'School' | 'Basic' | 'Easy' | 'Medium' | 'Hard';
+  difficulty: Difficulty;
+  language: string;
+  submitted_at: string | null;
+  date: string | null;
+  question_url: string | null;
+  in_repository: boolean;
+  repo_solution_path: string | null;
+}
+
+export interface GfgProfileData {
+  handle: string;
+  name: string;
+  profile_url: string;
+  profile_image_url?: string | null;
+  created_date?: string | null;
+  coding_score: number;
+  monthly_score: number;
+  total_problems_solved: number;
+  institute_name?: string | null;
+  institute_rank: string;
+  articles_published: number;
+  potd_current_streak: number;
+  potd_longest_streak: number;
+  potd_solved: number;
+  difficulty_counts: Record<'School' | 'Basic' | 'Easy' | 'Medium' | 'Hard', number>;
+  heatmap_year: number;
+  year_submissions_count: number;
+  daily_submissions: Record<string, number>;
+  solved_problems: GfgProfileProblem[];
+  fetched_at: string;
+  source_status: 'live' | 'cached' | 'unavailable';
 }
 
 export interface DsaDataset {
@@ -217,5 +265,6 @@ export interface DsaDataset {
   difficulty_distribution: DifficultyBucket[];
   heatmap: HeatmapData;
   analytics: AnalyticsData;
+  gfg_profile?: GfgProfileData | null;
   problems: ProblemRecord[];
 }

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T14:41:03+00:00",
+    "generated_at": "2026-12-24T14:49:19+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -11,14 +11,7 @@
     "duplicates_merged": 0,
     "incomplete_records_count": 0,
     "validation_warnings": [
-      "gfg-reverse-an-array: Missing difficulty metadata",
-      "gfg-selection-sort: Missing difficulty metadata",
-      "gfg-container-with-most-water0535: Missing difficulty metadata",
-      "gfg-find-triplets-with-zero-sum: Missing difficulty metadata",
-      "gfg-string-palindromic-ignoring-spaces4723: Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'",
-      "gfg-string-palindromic-ignoring-spaces4723: Missing difficulty metadata",
-      "gfg-check-palindrome--141628: Missing difficulty metadata",
-      "gfg-segregate-0s-and-1s5106: Missing difficulty metadata"
+      "gfg-string-palindromic-ignoring-spaces4723: Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'"
     ]
   },
   "summary": {
@@ -29,8 +22,10 @@
     "current_streak": 1,
     "longest_streak": 3,
     "total_active_days": 10,
-    "total_submissions_tracked": 30,
-    "gfg_marks_earned": 15,
+    "total_submissions_tracked": 29,
+    "gfg_marks_earned": 13,
+    "gfg_profile_solved": 7,
+    "gfg_coding_score": 17,
     "cross_platform_matches": [
       {
         "concept_key": "container with most water",
@@ -49,19 +44,19 @@
   "difficulty_distribution": [
     {
       "difficulty": "Easy",
-      "solved": 7,
+      "solved": 11,
       "platform_total": null,
-      "share_percentage": 41.2,
+      "share_percentage": 68.8,
       "leetcode_solved": 7,
-      "gfg_solved": 0
+      "gfg_solved": 4
     },
     {
       "difficulty": "Medium",
-      "solved": 3,
+      "solved": 5,
       "platform_total": null,
-      "share_percentage": 17.6,
+      "share_percentage": 31.2,
       "leetcode_solved": 3,
-      "gfg_solved": 0
+      "gfg_solved": 2
     },
     {
       "difficulty": "Hard",
@@ -73,11 +68,11 @@
     },
     {
       "difficulty": "Unknown",
-      "solved": 7,
+      "solved": 0,
       "platform_total": null,
-      "share_percentage": 41.2,
+      "share_percentage": 0.0,
       "leetcode_solved": 0,
-      "gfg_solved": 7
+      "gfg_solved": 0
     }
   ],
   "heatmap": {
@@ -4082,7 +4077,7 @@
         {
           "id": "gfg-string-palindromic-ignoring-spaces4723",
           "title": "Easy",
-          "display_subtitle": "String Palindromic Ignoring Spaces",
+          "display_subtitle": "Palindrome Sentence",
           "marks": 2,
           "accepted_solutions_count": 1,
           "submission_date": "2026-12-05",
@@ -4174,14 +4169,14 @@
         {
           "difficulty": "Easy",
           "LeetCode": 7,
-          "GeeksforGeeks": 0,
-          "total": 7
+          "GeeksforGeeks": 4,
+          "total": 11
         },
         {
           "difficulty": "Medium",
           "LeetCode": 3,
-          "GeeksforGeeks": 0,
-          "total": 3
+          "GeeksforGeeks": 2,
+          "total": 5
         },
         {
           "difficulty": "Hard",
@@ -4192,8 +4187,8 @@
         {
           "difficulty": "Unknown",
           "LeetCode": 0,
-          "GeeksforGeeks": 7,
-          "total": 7
+          "GeeksforGeeks": 0,
+          "total": 0
         }
       ],
       "topic_progress": [
@@ -4261,6 +4256,134 @@
         }
       ]
     }
+  },
+  "gfg_profile": {
+    "handle": "98irfan6lr2l",
+    "name": "Irfan Shaikh",
+    "profile_url": "https://www.geeksforgeeks.org/profile/98irfan6lr2l?tab=activity",
+    "profile_image_url": "https://media.geeksforgeeks.org/img-practice/user_web-1598433228.svg",
+    "created_date": "2026-07-11 17:17:23",
+    "coding_score": 17,
+    "monthly_score": 17,
+    "total_problems_solved": 7,
+    "institute_name": null,
+    "institute_rank": "0",
+    "articles_published": 0,
+    "potd_current_streak": 0,
+    "potd_longest_streak": 0,
+    "potd_solved": 0,
+    "difficulty_counts": {
+      "School": 0,
+      "Basic": 1,
+      "Easy": 4,
+      "Medium": 2,
+      "Hard": 0
+    },
+    "heatmap_year": 2026,
+    "year_submissions_count": 7,
+    "daily_submissions": {
+      "2026-12-15": 1,
+      "2026-12-14": 1,
+      "2026-12-07": 1,
+      "2026-12-05": 2,
+      "2026-12-04": 1,
+      "2026-12-24": 1
+    },
+    "solved_problems": [
+      {
+        "gfg_id": "700889",
+        "slug": "reverse-an-array",
+        "title": "Reverse Array",
+        "raw_difficulty": "Easy",
+        "difficulty": "Easy",
+        "language": "Python",
+        "submitted_at": "2026-12-24 20:10:30",
+        "date": "2026-12-24",
+        "question_url": "https://www.geeksforgeeks.org/problems/reverse-an-array/1",
+        "in_repository": false,
+        "repo_solution_path": null
+      },
+      {
+        "gfg_id": "700147",
+        "slug": "selection-sort",
+        "title": "Selection Sort",
+        "raw_difficulty": "Easy",
+        "difficulty": "Easy",
+        "language": "Python",
+        "submitted_at": "2026-12-15 19:19:41",
+        "date": "2026-12-15",
+        "question_url": "https://www.geeksforgeeks.org/problems/selection-sort/1",
+        "in_repository": true,
+        "repo_solution_path": "Selection Sort.md"
+      },
+      {
+        "gfg_id": "701939",
+        "slug": "container-with-most-water0535",
+        "title": "Container With Most Water",
+        "raw_difficulty": "Medium",
+        "difficulty": "Medium",
+        "language": "Python",
+        "submitted_at": "2026-12-14 17:43:47",
+        "date": "2026-12-14",
+        "question_url": "https://www.geeksforgeeks.org/problems/container-with-most-water0535/1",
+        "in_repository": true,
+        "repo_solution_path": "Container With Most Water.md"
+      },
+      {
+        "gfg_id": "700466",
+        "slug": "find-triplets-with-zero-sum",
+        "title": "Check Triplet With 0 Sum",
+        "raw_difficulty": "Medium",
+        "difficulty": "Medium",
+        "language": "Python",
+        "submitted_at": "2026-12-07 20:33:38",
+        "date": "2026-12-07",
+        "question_url": "https://www.geeksforgeeks.org/problems/find-triplets-with-zero-sum/1",
+        "in_repository": true,
+        "repo_solution_path": "Check Triplet With 0 Sum.md"
+      },
+      {
+        "gfg_id": "702983",
+        "slug": "string-palindromic-ignoring-spaces4723",
+        "title": "Palindrome Sentence",
+        "raw_difficulty": "Easy",
+        "difficulty": "Easy",
+        "language": "Python",
+        "submitted_at": "2026-12-05 12:15:13",
+        "date": "2026-12-05",
+        "question_url": "https://www.geeksforgeeks.org/problems/string-palindromic-ignoring-spaces4723/1",
+        "in_repository": true,
+        "repo_solution_path": "Easy.md"
+      },
+      {
+        "gfg_id": "705371",
+        "slug": "check-palindrome--141628",
+        "title": "Check Palindrome Ignoring Case",
+        "raw_difficulty": "Basic",
+        "difficulty": "Easy",
+        "language": "Python",
+        "submitted_at": "2026-12-05 12:07:04",
+        "date": "2026-12-05",
+        "question_url": "https://www.geeksforgeeks.org/problems/check-palindrome--141628/1",
+        "in_repository": true,
+        "repo_solution_path": "Check Palindrome Ignoring Case.md"
+      },
+      {
+        "gfg_id": "703289",
+        "slug": "segregate-0s-and-1s5106",
+        "title": "Segregate 0s and 1s",
+        "raw_difficulty": "Easy",
+        "difficulty": "Easy",
+        "language": "Python",
+        "submitted_at": "2026-12-04 19:50:35",
+        "date": "2026-12-04",
+        "question_url": "https://www.geeksforgeeks.org/problems/segregate-0s-and-1s5106/1",
+        "in_repository": true,
+        "repo_solution_path": "Segregate 0s and 1s.md"
+      }
+    ],
+    "fetched_at": "2026-12-24T14:49:18+00:00",
+    "source_status": "cached"
   },
   "problems": [
     {
@@ -4390,7 +4513,7 @@
       "title": "Selection Sort",
       "display_subtitle": null,
       "concept_key": "selection sort",
-      "difficulty": "Unknown",
+      "difficulty": "Easy",
       "language": "Python",
       "languages": [
         "Python"
@@ -4453,9 +4576,9 @@
         }
       ],
       "code_preview": "class Solution: \n    def selectionSort(self, arr):\n        for i in range(1,len(arr)):\n            j=i\n            while j > 0 and arr[j]<arr[j-1]:\n                arr[j],arr[j-1]=arr[j-1],arr[j]\n                j-=1\n        return arr",
-      "metadata_warnings": [
-        "Missing difficulty metadata"
-      ],
+      "metadata_warnings": [],
+      "raw_difficulty": "Easy",
+      "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks"
       ],
@@ -4531,7 +4654,7 @@
       "title": "Container With Most Water",
       "display_subtitle": null,
       "concept_key": "container with most water",
-      "difficulty": "Unknown",
+      "difficulty": "Medium",
       "language": "Python",
       "languages": [
         "Python"
@@ -4584,9 +4707,9 @@
         }
       ],
       "code_preview": "class Solution:\n    def maxWater(self, arr):\n        l=0\n        r=len(arr)-1\n        max_h=0\n        while l<r:\n            lh=arr[l]\n            lr=arr[r]\n            min_h=min(lh,lr)\n            area=min_h*(r-l)\n            max_h=max(max_h,area)\n            if lh<lr:\n                l+=1\n            else:\n                r-=1\n        return max_h",
-      "metadata_warnings": [
-        "Missing difficulty metadata"
-      ],
+      "metadata_warnings": [],
+      "raw_difficulty": "Medium",
+      "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks",
         "LeetCode"
@@ -4662,7 +4785,7 @@
       "title": "Check Triplet With 0 Sum",
       "display_subtitle": null,
       "concept_key": "check triplet with 0 sum",
-      "difficulty": "Unknown",
+      "difficulty": "Medium",
       "language": "Python",
       "languages": [
         "Python"
@@ -4735,9 +4858,9 @@
         }
       ],
       "code_preview": "class Solution:\n    def findTriplets(self, arr):\n        arr.sort()\n        result=[]\n        for i in range(len(arr)-2):\n            left=i+1\n            right=len(arr)-1\n            while left<right:\n                total=arr[i]+arr[left]+arr[right]\n                if total==0:\n                    return True\n                elif total<0:\n                    left+=1\n                else:\n                    right-=1\n        return False",
-      "metadata_warnings": [
-        "Missing difficulty metadata"
-      ],
+      "metadata_warnings": [],
+      "raw_difficulty": "Medium",
+      "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks"
       ],
@@ -4809,9 +4932,9 @@
       "problem_id": "string-palindromic-ignoring-spaces4723",
       "slug": "string-palindromic-ignoring-spaces4723",
       "title": "Easy",
-      "display_subtitle": "String Palindromic Ignoring Spaces",
-      "concept_key": "string palindromic ignoring spaces",
-      "difficulty": "Unknown",
+      "display_subtitle": "Palindrome Sentence",
+      "concept_key": "palindrome sentence",
+      "difficulty": "Easy",
       "language": "Python",
       "languages": [
         "Python"
@@ -4854,9 +4977,10 @@
       ],
       "code_preview": "class Solution:\n    def isPalinSent(self, s):\n        i = 0\n        j = len(s) - 1\n\n        while i < j:\n            if not s[i].isalnum():\n                i += 1\n\n            elif not s[j].isalnum():\n                j -= 1\n\n            elif s[i].lower() != s[j].lower():\n                return False\n\n            else:\n                i += 1\n                j -= 1\n\n        return True",
       "metadata_warnings": [
-        "Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'",
-        "Missing difficulty metadata"
+        "Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'"
       ],
+      "raw_difficulty": "Easy",
+      "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks"
       ],
@@ -4870,7 +4994,7 @@
       "title": "Check Palindrome Ignoring Case",
       "display_subtitle": null,
       "concept_key": "check palindrome ignoring case",
-      "difficulty": "Unknown",
+      "difficulty": "Easy",
       "language": "Python",
       "languages": [
         "Python"
@@ -4932,9 +5056,9 @@
         }
       ],
       "code_preview": "class Solution:\n    def isPalindrome(self, s: str) -> bool:\n        i=0\n        j=len(s)-1\n        while i<j:\n            if not s[i].isalnum():\n                i+=1\n            elif not s[j].isalnum():\n                j-=1\n            elif s[i].lower() != s[j].lower():\n                return False\n            else:\n                i+=1\n                j-=1\n        return True",
-      "metadata_warnings": [
-        "Missing difficulty metadata"
-      ],
+      "metadata_warnings": [],
+      "raw_difficulty": "Basic",
+      "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks"
       ],
@@ -5024,7 +5148,7 @@
       "title": "Segregate 0s and 1s",
       "display_subtitle": null,
       "concept_key": "segregate 0s and 1s",
-      "difficulty": "Unknown",
+      "difficulty": "Easy",
       "language": "Python",
       "languages": [
         "Python"
@@ -5106,9 +5230,9 @@
         }
       ],
       "code_preview": "class Solution:\n    def segregate0and1(self, arr):\n        i = 0\n        j=len(arr)-1\n        \n        while i<j:\n            if arr[i]==0:\n                i+=1\n            elif arr[j]==1:\n                j-=1\n            else:\n                arr[i],arr[j]=arr[j],arr[i]",
-      "metadata_warnings": [
-        "Missing difficulty metadata"
-      ],
+      "metadata_warnings": [],
+      "raw_difficulty": "Easy",
+      "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks"
       ],
