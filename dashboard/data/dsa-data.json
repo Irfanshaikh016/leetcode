@@ -35,7 +35,7 @@
     },
     "gfg_profile": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-27T19:37:09+00:00",
+      "last_attempted_at": "2026-12-27T23:16:44+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "cached",
       "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
@@ -4623,7 +4623,7 @@
     "source_status": "cached",
     "sync_metadata": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-27T19:37:09+00:00",
+      "last_attempted_at": "2026-12-27T23:16:44+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "cached",
       "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
