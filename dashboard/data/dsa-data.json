@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-27T07:06:13+00:00",
+    "generated_at": "2026-12-27T19:37:09+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -17,8 +17,8 @@
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-27T07:06:13+00:00",
-      "last_successful_at": "2026-12-27T07:06:13+00:00",
+      "last_attempted_at": "2026-12-27T19:37:09+00:00",
+      "last_successful_at": "2026-12-27T19:37:09+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -35,12 +35,12 @@
     },
     "gfg_profile": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-27T06:58:58+00:00",
+      "last_attempted_at": "2026-12-27T19:37:09+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
-      "status": "live",
-      "last_error": null,
-      "cache_status": "fresh",
-      "is_stale": false
+      "status": "cached",
+      "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
+      "cache_status": "fallback",
+      "is_stale": true
     }
   },
   "summary": {
@@ -4620,15 +4620,15 @@
       }
     ],
     "fetched_at": "2026-12-27T06:58:58+00:00",
-    "source_status": "live",
+    "source_status": "cached",
     "sync_metadata": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-27T06:58:58+00:00",
+      "last_attempted_at": "2026-12-27T19:37:09+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
-      "status": "live",
-      "last_error": null,
-      "cache_status": "fresh",
-      "is_stale": false
+      "status": "cached",
+      "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
+      "cache_status": "fallback",
+      "is_stale": true
     }
   },
   "problems": [
