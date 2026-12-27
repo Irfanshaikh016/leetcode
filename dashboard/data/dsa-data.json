@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-27T06:45:55+00:00",
+    "generated_at": "2026-12-27T06:59:00+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -17,8 +17,8 @@
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-27T06:45:55+00:00",
-      "last_successful_at": "2026-12-27T06:45:55+00:00",
+      "last_attempted_at": "2026-12-27T06:59:00+00:00",
+      "last_successful_at": "2026-12-27T06:59:00+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -35,8 +35,8 @@
     },
     "gfg_profile": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-27T06:45:54+00:00",
-      "last_successful_at": "2026-12-27T06:45:54+00:00",
+      "last_attempted_at": "2026-12-27T06:58:58+00:00",
+      "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -44,17 +44,17 @@
     }
   },
   "summary": {
-    "total_platform_solved": 18,
-    "total_unique_concepts": 17,
+    "total_platform_solved": 19,
+    "total_unique_concepts": 18,
     "leetcode_solved": 10,
-    "gfg_solved": 8,
+    "gfg_solved": 9,
     "current_streak": 1,
     "longest_streak": 3,
     "total_active_days": 11,
-    "total_submissions_tracked": 31,
-    "gfg_marks_earned": 16,
-    "gfg_profile_solved": 8,
-    "gfg_coding_score": 18,
+    "total_submissions_tracked": 34,
+    "gfg_marks_earned": 18,
+    "gfg_profile_solved": 9,
+    "gfg_coding_score": 20,
     "leetcode_profile_solved": 11,
     "leetcode_contest_rating": null,
     "cross_platform_matches": [
@@ -75,17 +75,17 @@
   "difficulty_distribution": [
     {
       "difficulty": "Easy",
-      "solved": 13,
+      "solved": 14,
       "platform_total": null,
-      "share_percentage": 72.2,
+      "share_percentage": 73.7,
       "leetcode_solved": 7,
-      "gfg_solved": 6
+      "gfg_solved": 7
     },
     {
       "difficulty": "Medium",
       "solved": 5,
       "platform_total": null,
-      "share_percentage": 27.8,
+      "share_percentage": 26.3,
       "leetcode_solved": 3,
       "gfg_solved": 2
     },
@@ -3813,13 +3813,15 @@
       {
         "date": "2026-12-27",
         "weekday": 0,
-        "combined_count": 1,
-        "verified_count": 1,
+        "combined_count": 4,
+        "verified_count": 4,
         "commit_count": 0,
         "problems": [
+          "Most Optimal Solution | Two Pointers | 200% Accuracy (GeeksforGeeks)",
           "75 DAYS GFG POTD ARTICLE CHALLENGE CHALLENGE(DAY 1/75) (GeeksforGeeks)"
         ],
         "verified_problems": [
+          "Most Optimal Solution | Two Pointers | 200% Accuracy (GeeksforGeeks)",
           "75 DAYS GFG POTD ARTICLE CHALLENGE CHALLENGE(DAY 1/75) (GeeksforGeeks)"
         ],
         "commit_problems": []
@@ -3830,13 +3832,13 @@
     "metrics": {
       "combined": {
         "active_days": 11,
-        "total_events": 31,
+        "total_events": 34,
         "current_streak": 1,
         "longest_streak": 3
       },
       "verified_submissions": {
         "active_days": 7,
-        "total_events": 20,
+        "total_events": 23,
         "current_streak": 1,
         "longest_streak": 2
       },
@@ -3968,10 +3970,15 @@
       "total_commits_tracked": 11
     },
     "geeksforgeeks": {
-      "total_solved": 8,
-      "accepted_solutions": 20,
-      "marks_earned": 16,
+      "total_solved": 9,
+      "accepted_solutions": 23,
+      "marks_earned": 18,
       "multiple_accepted_problems": [
+        {
+          "title": "Most Optimal Solution | Two Pointers | 200% Accuracy",
+          "accepted_solutions": 3,
+          "marks": 2
+        },
         {
           "title": "Selection Sort",
           "accepted_solutions": 3,
@@ -4001,13 +4008,13 @@
       "languages": [
         {
           "name": "Python",
-          "count": 8
+          "count": 9
         }
       ],
       "time_complexities": [
         {
           "name": "O(n)",
-          "count": 6
+          "count": 7
         },
         {
           "name": "O(n^2)",
@@ -4017,7 +4024,7 @@
       "space_complexities": [
         {
           "name": "O(1)",
-          "count": 8
+          "count": 9
         }
       ],
       "submission_dates": [
@@ -4030,6 +4037,16 @@
         "2026-12-04"
       ],
       "recent_problems": [
+        {
+          "id": "gfg-two-sum-in-sorted-array",
+          "title": "Most Optimal Solution | Two Pointers | 200% Accuracy",
+          "display_subtitle": null,
+          "marks": 2,
+          "accepted_solutions_count": 3,
+          "submission_date": "2026-12-27",
+          "time_complexity": "O(n)",
+          "space_complexity": "O(1)"
+        },
         {
           "id": "gfg-palindrome-string0817",
           "title": "75 DAYS GFG POTD ARTICLE CHALLENGE CHALLENGE(DAY 1/75)",
@@ -4079,16 +4096,6 @@
           "submission_date": "2026-12-07",
           "time_complexity": "O(n^2)",
           "space_complexity": "O(1)"
-        },
-        {
-          "id": "gfg-string-palindromic-ignoring-spaces4723",
-          "title": "Easy",
-          "display_subtitle": "Palindrome Sentence",
-          "marks": 2,
-          "accepted_solutions_count": 1,
-          "submission_date": "2026-12-05",
-          "time_complexity": "O(n)",
-          "space_complexity": "O(1)"
         }
       ]
     },
@@ -4100,7 +4107,7 @@
         },
         {
           "platform": "GeeksforGeeks",
-          "solved": 8
+          "solved": 9
         }
       ],
       "monthly_trends": [
@@ -4119,8 +4126,8 @@
         {
           "period": "2026-12",
           "LeetCode": 5,
-          "GeeksforGeeks": 8,
-          "total": 13
+          "GeeksforGeeks": 9,
+          "total": 14
         }
       ],
       "weekly_trends": [
@@ -4157,16 +4164,16 @@
         {
           "period": "2026-W52",
           "LeetCode": 1,
-          "GeeksforGeeks": 2,
-          "total": 3
+          "GeeksforGeeks": 3,
+          "total": 4
         }
       ],
       "difficulty_comparison": [
         {
           "difficulty": "Easy",
           "LeetCode": 7,
-          "GeeksforGeeks": 6,
-          "total": 13
+          "GeeksforGeeks": 7,
+          "total": 14
         },
         {
           "difficulty": "Medium",
@@ -4191,14 +4198,14 @@
         {
           "topic": "Arrays",
           "LeetCode": 8,
-          "GeeksforGeeks": 5,
-          "total": 13
+          "GeeksforGeeks": 6,
+          "total": 14
         },
         {
           "topic": "Two Pointers",
           "LeetCode": 5,
-          "GeeksforGeeks": 7,
-          "total": 12
+          "GeeksforGeeks": 8,
+          "total": 13
         },
         {
           "topic": "Strings",
@@ -4209,19 +4216,19 @@
         {
           "topic": "Sorting",
           "LeetCode": 2,
-          "GeeksforGeeks": 2,
-          "total": 4
+          "GeeksforGeeks": 3,
+          "total": 5
+        },
+        {
+          "topic": "Hashing",
+          "LeetCode": 2,
+          "GeeksforGeeks": 1,
+          "total": 3
         },
         {
           "topic": "Greedy Algorithms",
           "LeetCode": 1,
           "GeeksforGeeks": 1,
-          "total": 2
-        },
-        {
-          "topic": "Hashing",
-          "LeetCode": 2,
-          "GeeksforGeeks": 0,
           "total": 2
         },
         {
@@ -4241,8 +4248,8 @@
         {
           "language": "Python",
           "LeetCode": 10,
-          "GeeksforGeeks": 8,
-          "total": 18,
+          "GeeksforGeeks": 9,
+          "total": 19,
           "percentage": 100.0
         }
       ]
@@ -4454,9 +4461,9 @@
     "profile_url": "https://www.geeksforgeeks.org/profile/98irfan6lr2l?tab=activity",
     "profile_image_url": "https://media.geeksforgeeks.org/img-practice/user_web-1598433228.svg",
     "created_date": "2026-07-11 17:17:23",
-    "coding_score": 18,
-    "monthly_score": 18,
-    "total_problems_solved": 8,
+    "coding_score": 20,
+    "monthly_score": 20,
+    "total_problems_solved": 9,
     "institute_name": null,
     "institute_rank": null,
     "articles_published": 0,
@@ -4466,12 +4473,12 @@
     "difficulty_counts": {
       "School": 0,
       "Basic": 2,
-      "Easy": 4,
+      "Easy": 5,
       "Medium": 2,
       "Hard": 0
     },
     "heatmap_year": 2026,
-    "year_submissions_count": 8,
+    "year_submissions_count": 9,
     "daily_submissions": {
       "2026-12-15": 1,
       "2026-12-14": 1,
@@ -4479,9 +4486,23 @@
       "2026-12-05": 2,
       "2026-12-04": 1,
       "2026-12-24": 1,
-      "2026-12-27": 1
+      "2026-12-27": 2
     },
     "solved_problems": [
+      {
+        "gfg_id": "903711",
+        "slug": "two-sum-in-sorted-array",
+        "normalized_title": "two sum in sorted array",
+        "title": "Two Sum in Sorted Array",
+        "raw_difficulty": "Easy",
+        "difficulty": "Easy",
+        "language": "Python",
+        "submitted_at": "2026-12-27 12:28:29",
+        "date": "2026-12-27",
+        "question_url": "https://www.geeksforgeeks.org/problems/two-sum-in-sorted-array/1",
+        "in_repository": true,
+        "repo_solution_path": "Most Optimal Solution - Two Pointers - 200% Accuracy.md"
+      },
       {
         "gfg_id": "703439",
         "slug": "palindrome-string0817",
@@ -4595,12 +4616,12 @@
         "repo_solution_path": "Segregate 0s and 1s.md"
       }
     ],
-    "fetched_at": "2026-12-27T06:45:54+00:00",
+    "fetched_at": "2026-12-27T06:58:58+00:00",
     "source_status": "live",
     "sync_metadata": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-27T06:45:54+00:00",
-      "last_successful_at": "2026-12-27T06:45:54+00:00",
+      "last_attempted_at": "2026-12-27T06:58:58+00:00",
+      "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -4608,6 +4629,86 @@
     }
   },
   "problems": [
+    {
+      "id": "gfg-two-sum-in-sorted-array",
+      "platform": "GeeksforGeeks",
+      "problem_id": "two-sum-in-sorted-array",
+      "slug": "two-sum-in-sorted-array",
+      "title": "Most Optimal Solution | Two Pointers | 200% Accuracy",
+      "display_subtitle": null,
+      "concept_key": "most optimal solution two pointers 200 accuracy",
+      "difficulty": "Easy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-27",
+      "submitted_at": "2026-12-27 12:28:28",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/two-sum-in-sorted-array/1?utm_source=chatgpt.com",
+      "solution_path": "Most Optimal Solution - Two Pointers - 200% Accuracy.md",
+      "solution_files": [
+        "Most Optimal Solution - Two Pointers - 200% Accuracy.md"
+      ],
+      "readme_path": "Most Optimal Solution - Two Pointers - 200% Accuracy.md",
+      "topics": [
+        "Two Pointers",
+        "Sorting",
+        "Hashing",
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": 2,
+      "accepted_solutions_count": 3,
+      "total_submissions": 3,
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-27 12:28:28",
+          "date": "2026-12-27",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 307
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-27 12:28:23",
+          "date": "2026-12-27",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 307
+        },
+        {
+          "index": 3,
+          "language": "Python",
+          "submitted_at": "2026-12-27 12:28:04",
+          "date": "2026-12-27",
+          "status": "Correct",
+          "marks": 2,
+          "source": "verified_submission",
+          "code_length": 307
+        }
+      ],
+      "code_preview": "class Solution:\n    def twoSum(self, arr, target):\n        i=0\n        j=len(arr)-1\n        while i<j:\n            sum=arr[i]+arr[j]\n            if sum==target:\n                return [i+1,j+1]\n            elif sum < target:\n                i+=1\n            else:\n                j-=1\n        return [-1,-1]",
+      "metadata_warnings": [],
+      "raw_difficulty": "Easy",
+      "difficulty_source": "gfg_profile",
+      "shared_platforms": [
+        "GeeksforGeeks"
+      ],
+      "is_cross_platform_duplicate": false
+    },
     {
       "id": "gfg-palindrome-string0817",
       "platform": "GeeksforGeeks",

@@ -4,9 +4,9 @@
   "profile_url": "https://www.geeksforgeeks.org/profile/98irfan6lr2l?tab=activity",
   "profile_image_url": "https://media.geeksforgeeks.org/img-practice/user_web-1598433228.svg",
   "created_date": "2026-07-11 17:17:23",
-  "coding_score": 18,
-  "monthly_score": 18,
-  "total_problems_solved": 8,
+  "coding_score": 20,
+  "monthly_score": 20,
+  "total_problems_solved": 9,
   "institute_name": null,
   "institute_rank": null,
   "articles_published": 0,
@@ -16,12 +16,12 @@
   "difficulty_counts": {
     "School": 0,
     "Basic": 2,
-    "Easy": 4,
+    "Easy": 5,
     "Medium": 2,
     "Hard": 0
   },
   "heatmap_year": 2026,
-  "year_submissions_count": 8,
+  "year_submissions_count": 9,
   "daily_submissions": {
     "2026-12-15": 1,
     "2026-12-14": 1,
@@ -29,9 +29,23 @@
     "2026-12-05": 2,
     "2026-12-04": 1,
     "2026-12-24": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "solved_problems": [
+    {
+      "gfg_id": "903711",
+      "slug": "two-sum-in-sorted-array",
+      "normalized_title": "two sum in sorted array",
+      "title": "Two Sum in Sorted Array",
+      "raw_difficulty": "Easy",
+      "difficulty": "Easy",
+      "language": "Python",
+      "submitted_at": "2026-12-27 12:28:29",
+      "date": "2026-12-27",
+      "question_url": "https://www.geeksforgeeks.org/problems/two-sum-in-sorted-array/1",
+      "in_repository": false,
+      "repo_solution_path": null
+    },
     {
       "gfg_id": "703439",
       "slug": "palindrome-string0817",
@@ -145,12 +159,12 @@
       "repo_solution_path": null
     }
   ],
-  "fetched_at": "2026-12-27T06:45:54+00:00",
+  "fetched_at": "2026-12-27T06:58:58+00:00",
   "source_status": "live",
   "sync_metadata": {
     "source": "GeeksforGeeks",
-    "last_attempted_at": "2026-12-27T06:45:54+00:00",
-    "last_successful_at": "2026-12-27T06:45:54+00:00",
+    "last_attempted_at": "2026-12-27T06:58:58+00:00",
+    "last_successful_at": "2026-12-27T06:58:58+00:00",
     "status": "live",
     "last_error": null,
     "cache_status": "fresh",
