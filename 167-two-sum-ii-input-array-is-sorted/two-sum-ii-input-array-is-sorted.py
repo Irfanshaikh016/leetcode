@@ -2,7 +2,6 @@ class Solution(object):
     def twoSum(self, numbers, target):
         i=0
         j=len(numbers)-1
-        sum=numbers[i]+numbers[j]
         while i<j:
             sum=numbers[i]+numbers[j]
             if sum == target:
