@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-27T06:59:00+00:00",
+    "generated_at": "2026-12-27T06:59:30+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -17,8 +17,8 @@
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-27T06:59:00+00:00",
-      "last_successful_at": "2026-12-27T06:59:00+00:00",
+      "last_attempted_at": "2026-12-27T06:59:30+00:00",
+      "last_successful_at": "2026-12-27T06:59:30+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -51,7 +51,7 @@
     "current_streak": 1,
     "longest_streak": 3,
     "total_active_days": 11,
-    "total_submissions_tracked": 34,
+    "total_submissions_tracked": 35,
     "gfg_marks_earned": 18,
     "gfg_profile_solved": 9,
     "gfg_coding_score": 20,
@@ -3813,10 +3813,11 @@
       {
         "date": "2026-12-27",
         "weekday": 0,
-        "combined_count": 4,
+        "combined_count": 5,
         "verified_count": 4,
-        "commit_count": 0,
+        "commit_count": 1,
         "problems": [
+          "Two Sum II - Input Array Is Sorted (LeetCode)",
           "Most Optimal Solution | Two Pointers | 200% Accuracy (GeeksforGeeks)",
           "75 DAYS GFG POTD ARTICLE CHALLENGE CHALLENGE(DAY 1/75) (GeeksforGeeks)"
         ],
@@ -3824,7 +3825,9 @@
           "Most Optimal Solution | Two Pointers | 200% Accuracy (GeeksforGeeks)",
           "75 DAYS GFG POTD ARTICLE CHALLENGE CHALLENGE(DAY 1/75) (GeeksforGeeks)"
         ],
-        "commit_problems": []
+        "commit_problems": [
+          "Two Sum II - Input Array Is Sorted (LeetCode)"
+        ]
       }
     ],
     "unknown_date_count": 0,
@@ -3832,7 +3835,7 @@
     "metrics": {
       "combined": {
         "active_days": 11,
-        "total_events": 34,
+        "total_events": 35,
         "current_streak": 1,
         "longest_streak": 3
       },
@@ -3843,9 +3846,9 @@
         "longest_streak": 2
       },
       "git_commits": {
-        "active_days": 9,
-        "total_events": 11,
-        "current_streak": 0,
+        "active_days": 10,
+        "total_events": 12,
+        "current_streak": 1,
         "longest_streak": 3
       }
     }
@@ -3901,6 +3904,17 @@
       ],
       "recent_problems": [
         {
+          "id": "leetcode-167",
+          "problem_id": "167",
+          "title": "Two Sum II - Input Array Is Sorted",
+          "difficulty": "Medium",
+          "language": "Python",
+          "submission_date": "2026-12-27",
+          "activity_date_source": "git_commit",
+          "runtime": "10 ms",
+          "memory": "14.2 MB"
+        },
+        {
           "id": "leetcode-344",
           "problem_id": "344",
           "title": "Reverse String",
@@ -3945,17 +3959,6 @@
           "memory": "12.1 MB"
         },
         {
-          "id": "leetcode-167",
-          "problem_id": "167",
-          "title": "Two Sum II - Input Array Is Sorted",
-          "difficulty": "Medium",
-          "language": "Python",
-          "submission_date": "2026-12-04",
-          "activity_date_source": "git_commit",
-          "runtime": "10 ms",
-          "memory": "14.2 MB"
-        },
-        {
           "id": "leetcode-1791",
           "problem_id": "1791",
           "title": "Richest Customer Wealth",
@@ -3967,7 +3970,7 @@
           "memory": "12.4 MB"
         }
       ],
-      "total_commits_tracked": 11
+      "total_commits_tracked": 12
     },
     "geeksforgeeks": {
       "total_solved": 9,
@@ -4145,9 +4148,9 @@
         },
         {
           "period": "2026-W49",
-          "LeetCode": 2,
+          "LeetCode": 1,
           "GeeksforGeeks": 3,
-          "total": 5
+          "total": 4
         },
         {
           "period": "2026-W50",
@@ -4163,9 +4166,9 @@
         },
         {
           "period": "2026-W52",
-          "LeetCode": 1,
+          "LeetCode": 2,
           "GeeksforGeeks": 3,
-          "total": 4
+          "total": 5
         }
       ],
       "difficulty_comparison": [
@@ -4629,6 +4632,96 @@
     }
   },
   "problems": [
+    {
+      "id": "leetcode-167",
+      "platform": "LeetCode",
+      "problem_id": "167",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "display_subtitle": null,
+      "concept_key": "two sum ii input array is sorted",
+      "difficulty": "Medium",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-27",
+      "submitted_at": "2026-12-27T12:29:06+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted",
+      "solution_path": "167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py",
+      "solution_files": [
+        "167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py"
+      ],
+      "readme_path": "167-two-sum-ii-input-array-is-sorted/README.md",
+      "topics": [
+        "Two Pointers",
+        "Sorting",
+        "Hashing",
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 2,
+      "total_submissions": 3,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "10 ms",
+      "runtime_percentile": "62.07%",
+      "memory": "14.2 MB",
+      "memory_percentile": "61.89%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-04T19:13:30+05:30",
+          "date": "2026-12-04",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "0c6c2478",
+          "runtime": "14 ms",
+          "runtime_percentile": "14.88%",
+          "memory": "14.3 MB",
+          "memory_percentile": "61.89%"
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-04T19:19:13+05:30",
+          "date": "2026-12-04",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "954dab8a",
+          "runtime": "10 ms",
+          "runtime_percentile": "62.07%",
+          "memory": "14.2 MB",
+          "memory_percentile": "61.89%"
+        },
+        {
+          "index": 3,
+          "language": "Python",
+          "submitted_at": "2026-12-27T12:29:06+05:30",
+          "date": "2026-12-27",
+          "status": "Committed",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "e5cf74f0",
+          "runtime": null,
+          "runtime_percentile": null,
+          "memory": null,
+          "memory_percentile": null
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def twoSum(self, numbers, target):\n        i=0\n        j=len(numbers)-1\n        while i<j:\n            sum=numbers[i]+numbers[j]\n            if sum == target:\n                return [i+1,j+1]\n            elif sum < target:\n                i+=1\n            else :\n                j-=1\n",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
     {
       "id": "gfg-two-sum-in-sorted-array",
       "platform": "GeeksforGeeks",
@@ -5441,82 +5534,6 @@
       "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks"
-      ],
-      "is_cross_platform_duplicate": false
-    },
-    {
-      "id": "leetcode-167",
-      "platform": "LeetCode",
-      "problem_id": "167",
-      "slug": "two-sum-ii-input-array-is-sorted",
-      "title": "Two Sum II - Input Array Is Sorted",
-      "display_subtitle": null,
-      "concept_key": "two sum ii input array is sorted",
-      "difficulty": "Medium",
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "status": "Accepted",
-      "submission_date": "2026-12-04",
-      "submitted_at": "2026-12-04T19:19:13+05:30",
-      "activity_date_source": "git_commit",
-      "question_url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted",
-      "solution_path": "167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py",
-      "solution_files": [
-        "167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py"
-      ],
-      "readme_path": "167-two-sum-ii-input-array-is-sorted/README.md",
-      "topics": [
-        "Two Pointers",
-        "Sorting",
-        "Hashing",
-        "Arrays"
-      ],
-      "topics_source": "detected",
-      "marks": null,
-      "accepted_solutions_count": 2,
-      "total_submissions": 2,
-      "time_complexity": null,
-      "space_complexity": null,
-      "runtime": "10 ms",
-      "runtime_percentile": "62.07%",
-      "memory": "14.2 MB",
-      "memory_percentile": "61.89%",
-      "submissions": [
-        {
-          "index": 1,
-          "language": "Python",
-          "submitted_at": "2026-12-04T19:13:30+05:30",
-          "date": "2026-12-04",
-          "status": "Accepted",
-          "marks": null,
-          "source": "git_commit",
-          "commit_hash": "0c6c2478",
-          "runtime": "14 ms",
-          "runtime_percentile": "14.88%",
-          "memory": "14.3 MB",
-          "memory_percentile": "61.89%"
-        },
-        {
-          "index": 2,
-          "language": "Python",
-          "submitted_at": "2026-12-04T19:19:13+05:30",
-          "date": "2026-12-04",
-          "status": "Accepted",
-          "marks": null,
-          "source": "git_commit",
-          "commit_hash": "954dab8a",
-          "runtime": "10 ms",
-          "runtime_percentile": "62.07%",
-          "memory": "14.2 MB",
-          "memory_percentile": "61.89%"
-        }
-      ],
-      "code_preview": "class Solution(object):\n    def twoSum(self, numbers, target):\n        i=0\n        j=len(numbers)-1\n        sum=numbers[i]+numbers[j]\n        while i<j:\n            sum=numbers[i]+numbers[j]\n            if sum == target:\n                return [i+1,j+1]\n            elif sum < target:\n                i+=1\n            else :\n                j-=1",
-      "metadata_warnings": [],
-      "shared_platforms": [
-        "LeetCode"
       ],
       "is_cross_platform_duplicate": false
     },
