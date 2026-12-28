@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T06:37:07+00:00",
+    "generated_at": "2026-12-28T06:45:02+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -11,14 +11,15 @@
     "duplicates_merged": 0,
     "incomplete_records_count": 0,
     "validation_warnings": [
+      "gfg-move-all-zeroes-to-end-of-array0751: Missing difficulty metadata",
       "gfg-string-palindromic-ignoring-spaces4723: Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'"
     ]
   },
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-28T06:37:07+00:00",
-      "last_successful_at": "2026-12-28T06:37:07+00:00",
+      "last_attempted_at": "2026-12-28T06:45:02+00:00",
+      "last_successful_at": "2026-12-28T06:45:02+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -35,7 +36,7 @@
     },
     "gfg_profile": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-28T06:37:06+00:00",
+      "last_attempted_at": "2026-12-28T06:45:02+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "cached",
       "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
@@ -44,15 +45,15 @@
     }
   },
   "summary": {
-    "total_platform_solved": 20,
-    "total_unique_concepts": 19,
+    "total_platform_solved": 21,
+    "total_unique_concepts": 20,
     "leetcode_solved": 11,
-    "gfg_solved": 9,
+    "gfg_solved": 10,
     "current_streak": 2,
     "longest_streak": 3,
     "total_active_days": 12,
-    "total_submissions_tracked": 37,
-    "gfg_marks_earned": 18,
+    "total_submissions_tracked": 39,
+    "gfg_marks_earned": 20,
     "gfg_profile_solved": 9,
     "gfg_coding_score": 20,
     "leetcode_profile_solved": 12,
@@ -77,7 +78,7 @@
       "difficulty": "Easy",
       "solved": 15,
       "platform_total": null,
-      "share_percentage": 75.0,
+      "share_percentage": 71.4,
       "leetcode_solved": 8,
       "gfg_solved": 7
     },
@@ -85,7 +86,7 @@
       "difficulty": "Medium",
       "solved": 5,
       "platform_total": null,
-      "share_percentage": 25.0,
+      "share_percentage": 23.8,
       "leetcode_solved": 3,
       "gfg_solved": 2
     },
@@ -99,11 +100,11 @@
     },
     {
       "difficulty": "Unknown",
-      "solved": 0,
+      "solved": 1,
       "platform_total": null,
-      "share_percentage": 0.0,
+      "share_percentage": 4.8,
       "leetcode_solved": 0,
-      "gfg_solved": 0
+      "gfg_solved": 1
     }
   ],
   "heatmap": {
@@ -3832,13 +3833,16 @@
       {
         "date": "2026-12-28",
         "weekday": 1,
-        "combined_count": 1,
-        "verified_count": 0,
+        "combined_count": 3,
+        "verified_count": 2,
         "commit_count": 1,
         "problems": [
-          "Move Zeroes (LeetCode)"
+          "Move Zeroes (LeetCode)",
+          "Move All Zeroes to the End of an Array (GeeksforGeeks)"
         ],
-        "verified_problems": [],
+        "verified_problems": [
+          "Move All Zeroes to the End of an Array (GeeksforGeeks)"
+        ],
         "commit_problems": [
           "Move Zeroes (LeetCode)"
         ]
@@ -3849,14 +3853,14 @@
     "metrics": {
       "combined": {
         "active_days": 12,
-        "total_events": 37,
+        "total_events": 39,
         "current_streak": 2,
         "longest_streak": 3
       },
       "verified_submissions": {
-        "active_days": 7,
-        "total_events": 23,
-        "current_streak": 1,
+        "active_days": 8,
+        "total_events": 25,
+        "current_streak": 2,
         "longest_streak": 2
       },
       "git_commits": {
@@ -3987,10 +3991,15 @@
       "total_commits_tracked": 14
     },
     "geeksforgeeks": {
-      "total_solved": 9,
-      "accepted_solutions": 23,
-      "marks_earned": 18,
+      "total_solved": 10,
+      "accepted_solutions": 25,
+      "marks_earned": 20,
       "multiple_accepted_problems": [
+        {
+          "title": "Move All Zeroes to the End of an Array",
+          "accepted_solutions": 2,
+          "marks": 2
+        },
         {
           "title": "Most Optimal Solution | Two Pointers | 200% Accuracy",
           "accepted_solutions": 3,
@@ -4025,13 +4034,13 @@
       "languages": [
         {
           "name": "Python",
-          "count": 9
+          "count": 10
         }
       ],
       "time_complexities": [
         {
           "name": "O(n)",
-          "count": 7
+          "count": 8
         },
         {
           "name": "O(n^2)",
@@ -4041,10 +4050,11 @@
       "space_complexities": [
         {
           "name": "O(1)",
-          "count": 9
+          "count": 10
         }
       ],
       "submission_dates": [
+        "2026-12-28",
         "2026-12-27",
         "2026-12-24",
         "2026-12-15",
@@ -4054,6 +4064,16 @@
         "2026-12-04"
       ],
       "recent_problems": [
+        {
+          "id": "gfg-move-all-zeroes-to-end-of-array0751",
+          "title": "Move All Zeroes to the End of an Array",
+          "display_subtitle": null,
+          "marks": 2,
+          "accepted_solutions_count": 2,
+          "submission_date": "2026-12-28",
+          "time_complexity": "O(n)",
+          "space_complexity": "O(1)"
+        },
         {
           "id": "gfg-two-sum-in-sorted-array",
           "title": "Most Optimal Solution | Two Pointers | 200% Accuracy",
@@ -4103,16 +4123,6 @@
           "submission_date": "2026-12-14",
           "time_complexity": "O(n)",
           "space_complexity": "O(1)"
-        },
-        {
-          "id": "gfg-find-triplets-with-zero-sum",
-          "title": "Check Triplet With 0 Sum",
-          "display_subtitle": null,
-          "marks": 4,
-          "accepted_solutions_count": 4,
-          "submission_date": "2026-12-07",
-          "time_complexity": "O(n^2)",
-          "space_complexity": "O(1)"
         }
       ]
     },
@@ -4124,7 +4134,7 @@
         },
         {
           "platform": "GeeksforGeeks",
-          "solved": 9
+          "solved": 10
         }
       ],
       "monthly_trends": [
@@ -4143,8 +4153,8 @@
         {
           "period": "2026-12",
           "LeetCode": 6,
-          "GeeksforGeeks": 9,
-          "total": 15
+          "GeeksforGeeks": 10,
+          "total": 16
         }
       ],
       "weekly_trends": [
@@ -4187,8 +4197,8 @@
         {
           "period": "2026-W53",
           "LeetCode": 1,
-          "GeeksforGeeks": 0,
-          "total": 1
+          "GeeksforGeeks": 1,
+          "total": 2
         }
       ],
       "difficulty_comparison": [
@@ -4213,16 +4223,16 @@
         {
           "difficulty": "Unknown",
           "LeetCode": 0,
-          "GeeksforGeeks": 0,
-          "total": 0
+          "GeeksforGeeks": 1,
+          "total": 1
         }
       ],
       "topic_progress": [
         {
           "topic": "Arrays",
           "LeetCode": 9,
-          "GeeksforGeeks": 6,
-          "total": 15
+          "GeeksforGeeks": 7,
+          "total": 16
         },
         {
           "topic": "Two Pointers",
@@ -4271,8 +4281,8 @@
         {
           "language": "Python",
           "LeetCode": 11,
-          "GeeksforGeeks": 9,
-          "total": 20,
+          "GeeksforGeeks": 10,
+          "total": 21,
           "percentage": 100.0
         }
       ]
@@ -4658,7 +4668,7 @@
     "source_status": "cached",
     "sync_metadata": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-28T06:37:06+00:00",
+      "last_attempted_at": "2026-12-28T06:45:02+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "cached",
       "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
@@ -4723,6 +4733,73 @@
       "metadata_warnings": [],
       "shared_platforms": [
         "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
+    {
+      "id": "gfg-move-all-zeroes-to-end-of-array0751",
+      "platform": "GeeksforGeeks",
+      "problem_id": "move-all-zeroes-to-end-of-array0751",
+      "slug": "move-all-zeroes-to-end-of-array0751",
+      "title": "Move All Zeroes to the End of an Array",
+      "display_subtitle": null,
+      "concept_key": "move all zeroes to the end of an array",
+      "difficulty": "Unknown",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-28",
+      "submitted_at": "2026-12-28 12:14:28",
+      "activity_date_source": "verified_submission",
+      "question_url": "https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1?utm_source=chatgpt.com",
+      "solution_path": "Move All Zeroes to the End of an Array.md",
+      "solution_files": [
+        "Move All Zeroes to the End of an Array.md"
+      ],
+      "readme_path": "Move All Zeroes to the End of an Array.md",
+      "topics": [
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": 2,
+      "accepted_solutions_count": 2,
+      "total_submissions": 2,
+      "time_complexity": "O(n)",
+      "space_complexity": "O(1)",
+      "runtime": null,
+      "runtime_percentile": null,
+      "memory": null,
+      "memory_percentile": null,
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-28 12:14:28",
+          "date": "2026-12-28",
+          "status": "Correct",
+          "marks": 0,
+          "source": "verified_submission",
+          "code_length": 206
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-28 12:14:23",
+          "date": "2026-12-28",
+          "status": "Correct",
+          "marks": 2,
+          "source": "verified_submission",
+          "code_length": 206
+        }
+      ],
+      "code_preview": "class Solution:\n    def pushZerosToEnd(self, arr: list[int]) -> None:\n        i=0\n        for j in range(len(arr)):\n            if arr[j]!=0:\n                arr[i],arr[j]=arr[j],arr[i]\n                i+=1",
+      "metadata_warnings": [
+        "Missing difficulty metadata"
+      ],
+      "shared_platforms": [
+        "GeeksforGeeks"
       ],
       "is_cross_platform_duplicate": false
     },
