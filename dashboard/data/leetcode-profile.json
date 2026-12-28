@@ -3,11 +3,11 @@
   "real_name": "PYbfYD0fGO",
   "profile_url": "https://leetcode.com/u/Irfan_Shaikh16/",
   "avatar_url": "https://assets.leetcode.com/users/PYbfYD0fGO/avatar_1786545372.png",
-  "total_solved": 11,
-  "easy_solved": 7,
+  "total_solved": 12,
+  "easy_solved": 8,
   "medium_solved": 4,
   "hard_solved": 0,
-  "total_ac_submissions": 17,
+  "total_ac_submissions": 18,
   "global_ranking": 5000001,
   "reputation": 0,
   "contest_rating": null,
@@ -19,7 +19,7 @@
   ],
   "current_streak": 4,
   "longest_streak": 4,
-  "total_active_days": 11,
+  "total_active_days": 12,
   "calendar_year": 2026,
   "daily_activity": {
     "2026-08-13": 3,
@@ -32,7 +32,8 @@
     "2026-12-07": 3,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-28": 1
   },
   "weekly_activity": [
     {
@@ -58,6 +59,10 @@
     {
       "period": "2026-W52",
       "count": 1
+    },
+    {
+      "period": "2026-W53",
+      "count": 1
     }
   ],
   "monthly_activity": [
@@ -71,10 +76,18 @@
     },
     {
       "period": "2026-12",
-      "count": 14
+      "count": 15
     }
   ],
   "recent_accepted_submissions": [
+    {
+      "id": "2226399008",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "submitted_at": "2026-12-28T06:36:31+00:00",
+      "date": "2026-12-28",
+      "question_url": "https://leetcode.com/problems/move-zeroes"
+    },
     {
       "id": "2224038157",
       "title": "Reverse String",
@@ -164,12 +177,12 @@
       "question_url": "https://leetcode.com/problems/rank-scores"
     }
   ],
-  "fetched_at": "2026-12-24T15:30:22+00:00",
+  "fetched_at": "2026-12-28T06:37:07+00:00",
   "source_status": "live",
   "sync_metadata": {
     "source": "LeetCode",
-    "last_attempted_at": "2026-12-24T15:30:22+00:00",
-    "last_successful_at": "2026-12-24T15:30:22+00:00",
+    "last_attempted_at": "2026-12-28T06:37:07+00:00",
+    "last_successful_at": "2026-12-28T06:37:07+00:00",
     "status": "live",
     "last_error": null,
     "cache_status": "fresh",
