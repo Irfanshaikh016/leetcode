@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T03:58:38+00:00",
+    "generated_at": "2026-12-29T13:04:53+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -18,8 +18,8 @@
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-29T03:58:38+00:00",
-      "last_successful_at": "2026-12-29T03:58:38+00:00",
+      "last_attempted_at": "2026-12-29T13:04:53+00:00",
+      "last_successful_at": "2026-12-29T13:04:53+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -27,8 +27,8 @@
     },
     "leetcode_profile": {
       "source": "LeetCode",
-      "last_attempted_at": "2026-12-28T06:37:07+00:00",
-      "last_successful_at": "2026-12-28T06:37:07+00:00",
+      "last_attempted_at": "2026-12-29T13:04:53+00:00",
+      "last_successful_at": "2026-12-29T13:04:53+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -36,7 +36,7 @@
     },
     "gfg_profile": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-29T12:18:24+00:00",
+      "last_attempted_at": "2026-12-29T13:04:53+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "cached",
       "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
@@ -45,18 +45,18 @@
     }
   },
   "summary": {
-    "total_platform_solved": 21,
-    "total_unique_concepts": 20,
-    "leetcode_solved": 11,
+    "total_platform_solved": 22,
+    "total_unique_concepts": 21,
+    "leetcode_solved": 12,
     "gfg_solved": 10,
-    "current_streak": 2,
+    "current_streak": 3,
     "longest_streak": 3,
-    "total_active_days": 12,
-    "total_submissions_tracked": 39,
+    "total_active_days": 13,
+    "total_submissions_tracked": 40,
     "gfg_marks_earned": 20,
     "gfg_profile_solved": 9,
     "gfg_coding_score": 20,
-    "leetcode_profile_solved": 12,
+    "leetcode_profile_solved": 13,
     "leetcode_contest_rating": null,
     "cross_platform_matches": [
       {
@@ -76,17 +76,17 @@
   "difficulty_distribution": [
     {
       "difficulty": "Easy",
-      "solved": 15,
+      "solved": 16,
       "platform_total": null,
-      "share_percentage": 71.4,
-      "leetcode_solved": 8,
+      "share_percentage": 72.7,
+      "leetcode_solved": 9,
       "gfg_solved": 7
     },
     {
       "difficulty": "Medium",
       "solved": 5,
       "platform_total": null,
-      "share_percentage": 23.8,
+      "share_percentage": 22.7,
       "leetcode_solved": 3,
       "gfg_solved": 2
     },
@@ -102,7 +102,7 @@
       "difficulty": "Unknown",
       "solved": 1,
       "platform_total": null,
-      "share_percentage": 4.8,
+      "share_percentage": 4.5,
       "leetcode_solved": 0,
       "gfg_solved": 1
     }
@@ -3850,21 +3850,25 @@
       {
         "date": "2026-12-29",
         "weekday": 2,
-        "combined_count": 0,
+        "combined_count": 1,
         "verified_count": 0,
-        "commit_count": 0,
-        "problems": [],
+        "commit_count": 1,
+        "problems": [
+          "Maximum Average Subarray I (LeetCode)"
+        ],
         "verified_problems": [],
-        "commit_problems": []
+        "commit_problems": [
+          "Maximum Average Subarray I (LeetCode)"
+        ]
       }
     ],
     "unknown_date_count": 0,
     "unknown_date_ids": [],
     "metrics": {
       "combined": {
-        "active_days": 12,
-        "total_events": 39,
-        "current_streak": 2,
+        "active_days": 13,
+        "total_events": 40,
+        "current_streak": 3,
         "longest_streak": 3
       },
       "verified_submissions": {
@@ -3874,18 +3878,18 @@
         "longest_streak": 2
       },
       "git_commits": {
-        "active_days": 11,
-        "total_events": 14,
-        "current_streak": 2,
+        "active_days": 12,
+        "total_events": 15,
+        "current_streak": 3,
         "longest_streak": 3
       }
     }
   },
   "analytics": {
     "leetcode": {
-      "total_solved": 11,
+      "total_solved": 12,
       "difficulty": {
-        "Easy": 8,
+        "Easy": 9,
         "Medium": 3,
         "Hard": 0,
         "Unknown": 0
@@ -3893,13 +3897,13 @@
       "languages": [
         {
           "name": "Python",
-          "count": 11
+          "count": 12
         }
       ],
       "topics": [
         {
           "name": "Arrays",
-          "count": 9
+          "count": 10
         },
         {
           "name": "Two Pointers",
@@ -3931,6 +3935,17 @@
         }
       ],
       "recent_problems": [
+        {
+          "id": "leetcode-643",
+          "problem_id": "643",
+          "title": "Maximum Average Subarray I",
+          "difficulty": "Easy",
+          "language": "Python",
+          "submission_date": "2026-12-29",
+          "activity_date_source": "git_commit",
+          "runtime": "83 ms",
+          "memory": "18.9 MB"
+        },
         {
           "id": "leetcode-283",
           "problem_id": "283",
@@ -3985,20 +4000,9 @@
           "activity_date_source": "git_commit",
           "runtime": "918 ms",
           "memory": "18 MB"
-        },
-        {
-          "id": "leetcode-125",
-          "problem_id": "125",
-          "title": "Valid Palindrome",
-          "difficulty": "Easy",
-          "language": "Python",
-          "submission_date": "2026-12-05",
-          "activity_date_source": "git_commit",
-          "runtime": "13 ms",
-          "memory": "12.1 MB"
         }
       ],
-      "total_commits_tracked": 14
+      "total_commits_tracked": 15
     },
     "geeksforgeeks": {
       "total_solved": 10,
@@ -4140,7 +4144,7 @@
       "platform_comparison": [
         {
           "platform": "LeetCode",
-          "solved": 11
+          "solved": 12
         },
         {
           "platform": "GeeksforGeeks",
@@ -4162,9 +4166,9 @@
         },
         {
           "period": "2026-12",
-          "LeetCode": 6,
+          "LeetCode": 7,
           "GeeksforGeeks": 10,
-          "total": 16
+          "total": 17
         }
       ],
       "weekly_trends": [
@@ -4206,17 +4210,17 @@
         },
         {
           "period": "2026-W53",
-          "LeetCode": 1,
+          "LeetCode": 2,
           "GeeksforGeeks": 1,
-          "total": 2
+          "total": 3
         }
       ],
       "difficulty_comparison": [
         {
           "difficulty": "Easy",
-          "LeetCode": 8,
+          "LeetCode": 9,
           "GeeksforGeeks": 7,
-          "total": 15
+          "total": 16
         },
         {
           "difficulty": "Medium",
@@ -4240,9 +4244,9 @@
       "topic_progress": [
         {
           "topic": "Arrays",
-          "LeetCode": 9,
+          "LeetCode": 10,
           "GeeksforGeeks": 7,
-          "total": 16
+          "total": 17
         },
         {
           "topic": "Two Pointers",
@@ -4290,9 +4294,9 @@
       "language_progress": [
         {
           "language": "Python",
-          "LeetCode": 11,
+          "LeetCode": 12,
           "GeeksforGeeks": 10,
-          "total": 21,
+          "total": 22,
           "percentage": 100.0
         }
       ]
@@ -4303,11 +4307,11 @@
     "real_name": "PYbfYD0fGO",
     "profile_url": "https://leetcode.com/u/Irfan_Shaikh16/",
     "avatar_url": "https://assets.leetcode.com/users/PYbfYD0fGO/avatar_1786545372.png",
-    "total_solved": 12,
-    "easy_solved": 8,
+    "total_solved": 13,
+    "easy_solved": 9,
     "medium_solved": 4,
     "hard_solved": 0,
-    "total_ac_submissions": 18,
+    "total_ac_submissions": 19,
     "global_ranking": 5000001,
     "reputation": 0,
     "contest_rating": null,
@@ -4319,7 +4323,7 @@
     ],
     "current_streak": 4,
     "longest_streak": 4,
-    "total_active_days": 12,
+    "total_active_days": 13,
     "calendar_year": 2026,
     "daily_activity": {
       "2026-08-13": 3,
@@ -4333,7 +4337,8 @@
       "2026-12-14": 2,
       "2026-12-15": 2,
       "2026-12-24": 1,
-      "2026-12-28": 1
+      "2026-12-28": 1,
+      "2026-12-29": 1
     },
     "weekly_activity": [
       {
@@ -4362,7 +4367,7 @@
       },
       {
         "period": "2026-W53",
-        "count": 1
+        "count": 2
       }
     ],
     "monthly_activity": [
@@ -4376,10 +4381,20 @@
       },
       {
         "period": "2026-12",
-        "count": 15
+        "count": 16
       }
     ],
     "recent_accepted_submissions": [
+      {
+        "id": "2227412451",
+        "title": "Maximum Average Subarray I",
+        "slug": "maximum-average-subarray-i",
+        "submitted_at": "2026-12-29T13:04:21+00:00",
+        "date": "2026-12-29",
+        "question_url": "https://leetcode.com/problems/maximum-average-subarray-i",
+        "in_repository": true,
+        "repo_solution_path": "643-maximum-average-subarray-i/maximum-average-subarray-i.py"
+      },
       {
         "id": "2226399008",
         "title": "Move Zeroes",
@@ -4501,12 +4516,12 @@
         "repo_solution_path": null
       }
     ],
-    "fetched_at": "2026-12-28T06:37:07+00:00",
+    "fetched_at": "2026-12-29T13:04:53+00:00",
     "source_status": "live",
     "sync_metadata": {
       "source": "LeetCode",
-      "last_attempted_at": "2026-12-28T06:37:07+00:00",
-      "last_successful_at": "2026-12-28T06:37:07+00:00",
+      "last_attempted_at": "2026-12-29T13:04:53+00:00",
+      "last_successful_at": "2026-12-29T13:04:53+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -4678,7 +4693,7 @@
     "source_status": "cached",
     "sync_metadata": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-29T12:18:24+00:00",
+      "last_attempted_at": "2026-12-29T13:04:53+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "cached",
       "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
@@ -4687,6 +4702,65 @@
     }
   },
   "problems": [
+    {
+      "id": "leetcode-643",
+      "platform": "LeetCode",
+      "problem_id": "643",
+      "slug": "maximum-average-subarray-i",
+      "title": "Maximum Average Subarray I",
+      "display_subtitle": null,
+      "concept_key": "maximum average subarray i",
+      "difficulty": "Easy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "Accepted",
+      "submission_date": "2026-12-29",
+      "submitted_at": "2026-12-29T18:34:30+05:30",
+      "activity_date_source": "git_commit",
+      "question_url": "https://leetcode.com/problems/maximum-average-subarray-i",
+      "solution_path": "643-maximum-average-subarray-i/maximum-average-subarray-i.py",
+      "solution_files": [
+        "643-maximum-average-subarray-i/maximum-average-subarray-i.py"
+      ],
+      "readme_path": "643-maximum-average-subarray-i/README.md",
+      "topics": [
+        "Arrays"
+      ],
+      "topics_source": "detected",
+      "marks": null,
+      "accepted_solutions_count": 1,
+      "total_submissions": 1,
+      "time_complexity": null,
+      "space_complexity": null,
+      "runtime": "83 ms",
+      "runtime_percentile": "53.67%",
+      "memory": "18.9 MB",
+      "memory_percentile": "50.88%",
+      "submissions": [
+        {
+          "index": 1,
+          "language": "Python",
+          "submitted_at": "2026-12-29T18:34:30+05:30",
+          "date": "2026-12-29",
+          "status": "Accepted",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "7b7bc687",
+          "runtime": "83 ms",
+          "runtime_percentile": "53.67%",
+          "memory": "18.9 MB",
+          "memory_percentile": "50.88%"
+        }
+      ],
+      "code_preview": "class Solution(object):\n    def findMaxAverage(self, nums, k):\n        win=sum(nums[:k])\n        max_s=win\n        for i in range(k,len(nums)):\n            win+=nums[i]\n            win-=nums[i-k]\n            max_s=max(max_s,win)\n        return float(max_s)/k",
+      "metadata_warnings": [],
+      "shared_platforms": [
+        "LeetCode"
+      ],
+      "is_cross_platform_duplicate": false
+    },
     {
       "id": "leetcode-283",
       "platform": "LeetCode",
