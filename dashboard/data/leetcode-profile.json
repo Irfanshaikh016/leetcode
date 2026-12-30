@@ -3,11 +3,11 @@
   "real_name": "PYbfYD0fGO",
   "profile_url": "https://leetcode.com/u/Irfan_Shaikh16/",
   "avatar_url": "https://assets.leetcode.com/users/PYbfYD0fGO/avatar_1786545372.png",
-  "total_solved": 13,
+  "total_solved": 14,
   "easy_solved": 9,
-  "medium_solved": 4,
+  "medium_solved": 5,
   "hard_solved": 0,
-  "total_ac_submissions": 19,
+  "total_ac_submissions": 22,
   "global_ranking": 5000001,
   "reputation": 0,
   "contest_rating": null,
@@ -19,7 +19,7 @@
   ],
   "current_streak": 4,
   "longest_streak": 4,
-  "total_active_days": 13,
+  "total_active_days": 14,
   "calendar_year": 2026,
   "daily_activity": {
     "2026-08-13": 3,
@@ -34,7 +34,8 @@
     "2026-12-15": 2,
     "2026-12-24": 1,
     "2026-12-28": 1,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2026-12-30": 3
   },
   "weekly_activity": [
     {
@@ -63,7 +64,7 @@
     },
     {
       "period": "2026-W53",
-      "count": 2
+      "count": 5
     }
   ],
   "monthly_activity": [
@@ -77,10 +78,18 @@
     },
     {
       "period": "2026-12",
-      "count": 16
+      "count": 19
     }
   ],
   "recent_accepted_submissions": [
+    {
+      "id": "2227915398",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "submitted_at": "2026-12-30T06:18:27+00:00",
+      "date": "2026-12-30",
+      "question_url": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length"
+    },
     {
       "id": "2227412451",
       "title": "Maximum Average Subarray I",
@@ -186,12 +195,12 @@
       "question_url": "https://leetcode.com/problems/rank-scores"
     }
   ],
-  "fetched_at": "2026-12-29T13:04:53+00:00",
+  "fetched_at": "2026-12-30T06:26:36+00:00",
   "source_status": "live",
   "sync_metadata": {
     "source": "LeetCode",
-    "last_attempted_at": "2026-12-29T13:04:53+00:00",
-    "last_successful_at": "2026-12-29T13:04:53+00:00",
+    "last_attempted_at": "2026-12-30T06:26:36+00:00",
+    "last_successful_at": "2026-12-30T06:26:36+00:00",
     "status": "live",
     "last_error": null,
     "cache_status": "fresh",
