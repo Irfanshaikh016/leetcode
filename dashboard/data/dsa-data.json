@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T06:26:36+00:00",
+    "generated_at": "2026-12-30T06:27:58+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -18,8 +18,8 @@
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-30T06:26:36+00:00",
-      "last_successful_at": "2026-12-30T06:26:36+00:00",
+      "last_attempted_at": "2026-12-30T06:27:58+00:00",
+      "last_successful_at": "2026-12-30T06:27:58+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -36,7 +36,7 @@
     },
     "gfg_profile": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-30T06:26:36+00:00",
+      "last_attempted_at": "2026-12-30T06:27:57+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "cached",
       "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
@@ -52,7 +52,7 @@
     "current_streak": 4,
     "longest_streak": 4,
     "total_active_days": 14,
-    "total_submissions_tracked": 41,
+    "total_submissions_tracked": 42,
     "gfg_marks_earned": 20,
     "gfg_profile_solved": 9,
     "gfg_coding_score": 20,
@@ -3864,9 +3864,9 @@
       {
         "date": "2026-12-30",
         "weekday": 3,
-        "combined_count": 1,
+        "combined_count": 2,
         "verified_count": 0,
-        "commit_count": 1,
+        "commit_count": 2,
         "problems": [
           "Maximum Number of Vowels in a Substring of Given Length (LeetCode)"
         ],
@@ -3881,7 +3881,7 @@
     "metrics": {
       "combined": {
         "active_days": 14,
-        "total_events": 41,
+        "total_events": 42,
         "current_streak": 4,
         "longest_streak": 4
       },
@@ -3893,7 +3893,7 @@
       },
       "git_commits": {
         "active_days": 13,
-        "total_events": 16,
+        "total_events": 17,
         "current_streak": 4,
         "longest_streak": 4
       }
@@ -3917,7 +3917,7 @@
       "topics": [
         {
           "name": "Arrays",
-          "count": 11
+          "count": 10
         },
         {
           "name": "Two Pointers",
@@ -4020,7 +4020,7 @@
           "memory": "20.6 MB"
         }
       ],
-      "total_commits_tracked": 16
+      "total_commits_tracked": 17
     },
     "geeksforgeeks": {
       "total_solved": 10,
@@ -4262,9 +4262,9 @@
       "topic_progress": [
         {
           "topic": "Arrays",
-          "LeetCode": 11,
+          "LeetCode": 10,
           "GeeksforGeeks": 7,
-          "total": 18
+          "total": 17
         },
         {
           "topic": "Two Pointers",
@@ -4728,7 +4728,7 @@
     "source_status": "cached",
     "sync_metadata": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-30T06:26:36+00:00",
+      "last_attempted_at": "2026-12-30T06:27:57+00:00",
       "last_successful_at": "2026-12-27T06:58:58+00:00",
       "status": "cached",
       "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
@@ -4752,7 +4752,7 @@
       ],
       "status": "Solved",
       "submission_date": "2026-12-30",
-      "submitted_at": "2026-12-30T11:54:41+05:30",
+      "submitted_at": "2026-12-30T11:57:39+05:30",
       "activity_date_source": "git_commit",
       "question_url": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length",
       "solution_path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/maximum-number-of-vowel-letters-in-any-substring-of-give-length.py",
@@ -4762,13 +4762,12 @@
       "readme_path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md",
       "topics": [
         "Strings",
-        "Arrays",
         "Trees"
       ],
       "topics_source": "detected",
       "marks": null,
       "accepted_solutions_count": 1,
-      "total_submissions": 1,
+      "total_submissions": 2,
       "time_complexity": null,
       "space_complexity": null,
       "runtime": null,
@@ -4789,9 +4788,23 @@
           "runtime_percentile": null,
           "memory": null,
           "memory_percentile": null
+        },
+        {
+          "index": 2,
+          "language": "Python",
+          "submitted_at": "2026-12-30T11:57:39+05:30",
+          "date": "2026-12-30",
+          "status": "Committed",
+          "marks": null,
+          "source": "git_commit",
+          "commit_hash": "7c7fa36d",
+          "runtime": null,
+          "runtime_percentile": null,
+          "memory": null,
+          "memory_percentile": null
         }
       ],
-      "code_preview": "class Solution:\n    def maxVowels(self, s: str, k: int) -> int:\n        \"\"\"Return the maximum number of vowels in any substring of s with length k.\"\"\"\n        vowels = {\"a\", \"e\", \"i\", \"o\", \"u\"}\n        count = sum(1 for i in range(k) if s[i] in vowels)\n        max_count = count\n\n        for i in range(k, len(s)):\n            if s[i] in vowels:\n                count += 1\n            if s[i - k] in vowels:\n                count -= 1\n            if count > max_count:\n                max_count = count\n\n        return max_count\n",
+      "code_preview": "class Solution(object):\n    def maxVowels(self, s, k):\n        win=0\n        vowels=\"aeiou\"\n        for i in range(k):\n            if s[i] in vowels:\n                win+=1\n        max_s=win\n        for i in range(k,len(s)):\n            if s[i] in vowels:\n                win+=1\n            if s[i-k] in vowels:\n                win-=1\n            max_s=max(max_s,win)\n        return max_s \n",
       "metadata_warnings": [],
       "shared_platforms": [
         "LeetCode"
