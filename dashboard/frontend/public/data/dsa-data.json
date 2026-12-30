@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T06:27:58+00:00",
+    "generated_at": "2026-12-30T06:54:52+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -11,15 +11,14 @@
     "duplicates_merged": 0,
     "incomplete_records_count": 0,
     "validation_warnings": [
-      "gfg-move-all-zeroes-to-end-of-array0751: Missing difficulty metadata",
       "gfg-string-palindromic-ignoring-spaces4723: Generic heading 'Easy' detected; URL slug indicates 'String Palindromic Ignoring Spaces'"
     ]
   },
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-30T06:27:58+00:00",
-      "last_successful_at": "2026-12-30T06:27:58+00:00",
+      "last_attempted_at": "2026-12-30T06:54:52+00:00",
+      "last_successful_at": "2026-12-30T06:54:52+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -36,12 +35,12 @@
     },
     "gfg_profile": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-30T06:27:57+00:00",
-      "last_successful_at": "2026-12-27T06:58:58+00:00",
-      "status": "cached",
-      "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
-      "cache_status": "fallback",
-      "is_stale": true
+      "last_attempted_at": "2026-12-30T06:54:49+00:00",
+      "last_successful_at": "2026-12-30T06:54:49+00:00",
+      "status": "live",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
     }
   },
   "summary": {
@@ -54,8 +53,8 @@
     "total_active_days": 14,
     "total_submissions_tracked": 42,
     "gfg_marks_earned": 20,
-    "gfg_profile_solved": 9,
-    "gfg_coding_score": 20,
+    "gfg_profile_solved": 10,
+    "gfg_coding_score": 22,
     "leetcode_profile_solved": 14,
     "leetcode_contest_rating": null,
     "cross_platform_matches": [
@@ -76,11 +75,11 @@
   "difficulty_distribution": [
     {
       "difficulty": "Easy",
-      "solved": 16,
+      "solved": 17,
       "platform_total": null,
-      "share_percentage": 69.6,
+      "share_percentage": 73.9,
       "leetcode_solved": 9,
-      "gfg_solved": 7
+      "gfg_solved": 8
     },
     {
       "difficulty": "Medium",
@@ -100,11 +99,11 @@
     },
     {
       "difficulty": "Unknown",
-      "solved": 1,
+      "solved": 0,
       "platform_total": null,
-      "share_percentage": 4.3,
+      "share_percentage": 0.0,
       "leetcode_solved": 0,
-      "gfg_solved": 1
+      "gfg_solved": 0
     }
   ],
   "heatmap": {
@@ -4237,8 +4236,8 @@
         {
           "difficulty": "Easy",
           "LeetCode": 9,
-          "GeeksforGeeks": 7,
-          "total": 16
+          "GeeksforGeeks": 8,
+          "total": 17
         },
         {
           "difficulty": "Medium",
@@ -4255,8 +4254,8 @@
         {
           "difficulty": "Unknown",
           "LeetCode": 0,
-          "GeeksforGeeks": 1,
-          "total": 1
+          "GeeksforGeeks": 0,
+          "total": 0
         }
       ],
       "topic_progress": [
@@ -4564,14 +4563,14 @@
     }
   },
   "gfg_profile": {
-    "handle": "98irfan6lr2l",
+    "handle": "irfanshaikh016",
     "name": "Irfan Shaikh",
-    "profile_url": "https://www.geeksforgeeks.org/profile/98irfan6lr2l?tab=activity",
+    "profile_url": "https://www.geeksforgeeks.org/profile/irfanshaikh016?tab=activity",
     "profile_image_url": "https://media.geeksforgeeks.org/img-practice/user_web-1598433228.svg",
     "created_date": "2026-07-11 17:17:23",
-    "coding_score": 20,
-    "monthly_score": 20,
-    "total_problems_solved": 9,
+    "coding_score": 22,
+    "monthly_score": 22,
+    "total_problems_solved": 10,
     "institute_name": null,
     "institute_rank": null,
     "articles_published": 0,
@@ -4581,12 +4580,12 @@
     "difficulty_counts": {
       "School": 0,
       "Basic": 2,
-      "Easy": 5,
+      "Easy": 6,
       "Medium": 2,
       "Hard": 0
     },
     "heatmap_year": 2026,
-    "year_submissions_count": 9,
+    "year_submissions_count": 10,
     "daily_submissions": {
       "2026-12-15": 1,
       "2026-12-14": 1,
@@ -4594,9 +4593,24 @@
       "2026-12-05": 2,
       "2026-12-04": 1,
       "2026-12-24": 1,
-      "2026-12-27": 2
+      "2026-12-27": 2,
+      "2026-12-28": 1
     },
     "solved_problems": [
+      {
+        "gfg_id": "702806",
+        "slug": "move-all-zeroes-to-end-of-array0751",
+        "normalized_title": "move all zeroes to end",
+        "title": "Move All Zeroes to End",
+        "raw_difficulty": "Easy",
+        "difficulty": "Easy",
+        "language": "Python",
+        "submitted_at": "2026-12-28 12:14:30",
+        "date": "2026-12-28",
+        "question_url": "https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1",
+        "in_repository": true,
+        "repo_solution_path": "Move All Zeroes to the End of an Array.md"
+      },
       {
         "gfg_id": "903711",
         "slug": "two-sum-in-sorted-array",
@@ -4605,7 +4619,7 @@
         "raw_difficulty": "Easy",
         "difficulty": "Easy",
         "language": "Python",
-        "submitted_at": "2026-12-27 12:28:29",
+        "submitted_at": "2026-12-27 20:29:05",
         "date": "2026-12-27",
         "question_url": "https://www.geeksforgeeks.org/problems/two-sum-in-sorted-array/1",
         "in_repository": true,
@@ -4724,16 +4738,16 @@
         "repo_solution_path": "Segregate 0s and 1s.md"
       }
     ],
-    "fetched_at": "2026-12-27T06:58:58+00:00",
-    "source_status": "cached",
+    "fetched_at": "2026-12-30T06:54:49+00:00",
+    "source_status": "live",
     "sync_metadata": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-30T06:27:57+00:00",
-      "last_successful_at": "2026-12-27T06:58:58+00:00",
-      "status": "cached",
-      "last_error": "HTTP 400 from https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle=98irfan6lr2l: Bad Request",
-      "cache_status": "fallback",
-      "is_stale": true
+      "last_attempted_at": "2026-12-30T06:54:49+00:00",
+      "last_successful_at": "2026-12-30T06:54:49+00:00",
+      "status": "live",
+      "last_error": null,
+      "cache_status": "fresh",
+      "is_stale": false
     }
   },
   "problems": [
@@ -4937,7 +4951,7 @@
       "title": "Move All Zeroes to the End of an Array",
       "display_subtitle": null,
       "concept_key": "move all zeroes to the end of an array",
-      "difficulty": "Unknown",
+      "difficulty": "Easy",
       "language": "Python",
       "languages": [
         "Python"
@@ -4988,9 +5002,9 @@
         }
       ],
       "code_preview": "class Solution:\n    def pushZerosToEnd(self, arr: list[int]) -> None:\n        i=0\n        for j in range(len(arr)):\n            if arr[j]!=0:\n                arr[i],arr[j]=arr[j],arr[i]\n                i+=1",
-      "metadata_warnings": [
-        "Missing difficulty metadata"
-      ],
+      "metadata_warnings": [],
+      "raw_difficulty": "Easy",
+      "difficulty_source": "gfg_profile",
       "shared_platforms": [
         "GeeksforGeeks"
       ],

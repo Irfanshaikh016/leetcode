@@ -81,12 +81,12 @@ def _mock_gfg_opener(req, timeout=15):  # type: ignore[no-untyped-def]
 
 def test_gfg_successful_retrieval() -> None:
     profile = fetch_gfg_profile(
-        handle="98irfan6lr2l",
+        handle="irfanshaikh016",
         year=2026,
         opener=_mock_gfg_opener,
         sleep_fn=lambda _: None,
     )
-    assert profile["handle"] == "98irfan6lr2l"
+    assert profile["handle"] == "irfanshaikh016"
     assert profile["coding_score"] == 17
     assert profile["total_problems_solved"] == 2
     assert profile["institute_rank"] == "42"
@@ -133,7 +133,7 @@ def test_gfg_slug_normalization_and_false_match_prevention(tmp_path: Path) -> No
         encoding="utf-8",
     )
 
-    profile = fetch_gfg_profile(handle="98irfan6lr2l", opener=_mock_gfg_opener, sleep_fn=lambda _: None)
+    profile = fetch_gfg_profile(handle="irfanshaikh016", opener=_mock_gfg_opener, sleep_fn=lambda _: None)
     dataset = scan_repository(tmp_path, reference_date=date(2026, 12, 24), gfg_profile=profile)
 
     repo_prob = dataset["problems"][0]
@@ -148,7 +148,7 @@ def test_gfg_api_failure_preserves_cached_data(tmp_path: Path) -> None:
     cache_path = tmp_path / "gfg-profile.json"
     first = load_or_fetch_gfg_profile(
         cache_path=cache_path,
-        handle="98irfan6lr2l",
+        handle="irfanshaikh016",
         fetch_live=True,
         sleep_fn=lambda _: None,
         opener=_mock_gfg_opener,
@@ -160,7 +160,7 @@ def test_gfg_api_failure_preserves_cached_data(tmp_path: Path) -> None:
 
     fallback = load_or_fetch_gfg_profile(
         cache_path=cache_path,
-        handle="98irfan6lr2l",
+        handle="irfanshaikh016",
         fetch_live=True,
         sleep_fn=lambda _: None,
         opener=failing_opener,

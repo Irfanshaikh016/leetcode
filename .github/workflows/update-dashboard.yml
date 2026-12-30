@@ -24,6 +24,7 @@ jobs:
   build:
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     concurrency:
       group: dsa-build-${{ github.ref }}
       cancel-in-progress: true
@@ -96,6 +97,7 @@ jobs:
         run: npm run build
 
       - name: Setup GitHub Pages
+        id: pages
         uses: actions/configure-pages@v5
 
       - name: Upload GitHub Pages artifact
@@ -106,6 +108,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     concurrency:
       group: pages-dsa-dashboard
       cancel-in-progress: false

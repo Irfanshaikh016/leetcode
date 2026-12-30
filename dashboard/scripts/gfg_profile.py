@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 import time
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -12,7 +13,7 @@ from typing import Any, Callable, Dict, List, Optional
 
 from http_utils import FetchError, request_json_with_retry
 
-DEFAULT_GFG_HANDLE = "98irfan6lr2l"
+DEFAULT_GFG_HANDLE = "irfanshaikh016"
 GFG_PROFILE_INFO_URL = "https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle={handle}"
 GFG_SUBMISSIONS_URL = "https://practiceapi.geeksforgeeks.org/api/v1/user/problems/submissions/"
 
@@ -74,7 +75,7 @@ def fetch_gfg_profile(
     now_iso = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     info_resp = request_json_with_retry(
-        GFG_PROFILE_INFO_URL.format(handle=handle),
+        GFG_PROFILE_INFO_URL.format(handle=urllib.parse.quote(handle, safe="")),
         method="GET",
         timeout=timeout,
         max_retries=max_retries,

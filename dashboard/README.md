@@ -4,7 +4,7 @@ A near-real-time, automated developer analytics dashboard inside [`Irfanshaikh01
 
 1. **GitHub Repository** (`Irfanshaikh016/leetcode`) — LeetCode solution folders, GeeksforGeeks root Markdown files, and Git commit history
 2. **LeetCode Profile** ([`Irfan_Shaikh16`](https://leetcode.com/u/Irfan_Shaikh16/)) — Public GraphQL profile stats, contest metrics, submission calendar, and recent accepted submissions
-3. **GeeksforGeeks Profile** ([`98irfan6lr2l`](https://www.geeksforgeeks.org/profile/98irfan6lr2l?tab=activity)) — Coding Score, difficulty tiers, POTD streak, yearly heatmap, and solved problem matching
+3. **GeeksforGeeks Profile** ([`irfanshaikh016`](https://www.geeksforgeeks.org/profile/irfanshaikh016?tab=activity)) — Coding Score, difficulty tiers, POTD streak, yearly heatmap, and solved problem matching
 
 ---
 

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { Suspense, lazy, useCallback, useEffect, useRef, useState } from 'react';
 import {
   AlertCircle,
   Code2,
@@ -8,25 +8,46 @@ import {
   RefreshCw,
   Trophy,
 } from 'lucide-react';
-import { CodePreviewModal } from './components/CodePreviewModal';
 import { ContributionHeatmap } from './components/ContributionHeatmap';
 import { DifficultyBreakdown } from './components/DifficultyBreakdown';
-import { GfgProfileSection } from './components/GfgProfileSection';
-import { GitHubRepoSection } from './components/GitHubRepoSection';
 import { Header } from './components/Header';
-import { LeetCodeProfileSection } from './components/LeetCodeProfileSection';
-import { PlatformAnalytics } from './components/PlatformAnalytics';
 import { ProblemExplorer } from './components/ProblemExplorer';
 import { SourceSyncStrip } from './components/SourceSyncStrip';
 import { StatsGrid } from './components/StatsGrid';
 import type { DsaDataset, ProblemRecord } from './types/dashboard';
 import { fetchDsaDataset, fetchSyncMeta, getCachedDataset } from './utils/dataLoader';
 
+const CodePreviewModal = lazy(() =>
+  import('./components/CodePreviewModal').then((m) => ({ default: m.CodePreviewModal }))
+);
+const GfgProfileSection = lazy(() =>
+  import('./components/GfgProfileSection').then((m) => ({ default: m.GfgProfileSection }))
+);
+const GitHubRepoSection = lazy(() =>
+  import('./components/GitHubRepoSection').then((m) => ({ default: m.GitHubRepoSection }))
+);
+const LeetCodeProfileSection = lazy(() =>
+  import('./components/LeetCodeProfileSection').then((m) => ({
+    default: m.LeetCodeProfileSection,
+  }))
+);
+const PlatformAnalytics = lazy(() =>
+  import('./components/PlatformAnalytics').then((m) => ({ default: m.PlatformAnalytics }))
+);
+
+function SectionFallback() {
+  return (
+    <div className="card-surface p-6 text-center text-xs text-neutral-400">
+      Loading dashboard section...
+    </div>
+  );
+}
+
 type DashboardView = 'unified' | 'github' | 'leetcode' | 'gfg';
 
 const SYNC_POLL_INTERVAL_MS = 60_000;
 const DEFAULT_LC_URL = 'https://leetcode.com/u/Irfan_Shaikh16/';
-const DEFAULT_GFG_URL = 'https://www.geeksforgeeks.org/profile/98irfan6lr2l?tab=activity';
+const DEFAULT_GFG_URL = 'https://www.geeksforgeeks.org/profile/irfanshaikh016?tab=activity';
 
 export function App() {
   const cachedInitial = getCachedDataset();
@@ -207,7 +228,7 @@ export function App() {
               }`}
             >
               <Trophy className="w-3.5 h-3.5 text-emerald-400" />
-              GFG Profile ({dataset.gfg_profile?.handle ?? '98irfan6lr2l'})
+              GFG Profile ({dataset.gfg_profile?.handle ?? 'irfanshaikh016'})
             </button>
           </nav>
         </div>
@@ -221,23 +242,29 @@ export function App() {
         )}
 
         {view === 'github' ? (
-          <GitHubRepoSection dataset={dataset} onInspectProblem={setSelectedProblem} />
+          <Suspense fallback={<SectionFallback />}>
+            <GitHubRepoSection dataset={dataset} onInspectProblem={setSelectedProblem} />
+          </Suspense>
         ) : view === 'leetcode' && dataset.leetcode_profile ? (
-          <LeetCodeProfileSection
-            profile={dataset.leetcode_profile}
-            repoUrl={dataset.metadata.repository_url}
-            defaultBranch={dataset.metadata.default_branch}
-          />
+          <Suspense fallback={<SectionFallback />}>
+            <LeetCodeProfileSection
+              profile={dataset.leetcode_profile}
+              repoUrl={dataset.metadata.repository_url}
+              defaultBranch={dataset.metadata.default_branch}
+            />
+          </Suspense>
         ) : view === 'leetcode' ? (
           <div className="card-surface p-6 text-center text-xs text-neutral-400">
             LeetCode profile data is currently unavailable. Cached or live data will appear after the next successful synchronization.
           </div>
         ) : view === 'gfg' && dataset.gfg_profile ? (
-          <GfgProfileSection
-            profile={dataset.gfg_profile}
-            repoUrl={dataset.metadata.repository_url}
-            defaultBranch={dataset.metadata.default_branch}
-          />
+          <Suspense fallback={<SectionFallback />}>
+            <GfgProfileSection
+              profile={dataset.gfg_profile}
+              repoUrl={dataset.metadata.repository_url}
+              defaultBranch={dataset.metadata.default_branch}
+            />
+          </Suspense>
         ) : view === 'gfg' ? (
           <div className="card-surface p-6 text-center text-xs text-neutral-400">
             GeeksforGeeks profile data is currently unavailable. Cached or live data will appear after the next successful synchronization.
@@ -258,7 +285,9 @@ export function App() {
               </div>
             </div>
 
-            <PlatformAnalytics analytics={dataset.analytics} />
+            <Suspense fallback={<SectionFallback />}>
+              <PlatformAnalytics analytics={dataset.analytics} />
+            </Suspense>
 
             <ProblemExplorer
               problems={dataset.problems}
@@ -283,12 +312,16 @@ export function App() {
         </footer>
       </main>
 
-      <CodePreviewModal
-        problem={selectedProblem}
-        repoUrl={dataset.metadata.repository_url}
-        defaultBranch={dataset.metadata.default_branch}
-        onClose={() => setSelectedProblem(null)}
-      />
+      {selectedProblem && (
+        <Suspense fallback={null}>
+          <CodePreviewModal
+            problem={selectedProblem}
+            repoUrl={dataset.metadata.repository_url}
+            defaultBranch={dataset.metadata.default_branch}
+            onClose={() => setSelectedProblem(null)}
+          />
+        </Suspense>
+      )}
     </div>
   );
 }

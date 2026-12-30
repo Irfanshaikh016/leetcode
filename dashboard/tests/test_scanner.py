@@ -284,9 +284,9 @@ def test_gfg_profile_enriches_repo_difficulty_and_sync_status(tmp_path: Path) ->
     )
 
     mock_profile = {
-        "handle": "98irfan6lr2l",
+        "handle": "irfanshaikh016",
         "name": "Irfan Shaikh",
-        "profile_url": "https://www.geeksforgeeks.org/profile/98irfan6lr2l?tab=activity",
+        "profile_url": "https://www.geeksforgeeks.org/profile/irfanshaikh016?tab=activity",
         "coding_score": 17,
         "monthly_score": 17,
         "total_problems_solved": 2,
