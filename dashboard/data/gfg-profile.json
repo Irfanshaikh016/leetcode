@@ -5,7 +5,7 @@
   "profile_image_url": "https://media.geeksforgeeks.org/img-practice/user_web-1598433228.svg",
   "created_date": "2026-07-11 17:17:23",
   "coding_score": 22,
-  "monthly_score": 22,
+  "monthly_score": 0,
   "total_problems_solved": 10,
   "institute_name": null,
   "institute_rank": null,
@@ -174,12 +174,12 @@
       "repo_solution_path": null
     }
   ],
-  "fetched_at": "2026-12-30T06:54:49+00:00",
+  "fetched_at": "2026-12-31T22:53:14+00:00",
   "source_status": "live",
   "sync_metadata": {
     "source": "GeeksforGeeks",
-    "last_attempted_at": "2026-12-30T06:54:49+00:00",
-    "last_successful_at": "2026-12-30T06:54:49+00:00",
+    "last_attempted_at": "2026-12-31T22:53:14+00:00",
+    "last_successful_at": "2026-12-31T22:53:14+00:00",
     "status": "live",
     "last_error": null,
     "cache_status": "fresh",

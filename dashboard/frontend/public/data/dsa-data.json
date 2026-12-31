@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T02:50:40+00:00",
+    "generated_at": "2026-12-31T22:53:15+00:00",
     "github_username": "Irfanshaikh016",
     "display_name": "Irfan_Shaikh016",
     "github_profile_url": "https://github.com/Irfanshaikh016",
@@ -17,8 +17,8 @@
   "synchronization": {
     "github_repository": {
       "source": "GitHub",
-      "last_attempted_at": "2026-12-31T02:50:40+00:00",
-      "last_successful_at": "2026-12-31T02:50:40+00:00",
+      "last_attempted_at": "2026-12-31T22:53:15+00:00",
+      "last_successful_at": "2026-12-31T22:53:15+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -35,8 +35,8 @@
     },
     "gfg_profile": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-30T06:54:49+00:00",
-      "last_successful_at": "2026-12-30T06:54:49+00:00",
+      "last_attempted_at": "2026-12-31T22:53:14+00:00",
+      "last_successful_at": "2026-12-31T22:53:14+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
@@ -4579,7 +4579,7 @@
     "profile_image_url": "https://media.geeksforgeeks.org/img-practice/user_web-1598433228.svg",
     "created_date": "2026-07-11 17:17:23",
     "coding_score": 22,
-    "monthly_score": 22,
+    "monthly_score": 0,
     "total_problems_solved": 10,
     "institute_name": null,
     "institute_rank": null,
@@ -4748,12 +4748,12 @@
         "repo_solution_path": "Segregate 0s and 1s.md"
       }
     ],
-    "fetched_at": "2026-12-30T06:54:49+00:00",
+    "fetched_at": "2026-12-31T22:53:14+00:00",
     "source_status": "live",
     "sync_metadata": {
       "source": "GeeksforGeeks",
-      "last_attempted_at": "2026-12-30T06:54:49+00:00",
-      "last_successful_at": "2026-12-30T06:54:49+00:00",
+      "last_attempted_at": "2026-12-31T22:53:14+00:00",
+      "last_successful_at": "2026-12-31T22:53:14+00:00",
       "status": "live",
       "last_error": null,
       "cache_status": "fresh",
