@@ -20,18 +20,9 @@
     "Medium": 2,
     "Hard": 0
   },
-  "heatmap_year": 2026,
-  "year_submissions_count": 10,
-  "daily_submissions": {
-    "2026-12-15": 1,
-    "2026-12-14": 1,
-    "2026-12-07": 1,
-    "2026-12-05": 2,
-    "2026-12-04": 1,
-    "2026-12-24": 1,
-    "2026-12-27": 2,
-    "2026-12-28": 1
-  },
+  "heatmap_year": 2027,
+  "year_submissions_count": 0,
+  "daily_submissions": {},
   "solved_problems": [
     {
       "gfg_id": "702806",
@@ -174,12 +165,12 @@
       "repo_solution_path": null
     }
   ],
-  "fetched_at": "2026-12-31T22:53:14+00:00",
+  "fetched_at": "2027-01-01T03:31:02+00:00",
   "source_status": "live",
   "sync_metadata": {
     "source": "GeeksforGeeks",
-    "last_attempted_at": "2026-12-31T22:53:14+00:00",
-    "last_successful_at": "2026-12-31T22:53:14+00:00",
+    "last_attempted_at": "2027-01-01T03:31:02+00:00",
+    "last_successful_at": "2027-01-01T03:31:02+00:00",
     "status": "live",
     "last_error": null,
     "cache_status": "fresh",
